@@ -1,10 +1,10 @@
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail::
-    .string "Won't you admire my PIKACHU's\n"
-    .string "adorable tail?$"
+    .string "Won't you admire my A CLOUD's\n"
+    .string "adorable eye?$"
 
 VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
     .string "Humph!\p"
-    .string "My PIKACHU is twice as cute as\n"
+    .string "My A CLOUD is twice as cute as\n"
     .string "that one!$"
 
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
@@ -19,7 +19,7 @@ VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
     .string "By double, I would say.$"
 
 VermilionCity_PokemonFanClub_Text_Pikachu::
-    .string "PIKACHU: Chu! Pikachu!$"
+    .string "A CLOUD: Bzzt! Bzzzt!$"
 
 VermilionCity_PokemonFanClub_Text_Seel::
     .string "SEEL: Kyuoo!$"

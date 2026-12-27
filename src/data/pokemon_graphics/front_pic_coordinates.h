@@ -127,8 +127,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_PIKACHU] =
     {
-        .size = MON_COORDS_SIZE(48, 56),
-        .y_offset = 9,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_RAICHU] =
     {

@@ -16,12 +16,12 @@ PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy::
     .string "Snore…$"
 
 PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
-    .string "I really want a PIKACHU, so I'm\n"
+    .string "I really want A CLOUD, so I'm\n"
     .string "trading my CLEFAIRY for one.$"
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::
     .string "I'm trading POKéMON with that kid\n"
     .string "there.\p"
-    .string "I had two PIKACHU, so I figured\n"
+    .string "I had two A CLOUD, so I figured\n"
     .string "I might as well trade one.$"
 

@@ -1,7 +1,7 @@
 SevenIsland_Mart_Text_MonHavePersonalitiesOfTheirOwn::
     .string "POKéMON have personalities of their\n"
     .string "own, just like people.\p"
-    .string "My PIKACHU has a HASTY nature,\n"
+    .string "My A CLOUD has a HASTY nature,\n"
     .string "so it grew to be a speedy POKéMON.$"
 
 SevenIsland_Mart_Text_PreparationsCompleteForRuins::

@@ -586,14 +586,14 @@
                 "species": "SPECIES_WEEDLE"
               },
               {
-                "min_level": 3,
-                "max_level": 3,
-                "species": "SPECIES_CATERPIE"
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_PIKACHU"
               },
               {
-                "min_level": 3,
-                "max_level": 3,
-                "species": "SPECIES_WEEDLE"
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_PIKACHU"
               },
               {
                 "min_level": 5,
@@ -3606,12 +3606,12 @@
               {
                 "min_level": 25,
                 "max_level": 25,
-                "species": "SPECIES_VOLTORB"
+                "species": "SPECIES_PIKACHU"
               },
               {
                 "min_level": 25,
                 "max_level": 25,
-                "species": "SPECIES_MAGNEMITE"
+                "species": "SPECIES_PIKACHU"
               },
               {
                 "min_level": 22,
@@ -13128,14 +13128,14 @@
                 "species": "SPECIES_WEEDLE"
               },
               {
-                "min_level": 3,
-                "max_level": 3,
-                "species": "SPECIES_CATERPIE"
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_PIKACHU"
               },
               {
-                "min_level": 3,
-                "max_level": 3,
-                "species": "SPECIES_WEEDLE"
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_PIKACHU"
               },
               {
                 "min_level": 5,
@@ -16148,12 +16148,12 @@
               {
                 "min_level": 25,
                 "max_level": 25,
-                "species": "SPECIES_VOLTORB"
+                "species": "SPECIES_PIKACHU"
               },
               {
                 "min_level": 25,
                 "max_level": 25,
-                "species": "SPECIES_MAGNEMITE"
+                "species": "SPECIES_PIKACHU"
               },
               {
                 "min_level": 22,
