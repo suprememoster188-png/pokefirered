@@ -69,7 +69,7 @@ Pokedude_Text_ShiftingUsesTurn::
 	.string "Now, it's the opponent's turn.$"
 
 Pokedude_Text_ButterfreeDoubleResistsGrass::
-	.string "BUTTERFREE is a BUG/FLYING-type\n"
+	.string "PAVONÉO is a BUG/FLYING-type\n"
 	.string "POKéMON.\p"
 	.string "Against this POKéMON, a GRASS-\n"
 	.string "type attack…\p"
@@ -77,7 +77,7 @@ Pokedude_Text_ButterfreeDoubleResistsGrass::
 	.string "damage on a BUG-type POKéMON…\p"
 	.string "…And, it also causes only half the\n"
 	.string "damage on a FLYING-type POKéMON.\p"
-	.string "Therefore, BUTTERFREE, being a\n"
+	.string "Therefore, PAVONÉO, being a\n"
 	.string "BUG/FLYING POKéMON, only takes\l"
 	.string "one quarter of the usual damage.$"
 

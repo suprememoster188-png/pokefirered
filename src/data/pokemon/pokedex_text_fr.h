@@ -76,9 +76,9 @@ const u8 gCaterpiePokedexText[] = _(
 const u8 gCaterpiePokedexTextUnused[] = _("");
 
 const u8 gMetapodPokedexText[] = _(
-    "Even though it is encased in a sturdy\n"
-    "shell, the body inside is tender.\n"
-    "It can't withstand a harsh attack.");
+    "Sem produzir seda, faz seu casulo com\n"
+    "folhas, galhos e sementes. Fica imóvel\n"
+    "até chegar a hora de revelar suas asas.");
 
 const u8 gMetapodPokedexTextUnused[] = _("");
 
