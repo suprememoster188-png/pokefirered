@@ -160,7 +160,7 @@ CinnabarIsland_Gym_Text_PokemonQuizRules::
     .string "Here we go!$"
 
 CinnabarIsland_Gym_Text_QuizQuestion1::
-    .string "GRECASH evolves into METAPOD?$"
+    .string "GRECASH evolves into GRECASULO?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion2::
     .string "There are nine certified POKéMON\n"
