@@ -52,8 +52,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_CATERPIE] =
     {
-        .size = MON_COORDS_SIZE(40, 32),
-        .y_offset = 16,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_METAPOD] =
     {

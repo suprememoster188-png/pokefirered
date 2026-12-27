@@ -19,7 +19,7 @@ ViridianCity_Text_OhOkayThen::
     .string "Oh, okay then!$"
 
 ViridianCity_Text_ExplainCaterpieWeedle::
-    .string "CATERPIE has no poison,\n"
+    .string "GRECASH has no poison,\n"
     .string "but WEEDLE does.\p"
     .string "Watch that your POKéMON aren't\n"
     .string "stabbed by WEEDLE's POISON STING.$"
