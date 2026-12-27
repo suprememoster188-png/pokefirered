@@ -2202,6 +2202,8 @@ static u32 DexScreen_GetDefaultPersonality(int species)
         return gSaveBlock2Ptr->pokedex.spindaPersonality;
     case SPECIES_UNOWN:
         return gSaveBlock2Ptr->pokedex.unownPersonality;
+    case SPECIES_TAUROS:
+        return 0xFF; // Always show the male
     default:
         return 0;
     }

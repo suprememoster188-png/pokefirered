@@ -892,6 +892,9 @@ const u32 gMonPalette_Tauros[] = INCBIN_U32("graphics/pokemon/tauros/normal.gbap
 const u32 gMonBackPic_Tauros[] = INCBIN_U32("graphics/pokemon/tauros/back.4bpp.lz");
 const u32 gMonShinyPalette_Tauros[] = INCBIN_U32("graphics/pokemon/tauros/shiny.gbapal.lz");
 const u8 gMonIcon_Tauros[] = INCBIN_U8("graphics/pokemon/tauros/icon.4bpp");
+const u32 gMonFrontPic_TaurosFemale[] = INCBIN_U32("graphics/pokemon/tauros/female_front.4bpp.lz");
+const u32 gMonBackPic_TaurosFemale[] = INCBIN_U32("graphics/pokemon/tauros/female_back.4bpp.lz");
+const u8 gMonIcon_TaurosFemale[] = INCBIN_U8("graphics/pokemon/tauros/female_icon.4bpp");
 const u8 gMonFootprint_Tauros[] = INCBIN_U8("graphics/pokemon/tauros/footprint.1bpp");
 
 const u32 gMonFrontPic_Magikarp[] = INCBIN_U32("graphics/pokemon/magikarp/front.4bpp.lz");

@@ -96,6 +96,14 @@ void LoadSpecialPokePic(const struct CompressedSpriteSheet *src, void *dest, s32
         else
             LZ77UnCompWram(gMonFrontPicTable[i].data, dest);
     }
+    else if (GetGenderGfxSpecies(species, personality) != species)
+    {
+        species = GetGenderGfxSpecies(species, personality);
+        if (!isFrontPic)
+            LZ77UnCompWram(gMonBackPicTable[species].data, dest);
+        else
+            LZ77UnCompWram(gMonFrontPicTable[species].data, dest);
+    }
     else if (species > NUM_SPECIES) // is species unknown? draw the ? icon
         LZ77UnCompWram(gMonFrontPicTable[0].data, dest);
     else
@@ -339,6 +347,14 @@ void LoadSpecialPokePic_DontHandleDeoxys(const struct CompressedSpriteSheet *src
             LZ77UnCompWram(gMonBackPicTable[i].data, dest);
         else
             LZ77UnCompWram(gMonFrontPicTable[i].data, dest);
+    }
+    else if (GetGenderGfxSpecies(species, personality) != species)
+    {
+        species = GetGenderGfxSpecies(species, personality);
+        if (!isFrontPic)
+            LZ77UnCompWram(gMonBackPicTable[species].data, dest);
+        else
+            LZ77UnCompWram(gMonFrontPicTable[species].data, dest);
     }
     else if (species > NUM_SPECIES) // is species unknown? draw the ? icon
     {

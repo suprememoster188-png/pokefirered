@@ -3,6 +3,7 @@
 #include "mail_data.h"
 #include "pokemon_icon.h"
 #include "graphics.h"
+#include "pokemon.h"
 
 #define POKE_ICON_BASE_PAL_TAG 56000
 
@@ -302,7 +303,7 @@ const u8 *const gMonIconTable[] = {
     [SPECIES_OLD_UNOWN_W] = gMonIcon_QuestionMark,
     [SPECIES_OLD_UNOWN_X] = gMonIcon_QuestionMark,
     [SPECIES_OLD_UNOWN_Y] = gMonIcon_QuestionMark,
-    [SPECIES_OLD_UNOWN_Z] = gMonIcon_QuestionMark,
+    [SPECIES_OLD_UNOWN_Z] = gMonIcon_TaurosFemale,
     [SPECIES_TREECKO]     = gMonIcon_Treecko,
     [SPECIES_GROVYLE]     = gMonIcon_Grovyle,
     [SPECIES_SCEPTILE]    = gMonIcon_Sceptile,
@@ -745,7 +746,7 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_OLD_UNOWN_W] = 0,
     [SPECIES_OLD_UNOWN_X] = 0,
     [SPECIES_OLD_UNOWN_Y] = 0,
-    [SPECIES_OLD_UNOWN_Z] = 0,
+    [SPECIES_OLD_UNOWN_Z] = 2,
     [SPECIES_TREECKO]     = 1,
     [SPECIES_GROVYLE]     = 0,
     [SPECIES_SCEPTILE]    = 1,
@@ -1071,7 +1072,7 @@ u16 GetIconSpecies(u16 species, u32 personality)
         if (species > NUM_SPECIES)
             result = SPECIES_NONE;
         else
-            result = species;
+            result = GetGenderGfxSpecies(species, personality);
     }
 
     return result;

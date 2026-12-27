@@ -2746,6 +2746,26 @@ u8 GetGenderFromSpeciesAndPersonality(u16 species, u32 personality)
         return MON_MALE;
 }
 
+// Species whose females have their own front, back and icon art.
+// The female art lives in an unused species slot; palette, name and stats stay shared.
+static const u16 sGenderGfxSpecies[][2] =
+{
+    {SPECIES_TAUROS, SPECIES_TAUROS_FEMALE_GFX},
+};
+
+u16 GetGenderGfxSpecies(u16 species, u32 personality)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sGenderGfxSpecies); i++)
+    {
+        if (sGenderGfxSpecies[i][0] == species && GetGenderFromSpeciesAndPersonality(species, personality) == MON_FEMALE)
+            return sGenderGfxSpecies[i][1];
+    }
+
+    return species;
+}
+
 void SetMultiuseSpriteTemplateToPokemon(u16 speciesTag, u8 battlerPosition)
 {
     if (gMonSpritesGfxPtr != NULL)
