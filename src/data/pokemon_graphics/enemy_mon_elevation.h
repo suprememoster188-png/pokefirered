@@ -12,7 +12,6 @@ const u8 gEnemyMonElevation[NUM_SPECIES] =
     [SPECIES_GOLBAT] = 8,
     [SPECIES_VENOMOTH] = 8,
     [SPECIES_GEODUDE] = 16,
-    [SPECIES_MAGNETON] = 8,
     [SPECIES_GASTLY] = 4,
     [SPECIES_HAUNTER] = 4,
     [SPECIES_VOLTORB] = 10,
