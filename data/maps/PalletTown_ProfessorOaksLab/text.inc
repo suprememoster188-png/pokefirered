@@ -107,10 +107,10 @@ PalletTown_ProfessorOaksLab_Text_OakChoosingCharmander::
     .string "FIRE POKéMON TALUCO?$"
 
 PalletTown_ProfessorOaksLab_Text_OakChoosingSquirtle::
-    .string "Hm! SQUIRTLE is your choice.\n"
+    .string "Hm! UÇAMUD is your choice.\n"
     .string "It's one worth raising.\p"
     .string "So, {PLAYER}, you've decided on the\n"
-    .string "WATER POKéMON SQUIRTLE?$"
+    .string "WATER POKéMON UÇAMUD?$"
 
 PalletTown_ProfessorOaksLab_Text_OakChoosingBulbasaur::
     .string "I see! ORVALHINY is your choice.\n"
