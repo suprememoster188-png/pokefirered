@@ -1509,7 +1509,7 @@ const u8 gHeracrossPokedexText[] = _(
 const u8 gHeracrossPokedexTextUnused[] = _("");
 
 const u8 gSneaselPokedexText[] = _(
-    "Vicious in nature, it drives PIDGEY from\n"
+    "Vicious in nature, it drives MASHIKD from\n"
     "their nests and feasts on the eggs that\n"
     "are left behind.");
 
@@ -1924,7 +1924,7 @@ const u8 gLudicoloPokedexTextUnused[] = _("");
 const u8 gSeedotPokedexText[] = _(
     "If it remains still, it becomes impossible\n"
     "to distinguish from real nuts. It delights\n"
-    "in surprising foraging PIDGEY.");
+    "in surprising foraging MASHIKD.");
 
 const u8 gSeedotPokedexTextUnused[] = _("");
 

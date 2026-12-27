@@ -3,7 +3,7 @@ Route13_Text_SebastianIntro::
     .string "with you!$"
 
 Route13_Text_SebastianDefeat::
-    .string "My PIDGEY and PIDGEOTTO combo\n"
+    .string "My MASHIKD and PIDGEOTTO combo\n"
     .string "lost?$"
 
 Route13_Text_SebastianPostBattle::
@@ -109,7 +109,7 @@ Route13_Text_RobertDefeat::
     .string "Out of power!$"
 
 Route13_Text_RobertPostBattle::
-    .string "I wish I could fly like PIDGEY and\n"
+    .string "I wish I could fly like MASHIKD and\n"
     .string "PIDGEOTTO…$"
 
 Route13_Text_LookToLeftOfThatPost::

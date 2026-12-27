@@ -164,7 +164,7 @@ const u8 gFearowPokedexTextUnused[] = _("");
 
 const u8 gEkansPokedexText[] = _(
     "Moving silently and stealthily, it eats\n"
-    "the eggs of birds, such as PIDGEY\n"
+    "the eggs of birds, such as MASHIKD\n"
     "and SPEAROW, whole.");
 
 const u8 gEkansPokedexTextUnused[] = _("");
@@ -1915,7 +1915,7 @@ const u8 gLudicoloPokedexTextUnused[] = _("");
 const u8 gSeedotPokedexText[] = _(
     "If it remains still, it becomes impossible\n"
     "to distinguish from real nuts. It delights\n"
-    "in surprising foraging PIDGEY.");
+    "in surprising foraging MASHIKD.");
 
 const u8 gSeedotPokedexTextUnused[] = _("");
 

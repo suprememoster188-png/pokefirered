@@ -4,7 +4,7 @@ Pokedude_Text_SpeedierBattlerGoesFirst::
 
 Pokedude_Text_MyRattataFasterThanPidgey::
 	.string "It looks like my RATTATA was\n"
-	.string "faster than the PIDGEY.$"
+	.string "faster than the MASHIKD.$"
 
 Pokedude_Text_BattlersTakeTurnsAttacking::
 	.string "The battlers take turns attacking\n"

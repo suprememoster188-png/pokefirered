@@ -63,7 +63,7 @@ Route8_Text_AndreaDefeat::
     .string "Meeeeyow!$"
 
 Route8_Text_AndreaPostBattle::
-    .string "I think PIDGEY and RATTATA are\n"
+    .string "I think MASHIKD and RATTATA are\n"
     .string "cute, too!$"
 
 Route8_Text_MeganIntro::
