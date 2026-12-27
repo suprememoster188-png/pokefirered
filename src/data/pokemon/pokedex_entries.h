@@ -4032,7 +4032,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MANECTRIC] =
     {
-        .categoryName = _("DISCHARGE"),
+        .categoryName = _("MACHINE"),
         .height = 15,
         .weight = 402,
         .description = gManectricPokedexText,

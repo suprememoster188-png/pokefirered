@@ -2181,9 +2181,9 @@ const u8 gElectrikePokedexText[] = _(
 const u8 gElectrikePokedexTextUnused[] = _("");
 
 const u8 gManectricPokedexText[] = _(
-    "It rarely appears before people.\n"
-    "It is said to nest where lightning has\n"
-    "fallen.");
+    "Evolui com a THUNDER STONE. Os símbolos\n"
+    "do corpo brilham quando ele acumula\n"
+    "energia dentro da armadura.");
 
 const u8 gManectricPokedexTextUnused[] = _("");
 

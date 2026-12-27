@@ -255,7 +255,7 @@ gCryTable::
 	cry Cry_Roselia
 	cry Cry_Torkoal
 	cry Cry_Electrike
-	cry Cry_Manectric
+	cry Cry_Magneton
 	cry Cry_Duskull
 	cry Cry_Latias
 	cry Cry_Wynaut
@@ -646,7 +646,7 @@ gCryTable_Reverse::
 	cry_reverse Cry_Roselia
 	cry_reverse Cry_Torkoal
 	cry_reverse Cry_Electrike
-	cry_reverse Cry_Manectric
+	cry_reverse Cry_Magneton
 	cry_reverse Cry_Duskull
 	cry_reverse Cry_Latias
 	cry_reverse Cry_Wynaut
