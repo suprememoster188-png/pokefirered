@@ -3,7 +3,7 @@ Route13_Text_SebastianIntro::
     .string "with you!$"
 
 Route13_Text_SebastianDefeat::
-    .string "My MASHIKD and PIDGEOTTO combo\n"
+    .string "My MASHIKD and PIERDAW combo\n"
     .string "lost?$"
 
 Route13_Text_SebastianPostBattle::
@@ -110,7 +110,7 @@ Route13_Text_RobertDefeat::
 
 Route13_Text_RobertPostBattle::
     .string "I wish I could fly like MASHIKD and\n"
-    .string "PIDGEOTTO…$"
+    .string "PIERDAW…$"
 
 Route13_Text_LookToLeftOfThatPost::
     .string "TRAINER TIPS\p"
