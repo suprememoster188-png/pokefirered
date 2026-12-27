@@ -1,7 +1,7 @@
 const u8 gSpeciesNames[][POKEMON_NAME_LENGTH + 1] = {
     [SPECIES_NONE] = _("??????????"),
     [SPECIES_BULBASAUR] = _("ORVALHINY"),
-    [SPECIES_IVYSAUR] = _("IVYSAUR"),
+    [SPECIES_IVYSAUR] = _("SOLERVINE"),
     [SPECIES_VENUSAUR] = _("VENUSAUR"),
     [SPECIES_CHARMANDER] = _("CHARMANDER"),
     [SPECIES_CHARMELEON] = _("CHARMELEON"),
