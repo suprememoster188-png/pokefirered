@@ -576,7 +576,7 @@ const u8 gMagnemitePokedexText[] = _(
 const u8 gMagnemitePokedexTextUnused[] = _("");
 
 const u8 gMagnetonPokedexText[] = _(
-    "Formed by several MAGNEMITE linked\n"
+    "Formed by several PEAA01 linked\n"
     "together. They frequently appear when\n"
     "sunspots flare up.");
 

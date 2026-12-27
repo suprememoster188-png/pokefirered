@@ -574,7 +574,7 @@ const u8 gMagnemitePokedexTextUnused[] = _("");
 
 const u8 gMagnetonPokedexText[] = _(
     "A linked cluster formed of several\n"
-    "MAGNEMITE. It discharges powerful\n"
+    "PEAA01. It discharges powerful\n"
     "magnetic waves at high voltage.");
 
 const u8 gMagnetonPokedexTextUnused[] = _("");

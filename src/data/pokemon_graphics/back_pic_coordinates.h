@@ -407,8 +407,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_MAGNEMITE] =
     {
-        .size = MON_COORDS_SIZE(32, 24),
-        .y_offset = 20,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_MAGNETON] =
     {
