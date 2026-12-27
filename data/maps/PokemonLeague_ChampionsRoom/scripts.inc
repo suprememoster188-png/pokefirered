@@ -37,6 +37,7 @@ PokemonLeague_ChampionsRoom_OnWarp::
 
 PokemonLeague_ChampionsRoom_EventScript_TurnPlayerNorth::
 	turnobject LOCALID_PLAYER, DIR_NORTH
+	setflag FLAG_TEMP_6 @ the room is empty until the cutscene is over
 	end
 
 PokemonLeague_ChampionsRoom_OnFrame::
@@ -50,6 +51,18 @@ PokemonLeague_ChampionsRoom_EventScript_EnterRoom::
 	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerEnter
 	waitmovement 0
 	delay 20
+	goto_if_questlog PokemonLeague_ChampionsRoom_EventScript_ShowRival
+	fadeoutbgm 1
+	fadescreen FADE_TO_BLACK
+	clearflag FLAG_TEMP_6
+	addobject LOCALID_CHAMPIONS_ROOM_RIVAL
+	special DoChampionGateScene
+	waitstate
+	goto PokemonLeague_ChampionsRoom_EventScript_Speech
+PokemonLeague_ChampionsRoom_EventScript_ShowRival::
+	clearflag FLAG_TEMP_6
+	addobject LOCALID_CHAMPIONS_ROOM_RIVAL
+PokemonLeague_ChampionsRoom_EventScript_Speech::
 	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_Intro
 	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_RematchIntro
 	goto_if_questlog PokemonLeague_ChampionsRoom_EventScript_QuestLogEnd

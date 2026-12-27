@@ -228,6 +228,7 @@ SECTIONS {
         src/hall_of_fame.o(.text);
         src/credits.o(.text);
         src/diploma.o(.text);
+        src/champion_scene.o(.text);
         src/save_failed_screen.o(.text);
         src/clear_save_data_screen.o(.text);
         src/evolution_graphics.o(.text);
@@ -524,6 +525,7 @@ SECTIONS {
         src/hall_of_fame.o(.rodata);
         src/credits.o(.rodata);
         src/diploma.o(.rodata);
+        src/champion_scene.o(.rodata);
         src/strings.o(.rodata);
         src/save_failed_screen.o(.rodata);
         src/clear_save_data_screen.o(.rodata);
@@ -965,6 +967,7 @@ SECTIONS {
         sound/songs/midi/mus_trainer_tower.o(.rodata);
         sound/songs/midi/mus_slow_pallet.o(.rodata);
         sound/songs/midi/mus_teachy_tv_menu.o(.rodata);
+        sound/songs/midi/mus_champion_gate.o(.rodata);
     } > ROM =0
 
     lib_rodata :
