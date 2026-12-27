@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "gflib.h"
 #include "item.h"
 #include "util.h"
@@ -4602,7 +4603,8 @@ static void Cmd_jumpifcantswitch(void)
             if (GetMonData(&party[i], MON_DATA_HP) != 0
              && GetMonData(&party[i], MON_DATA_SPECIES) != SPECIES_NONE
              && !GetMonData(&party[i], MON_DATA_IS_EGG)
-             && i != gBattlerPartyIndexes[battlerIn1] && i != gBattlerPartyIndexes[battlerIn2])
+             && i != gBattlerPartyIndexes[battlerIn1] && i != gBattlerPartyIndexes[battlerIn2]
+             && Cogilys_CanBattlerUseSlot(gActiveBattler, i))
                 break;
         }
 
@@ -6944,7 +6946,8 @@ static void Cmd_forcerandomswitch(void)
 
         // Fails if there's only 1 mon left in single battle or there's less than 3 left in non-multi double battle.
         if ((valid < 2 && (gBattleTypeFlags & (BATTLE_TYPE_DOUBLE | BATTLE_TYPE_MULTI)) != BATTLE_TYPE_DOUBLE)
-         || (valid < 3 && (gBattleTypeFlags & BATTLE_TYPE_DOUBLE) && !(gBattleTypeFlags & BATTLE_TYPE_MULTI)))
+         || (valid < 3 && (gBattleTypeFlags & BATTLE_TYPE_DOUBLE) && !(gBattleTypeFlags & BATTLE_TYPE_MULTI))
+         || (Cogilys_HasPartner() && HasNoMonsToSwitch(gBattlerTarget, PARTY_SIZE, PARTY_SIZE)))
         {
             gBattlescriptCurrInstr = T1_READ_PTR(gBattlescriptCurrInstr + 1);
         }
@@ -6974,6 +6977,7 @@ static void Cmd_forcerandomswitch(void)
                     }
                     while (i == gBattlerPartyIndexes[gBattlerTarget]
                         || i == gBattlerPartyIndexes[gBattlerTarget ^ 2]
+                        || !Cogilys_CanBattlerUseSlot(gBattlerTarget, i)
                         || !MON_CAN_BATTLE(&party[i]));
                 }
                 else

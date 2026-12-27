@@ -229,6 +229,7 @@ SECTIONS {
         src/credits.o(.text);
         src/diploma.o(.text);
         src/champion_scene.o(.text);
+        src/cogilys.o(.text);
         src/save_failed_screen.o(.text);
         src/clear_save_data_screen.o(.text);
         src/evolution_graphics.o(.text);
@@ -352,6 +353,12 @@ SECTIONS {
         *libgcc.a:_udivdi3.o(.text);
         *libgcc.a:_udivsi3.o(.text);
         *libgcc.a:_umodsi3.o(.text);
+        *libgcc.a:_umoddi3.o(.text);
+        *libgcc.a:_moddi3.o(.text);
+        *libgcc.a:_ucmpdi2.o(.text);
+        *libgcc.a:_cmpdi2.o(.text);
+        *libgcc.a:_ashldi3.o(.text);
+        *libgcc.a:_ashrdi3.o(.text);
         *libgcc.a:dp-bit.o(.text);
         *libgcc.a:fp-bit.o(.text);
         *libgcc.a:_lshrdi3.o(.text);
@@ -526,6 +533,7 @@ SECTIONS {
         src/credits.o(.rodata);
         src/diploma.o(.rodata);
         src/champion_scene.o(.rodata);
+        src/cogilys.o(.rodata);
         src/strings.o(.rodata);
         src/save_failed_screen.o(.rodata);
         src/clear_save_data_screen.o(.rodata);
@@ -968,6 +976,7 @@ SECTIONS {
         sound/songs/midi/mus_slow_pallet.o(.rodata);
         sound/songs/midi/mus_teachy_tv_menu.o(.rodata);
         sound/songs/midi/mus_champion_gate.o(.rodata);
+        sound/songs/midi/mus_cogilys.o(.rodata);
     } > ROM =0
 
     lib_rodata :
@@ -982,6 +991,7 @@ SECTIONS {
         src/isagbprn.o(.rodata);
         *libgcc.a:_divdi3.o(.rodata);
         *libgcc.a:_udivdi3.o(.rodata);
+        *libgcc.a:_umoddi3.o(.rodata);
         *libc.a:memcpy.o(.rodata);
         *libc.a:memset.o(.rodata);
         *libc.a:strcmp.o(.rodata);

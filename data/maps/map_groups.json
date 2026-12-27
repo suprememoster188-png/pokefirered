@@ -42,7 +42,8 @@
     "gMapGroup_IndoorFiveIslandRoute",
     "gMapGroup_IndoorTwoIslandRoute",
     "gMapGroup_IndoorSixIslandRoute",
-    "gMapGroup_IndoorSevenIslandRoute"
+    "gMapGroup_IndoorSevenIslandRoute",
+    "gMapGroup_IndoorCogilys"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -304,7 +305,8 @@
     "SevenIsland_TrainerTower",
     "SevenIsland_SevaultCanyon_Entrance",
     "SevenIsland_SevaultCanyon",
-    "SevenIsland_TanobyRuins"
+    "SevenIsland_TanobyRuins",
+    "CogilysCity"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",
@@ -619,5 +621,16 @@
     "SevenIsland_SevaultCanyon_Entrance",
     "SevenIsland_SevaultCanyon",
     "SevenIsland_TanobyRuins"
+  ],
+  "gMapGroup_IndoorCogilys": [
+    "CogilysCity_PokemonCenter_1F",
+    "CogilysCity_PokemonCenter_2F",
+    "CogilysCity_Tower_Lobby",
+    "CogilysCity_Tower_Arena",
+    "CogilysCity_Restaurant",
+    "CogilysCity_Hotel",
+    "CogilysCity_House1",
+    "CogilysCity_House2",
+    "CogilysCity_House3"
   ]
 }

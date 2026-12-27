@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "gflib.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -5925,6 +5926,12 @@ static bool8 TrySwitchInPokemon(void)
     {
         StringCopy(gStringVar1, GetTrainerPartnerName());
         StringExpandPlaceholders(gStringVar4, gText_CantSwitchWithAlly);
+        return FALSE;
+    }
+    if (!Cogilys_CanBattlerUseSlot(gBattlerInMenuId, GetPartyIdFromBattleSlot(slot)))
+    {
+        GetMonNickname(&gPlayerParty[slot], gStringVar1);
+        StringExpandPlaceholders(gStringVar4, gText_CogilysPartnerMon);
         return FALSE;
     }
     if (GetMonData(&gPlayerParty[slot], MON_DATA_HP) == 0)

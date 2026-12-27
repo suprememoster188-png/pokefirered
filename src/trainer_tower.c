@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "gflib.h"
 #include "util.h"
 #include "event_data.h"
@@ -444,16 +445,25 @@ void CallTrainerTowerFunc(void)
 
 u8 GetTrainerTowerOpponentClass(void)
 {
+    if (Cogilys_InBattle())
+        return Cogilys_GetOpponentClass();
     return gFacilityClassToTrainerClass[sTrainerTowerOpponent->facilityClass];
 }
 
 void GetTrainerTowerOpponentName(u8 *dest)
 {
+    if (Cogilys_InBattle())
+    {
+        Cogilys_CopyOpponentName(dest);
+        return;
+    }
     StringCopyN(dest, sTrainerTowerOpponent->name, 11);
 }
 
 u8 GetTrainerTowerTrainerFrontSpriteId(void)
 {
+    if (Cogilys_InBattle())
+        return Cogilys_GetOpponentPic(gActiveBattler);
     return gFacilityClassToPicIndex[sTrainerTowerOpponent->facilityClass];
 }
 
@@ -493,6 +503,11 @@ void FreeTrainerTowerBattleStruct(void)
 
 void GetTrainerTowerOpponentWinText(u8 *dest, u8 opponentIdx)
 {
+    if (Cogilys_InBattle())
+    {
+        StringCopy(dest, Cogilys_GetEndText(TRUE, opponentIdx));
+        return;
+    }
     VarSet(VAR_TEMP_3, opponentIdx);
     TrainerTowerGetOpponentTextColor(sTrainerTowerOpponent->battleType, sTrainerTowerOpponent->facilityClass);
     if (opponentIdx == 0)
@@ -503,6 +518,11 @@ void GetTrainerTowerOpponentWinText(u8 *dest, u8 opponentIdx)
 
 void GetTrainerTowerOpponentLoseText(u8 *dest, u8 opponentIdx)
 {
+    if (Cogilys_InBattle())
+    {
+        StringCopy(dest, Cogilys_GetEndText(FALSE, opponentIdx));
+        return;
+    }
     VarSet(VAR_TEMP_3, opponentIdx);
     TrainerTowerGetOpponentTextColor(sTrainerTowerOpponent->battleType, sTrainerTowerOpponent->facilityClass);
     if (opponentIdx == 0)

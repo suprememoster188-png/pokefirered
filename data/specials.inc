@@ -453,4 +453,15 @@ gSpecials::
 	def_special LoopWingFlapSound
 	def_special CreateEnemyEventMon
 	def_special DoChampionGateScene
+	def_special Cogilys_CountBadges
+	def_special Cogilys_CheckEntry
+	def_special Cogilys_BeginTournament
+	def_special Cogilys_NextOpponent
+	def_special Cogilys_StartBattle
+	def_special Cogilys_FinishBattle
+	def_special Cogilys_GivePrize
+	def_special Cogilys_MakeCode
+	def_special Cogilys_EnterCode
+	def_special Cogilys_ReadCode
+	def_special Cogilys_BeginCodeBattle
 gSpecialsEnd::

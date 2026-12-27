@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "item.h"
 #include "text.h"
 #include "util.h"
@@ -1592,7 +1593,8 @@ bool8 HasNoMonsToSwitch(u8 battler, u8 partyIdBattlerOn1, u8 partyIdBattlerOn2)
              && GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG) != SPECIES_NONE
              && GetMonData(&party[i], MON_DATA_SPECIES_OR_EGG) != SPECIES_EGG
              && i != partyIdBattlerOn1 && i != partyIdBattlerOn2
-             && i != *(gBattleStruct->monToSwitchIntoId + flankId) && i != playerId[gBattleStruct->monToSwitchIntoId])
+             && i != *(gBattleStruct->monToSwitchIntoId + flankId) && i != playerId[gBattleStruct->monToSwitchIntoId]
+             && Cogilys_CanBattlerUseSlot(battler, i))
                 break;
         }
         return (i == PARTY_SIZE);

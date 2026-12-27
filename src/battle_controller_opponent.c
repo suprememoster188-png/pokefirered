@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "gflib.h"
 #include "data.h"
 #include "m4a.h"
@@ -1118,6 +1119,13 @@ static void DoSwitchOutAnimation(void)
     }
 }
 
+static s16 GetTrainerPicX(void)
+{
+    if (!Cogilys_HasTwoOpponents())
+        return 176;
+    return GetBattlerPosition(gActiveBattler) == B_POSITION_OPPONENT_LEFT ? 200 : 152;
+}
+
 static void OpponentHandleDrawTrainerPic(void)
 {
     u32 trainerPicId;
@@ -1135,7 +1143,7 @@ static void OpponentHandleDrawTrainerPic(void)
     DecompressTrainerFrontPic(trainerPicId, gActiveBattler);
     SetMultiuseSpriteTemplateToTrainerBack(trainerPicId, GetBattlerPosition(gActiveBattler));
     gBattlerSpriteIds[gActiveBattler] = CreateSprite(&gMultiuseSpriteTemplate,
-                                                     176,
+                                                     GetTrainerPicX(),
                                                      (8 - gTrainerFrontPicCoords[trainerPicId].size) * 4 + 40,
                                                      GetBattlerSpriteSubpriority(gActiveBattler));
     gSprites[gBattlerSpriteIds[gActiveBattler]].x2 = -DISPLAY_WIDTH;
@@ -1628,6 +1636,18 @@ static void OpponentHandleIntroTrainerBallThrow(void)
     u8 paletteNum;
     u8 taskId;
 
+    if (Cogilys_HasTwoOpponents())
+    {
+        // The other trainer leaves together, before that sprite slot gets a Pokémon.
+        struct Sprite *sprite = &gSprites[gBattlerSpriteIds[BATTLE_PARTNER(gActiveBattler)]];
+
+        SetSpritePrimaryCoordsFromSecondaryCoords(sprite);
+        sprite->data[0] = 35;
+        sprite->data[2] = 280;
+        sprite->data[4] = sprite->y;
+        sprite->callback = StartAnimLinearTranslation;
+        StoreSpriteCallbackInData6(sprite, SpriteCB_FreeOpponentSprite);
+    }
     SetSpritePrimaryCoordsFromSecondaryCoords(&gSprites[gBattlerSpriteIds[gActiveBattler]]);
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[0] = 35;
     gSprites[gBattlerSpriteIds[gActiveBattler]].data[2] = 280;

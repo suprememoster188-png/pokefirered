@@ -1511,6 +1511,7 @@
 #define FLAG_0x8F2                                                  (SYS_FLAGS + 0xF2)
 #define FLAG_0x8F3                                                  (SYS_FLAGS + 0xF3)
 #define FLAG_0x8F4                                                  (SYS_FLAGS + 0xF4)
+#define FLAG_WORLD_MAP_COGILYS_CITY FLAG_0x8F5
 #define FLAG_0x8F5                                                  (SYS_FLAGS + 0xF5)
 #define FLAG_0x8F6                                                  (SYS_FLAGS + 0xF6)
 #define FLAG_0x8F7                                                  (SYS_FLAGS + 0xF7)

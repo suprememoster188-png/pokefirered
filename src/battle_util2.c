@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "bg.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -8,7 +9,7 @@
 
 void AllocateBattleResources(void)
 {
-    if (gBattleTypeFlags & BATTLE_TYPE_TRAINER_TOWER)
+    if (gBattleTypeFlags & BATTLE_TYPE_TRAINER_TOWER && !Cogilys_InBattle())
         InitTrainerTowerBattleStruct();
     if (gBattleTypeFlags & BATTLE_TYPE_POKEDUDE)
     {
@@ -42,7 +43,7 @@ void AllocateBattleResources(void)
 
 void FreeBattleResources(void)
 {
-    if (gBattleTypeFlags & BATTLE_TYPE_TRAINER_TOWER)
+    if (gBattleTypeFlags & BATTLE_TYPE_TRAINER_TOWER && !Cogilys_InBattle())
         FreeTrainerTowerBattleStruct();
     if (gBattleTypeFlags & BATTLE_TYPE_POKEDUDE)
     {

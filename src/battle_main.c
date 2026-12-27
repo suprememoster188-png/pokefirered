@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "gflib.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -2595,7 +2596,8 @@ static void BattleIntroDrawTrainersOrMonsSprites(void)
 
         if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
         {
-            if (GetBattlerPosition(gActiveBattler) == B_POSITION_OPPONENT_LEFT)
+            if (GetBattlerPosition(gActiveBattler) == B_POSITION_OPPONENT_LEFT
+             || (Cogilys_HasTwoOpponents() && GetBattlerPosition(gActiveBattler) == B_POSITION_OPPONENT_RIGHT))
             {
                 BtlController_EmitDrawTrainerPic(BUFFER_A);
                 MarkBattlerForControllerExec(gActiveBattler);

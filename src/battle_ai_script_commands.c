@@ -316,11 +316,8 @@ void BattleAI_SetupAIData(void)
     // Decide a random target battlerId in doubles.
     if (gBattleTypeFlags & BATTLE_TYPE_DOUBLE)
     {
-#ifndef BUGFIX
-        gBattlerTarget = (Random() & BIT_FLANK);
-#else
+        // The partner in Cogilys thinks with this too, so aim at the side opposite to the user.
         gBattlerTarget = (Random() & BIT_FLANK) + BATTLE_OPPOSITE(GetBattlerSide(gActiveBattler));
-#endif
 
         if (gAbsentBattlerFlags & gBitTable[gBattlerTarget])
             gBattlerTarget ^= BIT_FLANK;

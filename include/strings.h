@@ -1384,6 +1384,8 @@ extern const u8 gText_MoveOkBack[];
 extern const u8 gText_AlphabetUpperLower[];
 extern const u8 gText_YourName[];
 extern const u8 gText_BoxName[];
+extern const u8 gText_FriendCode[];
+extern const u8 gText_CogilysPartnerMon[];
 extern const u8 gText_PkmnsNickname[];
 extern const u8 gText_RivalsName[];
 

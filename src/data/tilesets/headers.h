@@ -746,3 +746,13 @@ const struct Tileset gTileset_HallOfFame =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_Cogilys =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Cogilys,
+    .palettes = gTilesetPalettes_Cogilys,
+    .metatiles = gMetatiles_Cogilys,
+    .metatileAttributes = gMetatileAttributes_Cogilys,
+    .callback = NULL,
+};

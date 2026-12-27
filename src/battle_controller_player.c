@@ -1,4 +1,6 @@
 #include "global.h"
+#include "cogilys.h"
+#include "battle_ai_script_commands.h"
 #include "gflib.h"
 #include "data.h"
 #include "item.h"
@@ -2409,10 +2411,59 @@ static void HandleChooseActionAfterDma3(void)
     }
 }
 
+// The trainer beside the player in Cogilys: same controller, but the AI makes the choices.
+static bool8 IsAiPartner(void)
+{
+    return Cogilys_HasPartner() && GetBattlerPosition(gActiveBattler) == B_POSITION_PLAYER_RIGHT;
+}
+
+static void PartnerChooseMove(void)
+{
+    struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
+    u8 chosenMoveId;
+    u8 target;
+
+    BattleAI_SetupAIData();
+    chosenMoveId = BattleAI_ChooseMoveOrAction();
+    target = gBattleMoves[moveInfo->moves[chosenMoveId]].target;
+    if (target & (MOVE_TARGET_USER_OR_SELECTED | MOVE_TARGET_USER))
+        gBattlerTarget = gActiveBattler;
+    if (target & MOVE_TARGET_BOTH)
+    {
+        gBattlerTarget = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
+        if (gAbsentBattlerFlags & gBitTable[gBattlerTarget])
+            gBattlerTarget = GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT);
+    }
+    BtlController_EmitTwoReturnValues(1, 10, chosenMoveId | (gBattlerTarget << 8));
+    PlayerBufferExecCompleted();
+}
+
+static void PartnerChoosePokemon(void)
+{
+    s32 i;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (Cogilys_CanBattlerUseSlot(gActiveBattler, i)
+         && i != gBattlerPartyIndexes[gActiveBattler]
+         && GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) != SPECIES_NONE
+         && GetMonData(&gPlayerParty[i], MON_DATA_HP) != 0)
+            break;
+    }
+    BtlController_EmitChosenMonReturnValue(1, i, gBattleStruct->battlerPartyOrders[gActiveBattler]);
+    PlayerBufferExecCompleted();
+}
+
 static void PlayerHandleChooseAction(void)
 {
     s32 i;
 
+    if (IsAiPartner())
+    {
+        BtlController_EmitTwoReturnValues(1, B_ACTION_USE_MOVE, BATTLE_OPPOSITE(gActiveBattler) << 8);
+        PlayerBufferExecCompleted();
+        return;
+    }
     gBattlerControllerFuncs[gActiveBattler] = HandleChooseActionAfterDma3;
     BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
     BattlePutTextOnWindow(gText_BattleMenu, B_WIN_ACTION_MENU);
@@ -2439,6 +2490,11 @@ static void HandleChooseMoveAfterDma3(void)
 
 static void PlayerHandleChooseMove(void)
 {
+    if (IsAiPartner())
+    {
+        PartnerChooseMove();
+        return;
+    }
     InitMoveSelectionsVarsAndStrings();
     gBattlerControllerFuncs[gActiveBattler] = HandleChooseMoveAfterDma3;
 }
@@ -2468,6 +2524,11 @@ static void PlayerHandleChoosePokemon(void)
 {
     s32 i;
 
+    if (IsAiPartner())
+    {
+        PartnerChoosePokemon();
+        return;
+    }
     gBattleControllerData[gActiveBattler] = CreateTask(TaskDummy, 0xFF);
     gTasks[gBattleControllerData[gActiveBattler]].data[0] = gBattleBufferA[gActiveBattler][1] & 0xF;
     *(&gBattleStruct->battlerPreventingSwitchout) = gBattleBufferA[gActiveBattler][1] >> 4;

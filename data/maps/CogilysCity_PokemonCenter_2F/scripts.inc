@@ -1,0 +1,124 @@
+CogilysCity_PokemonCenter_2F_MapScripts::
+	.byte 0
+
+CogilysCity_PokemonCenter_2F_EventScript_Attendant::
+	lock
+	faceplayer
+	msgbox CogilysCity_PokemonCenter_2F_Text_Welcome
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+
+CogilysCity_PokemonCenter_2F_EventScript_Computer::
+	lockall
+	playse SE_PC_LOGIN
+	msgbox CogilysCity_PokemonCenter_2F_Text_ComputerOn
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+
+CogilysCity_PokemonCenter_2F_EventScript_Menu::
+	message CogilysCity_PokemonCenter_2F_Text_WhatToDo
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_COGILYS_CODE, FALSE
+	switch VAR_RESULT
+	case 0, CogilysCity_PokemonCenter_2F_EventScript_MakeCode
+	case 1, CogilysCity_PokemonCenter_2F_EventScript_EnterCode
+	goto CogilysCity_PokemonCenter_2F_EventScript_Leave
+
+CogilysCity_PokemonCenter_2F_EventScript_MakeCode::
+	special Cogilys_MakeCode
+	playse SE_PIN
+	msgbox CogilysCity_PokemonCenter_2F_Text_YourCode
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+
+CogilysCity_PokemonCenter_2F_EventScript_EnterCode::
+	msgbox CogilysCity_PokemonCenter_2F_Text_TypeCode
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special Cogilys_EnterCode
+	waitstate
+	special Cogilys_ReadCode
+	copyvar VAR_TEMP_1, VAR_RESULT
+	goto_if_eq VAR_TEMP_1, 0, CogilysCity_PokemonCenter_2F_EventScript_WrongCode
+	playse SE_PIN
+	call_if_eq VAR_TEMP_1, 1, CogilysCity_PokemonCenter_2F_EventScript_ShowTeam1
+	call_if_eq VAR_TEMP_1, 2, CogilysCity_PokemonCenter_2F_EventScript_ShowTeam2
+	call_if_eq VAR_TEMP_1, 3, CogilysCity_PokemonCenter_2F_EventScript_ShowTeam3
+	goto CogilysCity_PokemonCenter_2F_EventScript_ChooseMode
+
+CogilysCity_PokemonCenter_2F_EventScript_ShowTeam1::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Team1
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_ShowTeam2::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Team2
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_ShowTeam3::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Team3
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_WrongCode::
+	playse SE_FAILURE
+	msgbox CogilysCity_PokemonCenter_2F_Text_WrongCode
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+
+CogilysCity_PokemonCenter_2F_EventScript_ChooseMode::
+	message CogilysCity_PokemonCenter_2F_Text_ChooseMode
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_COGILYS_CODE_MODE, FALSE
+	goto_if_ge VAR_RESULT, 3, CogilysCity_PokemonCenter_2F_EventScript_Leave
+	copyvar VAR_0x8004, VAR_RESULT
+	setvar VAR_0x8005, FALSE
+	special Cogilys_CheckEntry
+	goto_if_ne VAR_RESULT, 0, CogilysCity_PokemonCenter_2F_EventScript_NeedTwo
+	goto_if_ne VAR_0x8004, 1, CogilysCity_PokemonCenter_2F_EventScript_StartBattle
+	goto_if_eq VAR_TEMP_1, 1, CogilysCity_PokemonCenter_2F_EventScript_FriendNeedsTwo
+CogilysCity_PokemonCenter_2F_EventScript_StartBattle::
+	special Cogilys_BeginCodeBattle
+	call_if_eq VAR_0x8004, 2, CogilysCity_PokemonCenter_2F_EventScript_AnnounceLeader
+	call_if_ne VAR_0x8004, 2, CogilysCity_PokemonCenter_2F_EventScript_AnnounceFriend
+	closemessage
+	special Cogilys_StartBattle
+	waitstate
+	special Cogilys_FinishBattle
+	call_if_eq VAR_RESULT, TRUE, CogilysCity_PokemonCenter_2F_EventScript_Won
+	call_if_eq VAR_RESULT, FALSE, CogilysCity_PokemonCenter_2F_EventScript_Lost
+	releaseall
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_AnnounceLeader::
+	msgbox CogilysCity_PokemonCenter_2F_Text_AnnounceLeader
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_AnnounceFriend::
+	msgbox CogilysCity_PokemonCenter_2F_Text_AnnounceFriend
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_Won::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Won
+	setvar VAR_RESULT, 9
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_Lost::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Lost
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_NeedTwo::
+	msgbox CogilysCity_PokemonCenter_2F_Text_NeedTwo
+	goto CogilysCity_PokemonCenter_2F_EventScript_ChooseMode
+
+CogilysCity_PokemonCenter_2F_EventScript_FriendNeedsTwo::
+	msgbox CogilysCity_PokemonCenter_2F_Text_FriendNeedsTwo
+	goto CogilysCity_PokemonCenter_2F_EventScript_ChooseMode
+
+CogilysCity_PokemonCenter_2F_EventScript_Leave::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Bye
+	releaseall
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Scientist::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Scientist, MSGBOX_NPC
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Boy::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Boy, MSGBOX_NPC
+	end
+

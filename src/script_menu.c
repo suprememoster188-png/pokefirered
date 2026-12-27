@@ -490,6 +490,38 @@ static const struct MenuAction sMultichoiceList_JoinOrLead[] = {
     { gOtherText_Exit }
 };
 
+static const u8 sText_Cogilys0[] = _("SOLO");
+static const u8 sText_Cogilys1[] = _("EM DUPLA");
+static const u8 sText_Cogilys2[] = _("COM PARCEIRO");
+static const u8 sText_Cogilys3[] = _("SAIR");
+static const u8 sText_Cogilys4[] = _("GERAR CÓDIGO");
+static const u8 sText_Cogilys5[] = _("DIGITAR CÓDIGO");
+static const u8 sText_Cogilys6[] = _("SAIR");
+static const u8 sText_Cogilys7[] = _("1 CONTRA 1");
+static const u8 sText_Cogilys8[] = _("EM DUPLA");
+static const u8 sText_Cogilys9[] = _("AMIGO + VOCÊ");
+static const u8 sText_Cogilys10[] = _("SAIR");
+
+static const struct MenuAction sMultichoiceList_CogilysTournament[] = {
+    { sText_Cogilys0 },
+    { sText_Cogilys1 },
+    { sText_Cogilys2 },
+    { sText_Cogilys3 }
+};
+
+static const struct MenuAction sMultichoiceList_CogilysCode[] = {
+    { sText_Cogilys4 },
+    { sText_Cogilys5 },
+    { sText_Cogilys6 }
+};
+
+static const struct MenuAction sMultichoiceList_CogilysCodeMode[] = {
+    { sText_Cogilys7 },
+    { sText_Cogilys8 },
+    { sText_Cogilys9 },
+    { sText_Cogilys10 }
+};
+
 static const struct MenuAction sMultichoiceList_TrainerTowerMode[] = {
     { gOtherText_Single },
     { gOtherText_Double },
@@ -568,6 +600,9 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_62]                                         = MULTICHOICE(sMultichoiceList_62),
     [MULTICHOICE_JOIN_OR_LEAD]                               = MULTICHOICE(sMultichoiceList_JoinOrLead),
     [MULTICHOICE_TRAINER_TOWER_MODE]                         = MULTICHOICE(sMultichoiceList_TrainerTowerMode),
+    [MULTICHOICE_COGILYS_TOURNAMENT]                         = MULTICHOICE(sMultichoiceList_CogilysTournament),
+    [MULTICHOICE_COGILYS_CODE]                               = MULTICHOICE(sMultichoiceList_CogilysCode),
+    [MULTICHOICE_COGILYS_CODE_MODE]                          = MULTICHOICE(sMultichoiceList_CogilysCodeMode),
 };
 
 // From Cool to Berries goes unused

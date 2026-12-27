@@ -1407,3 +1407,25 @@ const u16 gTilesetPalettes_HallOfFame[][16] =
 	INCBIN_U16("data/tilesets/secondary/hall_of_fame/palettes/14.gbapal"),
 	INCBIN_U16("data/tilesets/secondary/hall_of_fame/palettes/15.gbapal"),
 };
+
+const u32 gTilesetTiles_Cogilys[] = INCBIN_U32("data/tilesets/secondary/cogilys/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_Cogilys[][16] =
+{
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/00.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/01.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/02.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/03.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/04.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/05.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/06.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/07.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/08.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/09.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/10.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/11.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/12.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/13.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/14.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/15.gbapal"),
+};
