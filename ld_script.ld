@@ -230,6 +230,7 @@ SECTIONS {
         src/diploma.o(.text);
         src/champion_scene.o(.text);
         src/cogilys.o(.text);
+        src/outfit.o(.text);
         src/save_failed_screen.o(.text);
         src/clear_save_data_screen.o(.text);
         src/evolution_graphics.o(.text);
@@ -534,6 +535,7 @@ SECTIONS {
         src/diploma.o(.rodata);
         src/champion_scene.o(.rodata);
         src/cogilys.o(.rodata);
+        src/outfit.o(.rodata);
         src/strings.o(.rodata);
         src/save_failed_screen.o(.rodata);
         src/clear_save_data_screen.o(.rodata);

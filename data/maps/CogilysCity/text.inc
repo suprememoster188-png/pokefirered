@@ -1,3 +1,7 @@
+CogilysCity_Text_ClothesSign::
+	.string "LOJA DE ROUPAS\n"
+	.string "Vista o seu POKéMON favorito!$"
+
 CogilysCity_Text_CitySign::
 	.string "COGILYS\n"
 	.string "A cidade onde todo treinador tem\l"

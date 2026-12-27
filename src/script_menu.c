@@ -502,6 +502,87 @@ static const u8 sText_Cogilys8[] = _("EM DUPLA");
 static const u8 sText_Cogilys9[] = _("AMIGO + VOCÊ");
 static const u8 sText_Cogilys10[] = _("SAIR");
 
+static const u8 sText_OutfitKind0[] = _("CHAPÉUS");
+static const u8 sText_OutfitKind1[] = _("CAMISAS");
+static const u8 sText_OutfitKind2[] = _("SAIR");
+
+static const struct MenuAction sMultichoiceList_OutfitKind[] = {
+    { sText_OutfitKind0 },
+    { sText_OutfitKind1 },
+    { sText_OutfitKind2 }
+};
+
+static const u8 sText_OutfitHats0[] = _("AZUL");
+static const u8 sText_OutfitHats1[] = _("VERDE");
+static const u8 sText_OutfitHats2[] = _("AMARELO");
+static const u8 sText_OutfitHats3[] = _("ROSA");
+static const u8 sText_OutfitHats4[] = _("PRETO");
+static const u8 sText_OutfitHats5[] = _("ROXO");
+static const u8 sText_OutfitHats6[] = _("O DE SEMPRE");
+
+static const struct MenuAction sMultichoiceList_OutfitHats[] = {
+    { sText_OutfitHats0 },
+    { sText_OutfitHats1 },
+    { sText_OutfitHats2 },
+    { sText_OutfitHats3 },
+    { sText_OutfitHats4 },
+    { sText_OutfitHats5 },
+    { sText_OutfitHats6 }
+};
+
+static const u8 sText_OutfitShirts10[] = _("ORVALHINY");
+static const u8 sText_OutfitShirts11[] = _("TALUCO");
+static const u8 sText_OutfitShirts12[] = _("UÇAMUD");
+static const u8 sText_OutfitShirts13[] = _("GRECASH");
+static const u8 sText_OutfitShirts14[] = _("MASHIKD");
+static const u8 sText_OutfitShirts15[] = _("VER MAIS");
+static const u8 sText_OutfitShirts16[] = _("A DE SEMPRE");
+
+static const struct MenuAction sMultichoiceList_OutfitShirts1[] = {
+    { sText_OutfitShirts10 },
+    { sText_OutfitShirts11 },
+    { sText_OutfitShirts12 },
+    { sText_OutfitShirts13 },
+    { sText_OutfitShirts14 },
+    { sText_OutfitShirts15 },
+    { sText_OutfitShirts16 }
+};
+
+static const u8 sText_OutfitShirts20[] = _("A CLOUD");
+static const u8 sText_OutfitShirts21[] = _("PEAA01");
+static const u8 sText_OutfitShirts22[] = _("BERNEBTH");
+static const u8 sText_OutfitShirts23[] = _("PAVONÉO");
+static const u8 sText_OutfitShirts24[] = _("KENEDY");
+static const u8 sText_OutfitShirts25[] = _("VOLTAR");
+static const u8 sText_OutfitShirts26[] = _("A DE SEMPRE");
+
+static const struct MenuAction sMultichoiceList_OutfitShirts2[] = {
+    { sText_OutfitShirts20 },
+    { sText_OutfitShirts21 },
+    { sText_OutfitShirts22 },
+    { sText_OutfitShirts23 },
+    { sText_OutfitShirts24 },
+    { sText_OutfitShirts25 },
+    { sText_OutfitShirts26 }
+};
+
+static const u8 sText_CogilysOffline[] = _("TIME DO AMIGO");
+static const u8 sText_CogilysCreateRoom[] = _("GERAR CÓDIGO");
+static const u8 sText_CogilysJoinRoom[] = _("DIGITAR CÓDIGO");
+
+static const struct MenuAction sMultichoiceList_CogilysComputer[] = {
+    { sText_CogilysCreateRoom },
+    { sText_CogilysJoinRoom },
+    { sText_CogilysOffline },
+    { sText_Cogilys3 }
+};
+
+static const struct MenuAction sMultichoiceList_CogilysRoomMode[] = {
+    { sText_Cogilys7 },
+    { sText_Cogilys1 },
+    { sText_Cogilys3 }
+};
+
 static const struct MenuAction sMultichoiceList_CogilysTournament[] = {
     { sText_Cogilys0 },
     { sText_Cogilys1 },
@@ -603,6 +684,12 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_COGILYS_TOURNAMENT]                         = MULTICHOICE(sMultichoiceList_CogilysTournament),
     [MULTICHOICE_COGILYS_CODE]                               = MULTICHOICE(sMultichoiceList_CogilysCode),
     [MULTICHOICE_COGILYS_CODE_MODE]                          = MULTICHOICE(sMultichoiceList_CogilysCodeMode),
+    [MULTICHOICE_COGILYS_COMPUTER]                           = MULTICHOICE(sMultichoiceList_CogilysComputer),
+    [MULTICHOICE_COGILYS_ROOM_MODE]                          = MULTICHOICE(sMultichoiceList_CogilysRoomMode),
+    [MULTICHOICE_OUTFIT_KIND]                                 = MULTICHOICE(sMultichoiceList_OutfitKind),
+    [MULTICHOICE_OUTFIT_HATS]                                 = MULTICHOICE(sMultichoiceList_OutfitHats),
+    [MULTICHOICE_OUTFIT_SHIRTS_1]                             = MULTICHOICE(sMultichoiceList_OutfitShirts1),
+    [MULTICHOICE_OUTFIT_SHIRTS_2]                             = MULTICHOICE(sMultichoiceList_OutfitShirts2),
 };
 
 // From Cool to Berries goes unused

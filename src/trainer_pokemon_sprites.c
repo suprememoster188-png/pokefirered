@@ -1,4 +1,5 @@
 #include "global.h"
+#include "outfit.h"
 #include "gflib.h"
 #include "decompress.h"
 #include "data.h"
@@ -61,6 +62,8 @@ static bool16 DecompressPic(u16 species, u32 personality, bool8 isFrontPic, u8 *
     }
     else
     {
+        if (isFrontPic && Outfit_LoadFrontPic(species, dest))
+            return FALSE;
         if (isFrontPic)
             DecompressPicFromTable(&gTrainerFrontPicTable[species], dest, species);
         else
@@ -95,11 +98,13 @@ void LoadPicPaletteByTagOrSlot(u16 species, u32 otId, u32 personality, u8 palett
         {
             sCreatingSpriteTemplate.paletteTag = TAG_NONE;
             LoadCompressedPalette(gTrainerFrontPicPaletteTable[species].data, OBJ_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
+            Outfit_PatchFrontPalette(species, OBJ_PLTT_ID(paletteSlot));
         }
         else
         {
             sCreatingSpriteTemplate.paletteTag = paletteTag;
             LoadCompressedSpritePalette(&gTrainerFrontPicPaletteTable[species]);
+            Outfit_PatchFrontPalette(species, OBJ_PLTT_ID(IndexOfSpritePaletteTag(gTrainerFrontPicPaletteTable[species].tag)));
         }
     }
 }
@@ -109,7 +114,10 @@ void LoadPicPaletteBySlot(u16 species, u32 otId, u32 personality, u8 paletteSlot
     if (!isTrainer)
         LoadCompressedPalette(GetMonSpritePalFromSpeciesAndPersonality(species, otId, personality), BG_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
     else
+    {
         LoadCompressedPalette(gTrainerFrontPicPaletteTable[species].data, BG_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
+        Outfit_PatchFrontPalette(species, BG_PLTT_ID(paletteSlot));
+    }
 }
 
 void AssignSpriteAnimsTable(bool8 isTrainer)

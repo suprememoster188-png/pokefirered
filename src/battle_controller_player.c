@@ -1,4 +1,5 @@
 #include "global.h"
+#include "outfit.h"
 #include "cogilys.h"
 #include "battle_ai_script_commands.h"
 #include "gflib.h"
@@ -2782,6 +2783,7 @@ static void PlayerHandleIntroTrainerBallThrow(void)
     StartSpriteAnim(&gSprites[gBattlerSpriteIds[gActiveBattler]], 1);
     paletteNum = AllocSpritePalette(0xD6F8);
     LoadCompressedPalette(gTrainerBackPicPaletteTable[gSaveBlock2Ptr->playerGender].data, OBJ_PLTT_ID(paletteNum), PLTT_SIZE_4BPP);
+    Outfit_PatchBackPalette(gSaveBlock2Ptr->playerGender, OBJ_PLTT_ID(paletteNum));
     gSprites[gBattlerSpriteIds[gActiveBattler]].oam.paletteNum = paletteNum;
     taskId = CreateTask(Task_StartSendOutAnim, 5);
     gTasks[taskId].data[0] = gActiveBattler;

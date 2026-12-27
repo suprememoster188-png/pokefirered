@@ -1386,6 +1386,10 @@ extern const u8 gText_YourName[];
 extern const u8 gText_BoxName[];
 extern const u8 gText_FriendCode[];
 extern const u8 gText_CogilysPartnerMon[];
+extern const u8 gText_RoomCode[];
+extern const u8 gText_CogilysRoomWaiting[];
+extern const u8 gText_CogilysRoomSearching[];
+extern const u8 gText_CogilysFriendJoined[];
 extern const u8 gText_PkmnsNickname[];
 extern const u8 gText_RivalsName[];
 

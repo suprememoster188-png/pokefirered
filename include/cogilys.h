@@ -12,4 +12,10 @@ u8 Cogilys_GetOpponentClass(void);
 void Cogilys_CopyOpponentName(u8 *dest);
 const u8 *Cogilys_GetEndText(bool8 opponentWon, u8 opponentIdx);
 
+// Online rooms: wireless battles where only the two games that share a code can meet.
+bool8 Cogilys_HasRoomCode(void);
+void Cogilys_ClearRoomCode(void);
+void Cogilys_SetHostRoomData(void);
+bool8 Cogilys_IsSameRoom(u16 dataSpecies, u8 dataLevel);
+
 #endif // GUARD_COGILYS_H

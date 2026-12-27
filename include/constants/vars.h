@@ -194,8 +194,8 @@
 #define VAR_COGILYS_GATE           0x408C
 #define VAR_COGILYS_TOURNAMENT     0x408D
 #define VAR_COGILYS_MODE           0x408E
-#define VAR_0x408F                 0x408F
-#define VAR_0x4090                 0x4090
+#define VAR_OUTFIT                 0x408F
+#define VAR_OUTFIT_OWNED           0x4090
 #define VAR_0x4091                 0x4091
 #define VAR_0x4092                 0x4092
 #define VAR_0x4093                 0x4093

@@ -18,6 +18,11 @@
       "map": "MAP_ROUTE7",
       "offset": 14,
       "direction": "down"
+    },
+    {
+      "map": "MAP_COGILYS_ROUTE",
+      "offset": 14,
+      "direction": "right"
     }
   ],
   "object_events": [
@@ -322,6 +327,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CogilysCity_EventScript_RestaurantSign"
+    },
+    {
+      "type": "sign",
+      "x": 34,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CogilysCity_EventScript_ClothesSign"
     }
   ]
 }

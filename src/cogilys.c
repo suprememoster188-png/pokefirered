@@ -7,6 +7,7 @@
 #include "battle_transition.h"
 #include "cogilys.h"
 #include "event_data.h"
+#include "link_rfu.h"
 #include "load_save.h"
 #include "naming_screen.h"
 #include "overworld.h"
@@ -66,6 +67,7 @@ struct CogilysState
 
 static EWRAM_DATA struct CogilysState sCogilys = {0};
 static EWRAM_DATA u8 sCode[CODE_LENGTH + 1] = {0};
+static EWRAM_DATA u32 sRoomCode = 0; // 0 when not in a room
 
 static const struct TourneyTrainer sTrainers[] =
 {
@@ -654,6 +656,99 @@ void Cogilys_BeginCodeBattle(void)
     }
     HealPlayerParty();
     SavePlayerParty();
+}
+
+//--------------------------------------------------
+// Online rooms (real wireless battles)
+//--------------------------------------------------
+
+// The room code travels in the wireless broadcast, in the 17 bits that the trading
+// board would use. Four letters out of 19 fill them: 19^4 = 130321 rooms.
+// The parity of the number tells the battle mode, so whoever joins only types the code.
+#define ROOM_LETTERS 4
+
+static const u8 sRoomAlphabet[] = _("BCDFGHJKLMNPQRSTVXZ");
+#define NUM_ROOM_LETTERS (ARRAY_COUNT(sRoomAlphabet) - 1)
+
+static void BufferRoomCode(u8 *dest)
+{
+    s32 i;
+    u32 value = sRoomCode - 1;
+
+    for (i = ROOM_LETTERS - 1; i >= 0; i--)
+    {
+        dest[i] = sRoomAlphabet[value % NUM_ROOM_LETTERS];
+        value /= NUM_ROOM_LETTERS;
+    }
+    dest[ROOM_LETTERS] = EOS;
+}
+
+// VAR_0x8004: battle mode. Buffers the code in STR_VAR_1.
+void Cogilys_CreateRoom(void)
+{
+    u32 numRooms = NUM_ROOM_LETTERS * NUM_ROOM_LETTERS * NUM_ROOM_LETTERS * NUM_ROOM_LETTERS;
+    u32 value = ((Random() << 16) | Random()) % (numRooms / 2);
+
+    sRoomCode = value * 2 + gSpecialVar_0x8004 + 1;
+    BufferRoomCode(gStringVar1);
+}
+
+void Cogilys_EnterRoomCode(void)
+{
+    sCode[0] = EOS;
+    DoNamingScreen(NAMING_SCREEN_ROOM_CODE, sCode, 0, 0, 0, CB2_ReturnToFieldContinueScriptPlayMapMusic);
+}
+
+// VAR_RESULT: FALSE when the text isn't a code. Otherwise buffers it and sets VAR_0x8004 to the battle mode.
+void Cogilys_ReadRoomCode(void)
+{
+    u32 i, j;
+    u32 value = 0;
+
+    gSpecialVar_Result = FALSE;
+    for (i = 0; i < ROOM_LETTERS; i++)
+    {
+        u8 letter = sCode[i];
+
+        if (letter >= CHAR_a && letter < CHAR_a + 26)
+            letter -= CHAR_a - CHAR_A;
+        for (j = 0; j < NUM_ROOM_LETTERS; j++)
+        {
+            if (sRoomAlphabet[j] == letter)
+                break;
+        }
+        if (j == NUM_ROOM_LETTERS)
+            return;
+        value = value * NUM_ROOM_LETTERS + j;
+    }
+    sRoomCode = value + 1;
+    gSpecialVar_0x8004 = value % 2;
+    BufferRoomCode(gStringVar1);
+    gSpecialVar_Result = TRUE;
+}
+
+bool8 Cogilys_HasRoomCode(void)
+{
+    if (sRoomCode == 0)
+        return FALSE;
+    BufferRoomCode(gStringVar1);
+    return TRUE;
+}
+
+void Cogilys_ClearRoomCode(void)
+{
+    sRoomCode = 0;
+}
+
+void Cogilys_SetHostRoomData(void)
+{
+    if (sRoomCode != 0)
+        SetTradeBoardRegisteredMonInfo(0, sRoomCode >> 7, sRoomCode & 0x7F);
+}
+
+bool8 Cogilys_IsSameRoom(u16 dataSpecies, u8 dataLevel)
+{
+    return sRoomCode == 0 || sRoomCode == (u32)((dataSpecies << 7) | dataLevel);
 }
 
 //--------------------------------------------------

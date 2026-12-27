@@ -1,6 +1,7 @@
 #define IS_POKEMON_C
 
 #include "global.h"
+#include "outfit.h"
 #include "gflib.h"
 #include "random.h"
 #include "text.h"
@@ -2802,6 +2803,8 @@ void SetMultiuseSpriteTemplateToTrainerBack(u16 trainerSpriteId, u8 battlerPosit
     if (battlerPosition == B_POSITION_PLAYER_LEFT || battlerPosition == B_POSITION_PLAYER_RIGHT)
     {
         gMultiuseSpriteTemplate = sTrainerBackSpriteTemplates[trainerSpriteId];
+        if (Outfit_GetBackPicTable(trainerSpriteId) != NULL)
+            gMultiuseSpriteTemplate.images = Outfit_GetBackPicTable(trainerSpriteId);
         gMultiuseSpriteTemplate.anims = gTrainerBackAnimsPtrTable[trainerSpriteId];
     }
     else

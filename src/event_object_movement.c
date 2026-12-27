@@ -1,4 +1,5 @@
 #include "global.h"
+#include "outfit.h"
 #include "gflib.h"
 #include "event_data.h"
 #include "event_object_movement.h"
@@ -477,6 +478,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #include "data/object_events/base_oam.h"
 #include "data/object_events/object_event_subsprites.h"
 #include "data/object_events/object_event_graphics_info.h"
+#include "data/object_events/player_outfit_graphics.h"
 
 static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_NpcBlue,                 OBJ_EVENT_PAL_TAG_NPC_BLUE},
@@ -2045,6 +2047,9 @@ const struct ObjectEventGraphicsInfo *GetObjectEventGraphicsInfo(u8 graphicsId)
     if (graphicsId >= NUM_OBJ_EVENT_GFX)
         graphicsId = OBJ_EVENT_GFX_LITTLE_BOY;
     
+    if (graphicsId <= OBJ_EVENT_GFX_GREEN_VS_SEEKER_BIKE && Outfit_IsWorn())
+        return Outfit_HasShirt() ? sOutfitShirtGraphicsInfoPointers[graphicsId] : sOutfitGraphicsInfoPointers[graphicsId];
+
     return gObjectEventGraphicsInfoPointers[graphicsId];
 }
 
@@ -2158,21 +2163,43 @@ void LoadObjectEventPaletteSet(u16 *paletteTags)
     }
 }
 
+// The player's palettes change with the clothes
+static const u16 *GetObjectPaletteData(const struct SpritePalette *spritePalette)
+{
+    if (Outfit_IsWorn())
+    {
+        switch (spritePalette->tag)
+        {
+        case OBJ_EVENT_PAL_TAG_PLAYER_RED:
+        case OBJ_EVENT_PAL_TAG_PLAYER_GREEN:
+            return Outfit_GetFieldPalette(spritePalette->data, spritePalette->tag == OBJ_EVENT_PAL_TAG_PLAYER_GREEN, FALSE);
+        case OBJ_EVENT_PAL_TAG_PLAYER_RED_REFLECTION:
+        case OBJ_EVENT_PAL_TAG_PLAYER_GREEN_REFLECTION:
+            return Outfit_GetFieldPalette(spritePalette->data, gSaveBlock2Ptr->playerGender != MALE, TRUE);
+        }
+    }
+    return spritePalette->data;
+}
+
 static u8 TryLoadObjectPalette(const struct SpritePalette *spritePalette)
 {
+    struct SpritePalette palette;
+
     if (IndexOfSpritePaletteTag(spritePalette->tag) != 0xFF)
     {
         // Already loaded
         return 0xFF;
     }
-    return LoadSpritePalette(spritePalette);
+    palette.data = GetObjectPaletteData(spritePalette);
+    palette.tag = spritePalette->tag;
+    return LoadSpritePalette(&palette);
 }
 
 void PatchObjectPalette(u16 paletteTag, u8 paletteSlot)
 {
     u8 paletteIndex = FindObjectEventPaletteIndexByTag(paletteTag);
 
-    LoadPalette(sObjectEventSpritePalettes[paletteIndex].data, OBJ_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
+    LoadPalette(GetObjectPaletteData(&sObjectEventSpritePalettes[paletteIndex]), OBJ_PLTT_ID(paletteSlot), PLTT_SIZE_4BPP);
     ApplyGlobalFieldPaletteTint(paletteSlot);
 }
 

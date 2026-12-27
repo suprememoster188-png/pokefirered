@@ -1,4 +1,5 @@
 #include "global.h"
+#include "outfit.h"
 #include "gflib.h"
 #include "m4a.h"
 #include "task.h"
@@ -450,6 +451,7 @@ void DecompressTrainerFrontPic(u16 frontPicId, u8 battlerId)
 void DecompressTrainerBackPalette(u16 index, u8 palette)
 {
     LoadCompressedPalette(gTrainerBackPicPaletteTable[index].data, OBJ_PLTT_ID2(palette), PLTT_SIZE_4BPP);
+    Outfit_PatchBackPalette(index, OBJ_PLTT_ID2(palette));
 }
 
 void BattleGfxSfxDummy3(u8 gender)

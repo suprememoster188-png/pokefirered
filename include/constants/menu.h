@@ -72,6 +72,12 @@
 #define MULTICHOICE_COGILYS_TOURNAMENT                         65
 #define MULTICHOICE_COGILYS_CODE                               66
 #define MULTICHOICE_COGILYS_CODE_MODE                          67
+#define MULTICHOICE_COGILYS_COMPUTER                           68
+#define MULTICHOICE_COGILYS_ROOM_MODE                          69
+#define MULTICHOICE_OUTFIT_KIND                                70
+#define MULTICHOICE_OUTFIT_HATS                                71
+#define MULTICHOICE_OUTFIT_SHIRTS_1                            72
+#define MULTICHOICE_OUTFIT_SHIRTS_2                            73
 
 #define MULTICHOICE_NONE                                      255
 

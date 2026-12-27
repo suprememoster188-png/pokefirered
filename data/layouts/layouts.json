@@ -4410,6 +4410,18 @@
       "secondary_tileset": "gTileset_Cogilys",
       "border_filepath": "data/layouts/CogilysCity/border.bin",
       "blockdata_filepath": "data/layouts/CogilysCity/map.bin"
+    },
+    {
+      "id": "LAYOUT_COGILYS_ROUTE",
+      "name": "CogilysRoute_Layout",
+      "width": 40,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cogilys",
+      "border_filepath": "data/layouts/CogilysRoute/border.bin",
+      "blockdata_filepath": "data/layouts/CogilysRoute/map.bin"
     }
   ]
 }

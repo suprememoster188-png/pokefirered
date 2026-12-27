@@ -1,5 +1,17 @@
 CogilysCity_PokemonCenter_2F_MapScripts::
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, CogilysCity_PokemonCenter_2F_OnFrame
+	map_script MAP_SCRIPT_ON_LOAD, CableClub_OnLoad
 	.byte 0
+
+@ Coming back from an online battle, the player walks out of the room behind the counter
+CogilysCity_PokemonCenter_2F_OnFrame::
+	map_script_2 VAR_CABLE_CLUB_STATE, USING_SINGLE_BATTLE, CogilysCity_PokemonCenter_2F_EventScript_ReturnFromBattle
+	map_script_2 VAR_CABLE_CLUB_STATE, USING_DOUBLE_BATTLE, CogilysCity_PokemonCenter_2F_EventScript_ReturnFromBattle
+	.2byte 0
+
+CogilysCity_PokemonCenter_2F_EventScript_ReturnFromBattle::
+	setvar VAR_0x8007, 0
+	goto CableClub_EventScript_ExitLinkRoom
 
 CogilysCity_PokemonCenter_2F_EventScript_Attendant::
 	lock
@@ -16,17 +28,156 @@ CogilysCity_PokemonCenter_2F_EventScript_Computer::
 CogilysCity_PokemonCenter_2F_EventScript_Menu::
 	message CogilysCity_PokemonCenter_2F_Text_WhatToDo
 	waitmessage
+	multichoice 0, 0, MULTICHOICE_COGILYS_COMPUTER, FALSE
+	switch VAR_RESULT
+	case 0, CogilysCity_PokemonCenter_2F_EventScript_CreateRoom
+	case 1, CogilysCity_PokemonCenter_2F_EventScript_JoinRoom
+	case 2, CogilysCity_PokemonCenter_2F_EventScript_OfflineMenu
+	goto CogilysCity_PokemonCenter_2F_EventScript_Leave
+
+@ Online: wireless battle against whoever has the same room code
+CogilysCity_PokemonCenter_2F_EventScript_CreateRoom::
+	specialvar VAR_RESULT, IsWirelessAdapterConnected
+	goto_if_eq VAR_RESULT, FALSE, CogilysCity_PokemonCenter_2F_EventScript_TryCable
+	call CogilysCity_PokemonCenter_2F_EventScript_ChooseOnlineMode
+	goto_if_eq VAR_RESULT, FALSE, CogilysCity_PokemonCenter_2F_EventScript_Menu
+	call EventScript_AskSaveGame
+	goto_if_eq VAR_RESULT, 0, CogilysCity_PokemonCenter_2F_EventScript_Menu
+	special Cogilys_CreateRoom
+	playse SE_PIN
+	msgbox CogilysCity_PokemonCenter_2F_Text_RoomCreated
+CogilysCity_PokemonCenter_2F_EventScript_HostRoom::
+	call CableClub_EventScript_TryBecomeLinkLeader
+	goto_if_eq VAR_RESULT, LINKUP_SUCCESS, CogilysCity_PokemonCenter_2F_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, LINKUP_RETRY_ROLE_ASSIGN, CogilysCity_PokemonCenter_2F_EventScript_HostRoom
+	goto CogilysCity_PokemonCenter_2F_EventScript_OnlineCanceled
+
+CogilysCity_PokemonCenter_2F_EventScript_JoinRoom::
+	specialvar VAR_RESULT, IsWirelessAdapterConnected
+	goto_if_eq VAR_RESULT, FALSE, CogilysCity_PokemonCenter_2F_EventScript_TryCable
+	msgbox CogilysCity_PokemonCenter_2F_Text_TypeRoomCode
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special Cogilys_EnterRoomCode
+	waitstate
+	special Cogilys_ReadRoomCode
+	goto_if_eq VAR_RESULT, FALSE, CogilysCity_PokemonCenter_2F_EventScript_WrongRoomCode
+	setvar VAR_0x8005, FALSE
+	copyvar VAR_TEMP_2, VAR_0x8004
+	special Cogilys_CheckEntry
+	goto_if_ne VAR_RESULT, 0, CogilysCity_PokemonCenter_2F_EventScript_RoomNeedsTwo
+	call EventScript_AskSaveGame
+	goto_if_eq VAR_RESULT, 0, CogilysCity_PokemonCenter_2F_EventScript_Menu
+	copyvar VAR_0x8004, VAR_TEMP_2
+CogilysCity_PokemonCenter_2F_EventScript_SearchRoom::
+	call CableClub_EventScript_TryJoinLinkGroup
+	goto_if_eq VAR_RESULT, LINKUP_SUCCESS, CogilysCity_PokemonCenter_2F_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, LINKUP_RETRY_ROLE_ASSIGN, CogilysCity_PokemonCenter_2F_EventScript_SearchRoom
+	goto CogilysCity_PokemonCenter_2F_EventScript_OnlineCanceled
+
+CogilysCity_PokemonCenter_2F_EventScript_EnterRoom::
+	messageautoscroll CogilysCity_PokemonCenter_2F_Text_Connected
+	waitmessage
+	delay 60
+	closemessage
+	setvar VAR_0x8007, 0
+	releaseall
+	waitstate
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_ChooseOnlineMode::
+	message CogilysCity_PokemonCenter_2F_Text_ChooseMode
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_COGILYS_ROOM_MODE, FALSE
+	goto_if_ge VAR_RESULT, 2, CogilysCity_PokemonCenter_2F_EventScript_NoMode
+	copyvar VAR_0x8004, VAR_RESULT
+	copyvar VAR_TEMP_2, VAR_RESULT
+	setvar VAR_0x8005, FALSE
+	special Cogilys_CheckEntry
+	goto_if_ne VAR_RESULT, 0, CogilysCity_PokemonCenter_2F_EventScript_ModeNeedsTwo
+	setvar VAR_RESULT, TRUE
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_ModeNeedsTwo::
+	msgbox CogilysCity_PokemonCenter_2F_Text_NeedTwo
+	goto CogilysCity_PokemonCenter_2F_EventScript_ChooseOnlineMode
+
+CogilysCity_PokemonCenter_2F_EventScript_NoMode::
+	setvar VAR_RESULT, FALSE
+	return
+
+CogilysCity_PokemonCenter_2F_EventScript_WrongRoomCode::
+	playse SE_FAILURE
+	msgbox CogilysCity_PokemonCenter_2F_Text_WrongRoomCode
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+
+CogilysCity_PokemonCenter_2F_EventScript_RoomNeedsTwo::
+	special Cogilys_ClearRoomCode
+	msgbox CogilysCity_PokemonCenter_2F_Text_NeedTwo
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+
+CogilysCity_PokemonCenter_2F_EventScript_OnlineCanceled::
+	special Cogilys_ClearRoomCode
+	special CloseLink
+	special HelpSystem_Enable
+	msgbox CogilysCity_PokemonCenter_2F_Text_OnlineCanceled
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+
+@ No wireless adapter: emulators that only imitate the link cable end up here
+CogilysCity_PokemonCenter_2F_EventScript_TryCable::
+	msgbox CogilysCity_PokemonCenter_2F_Text_NoAdapter, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CogilysCity_PokemonCenter_2F_EventScript_Menu
+	call CogilysCity_PokemonCenter_2F_EventScript_ChooseOnlineMode
+	goto_if_eq VAR_RESULT, FALSE, CogilysCity_PokemonCenter_2F_EventScript_Menu
+	call EventScript_AskSaveGame
+	goto_if_eq VAR_RESULT, 0, CogilysCity_PokemonCenter_2F_EventScript_Menu
+	setvar VAR_0x8004, USING_SINGLE_BATTLE
+	call_if_eq VAR_TEMP_2, 1, CogilysCity_PokemonCenter_2F_EventScript_CableDouble
+	message CogilysCity_PokemonCenter_2F_Text_WaitingCable
+	waitmessage
+	special HelpSystem_Disable
+	special TryBattleLinkup
+	waitstate
+	goto_if_ne VAR_RESULT, LINKUP_SUCCESS, CogilysCity_PokemonCenter_2F_EventScript_OnlineCanceled
+	special HealPlayerParty
+	special SavePlayerParty
+	special LoadPlayerBag
+	copyvar VAR_CABLE_CLUB_STATE, VAR_0x8004
+	messageautoscroll CogilysCity_PokemonCenter_2F_Text_Connected
+	waitmessage
+	delay 60
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8007, 0
+	special SetCableClubWarp
+	warp MAP_BATTLE_COLOSSEUM_2P, 6, 8
+	special DoCableClubWarp
+	waitstate
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_CableDouble::
+	setvar VAR_0x8004, USING_DOUBLE_BATTLE
+	return
+
+@ Without a connection: a code that holds the friend's team
+CogilysCity_PokemonCenter_2F_EventScript_OfflineMenu::
+	msgbox CogilysCity_PokemonCenter_2F_Text_OfflineInfo
+	goto CogilysCity_PokemonCenter_2F_EventScript_OfflineChoice
+
+CogilysCity_PokemonCenter_2F_EventScript_OfflineChoice::
+	message CogilysCity_PokemonCenter_2F_Text_WhatToDo
+	waitmessage
 	multichoice 0, 0, MULTICHOICE_COGILYS_CODE, FALSE
 	switch VAR_RESULT
 	case 0, CogilysCity_PokemonCenter_2F_EventScript_MakeCode
 	case 1, CogilysCity_PokemonCenter_2F_EventScript_EnterCode
-	goto CogilysCity_PokemonCenter_2F_EventScript_Leave
+	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
 
 CogilysCity_PokemonCenter_2F_EventScript_MakeCode::
 	special Cogilys_MakeCode
 	playse SE_PIN
 	msgbox CogilysCity_PokemonCenter_2F_Text_YourCode
-	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+	goto CogilysCity_PokemonCenter_2F_EventScript_OfflineChoice
 
 CogilysCity_PokemonCenter_2F_EventScript_EnterCode::
 	msgbox CogilysCity_PokemonCenter_2F_Text_TypeCode
@@ -58,7 +209,7 @@ CogilysCity_PokemonCenter_2F_EventScript_ShowTeam3::
 CogilysCity_PokemonCenter_2F_EventScript_WrongCode::
 	playse SE_FAILURE
 	msgbox CogilysCity_PokemonCenter_2F_Text_WrongCode
-	goto CogilysCity_PokemonCenter_2F_EventScript_Menu
+	goto CogilysCity_PokemonCenter_2F_EventScript_OfflineChoice
 
 CogilysCity_PokemonCenter_2F_EventScript_ChooseMode::
 	message CogilysCity_PokemonCenter_2F_Text_ChooseMode

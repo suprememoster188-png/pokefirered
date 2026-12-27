@@ -6,6 +6,10 @@ CogilysCity_OnTransition::
 	setflag FLAG_WORLD_MAP_COGILYS_CITY
 	end
 
+CogilysCity_EventScript_ClothesSign::
+	msgbox CogilysCity_Text_ClothesSign, MSGBOX_SIGN
+	end
+
 CogilysCity_EventScript_CitySign::
 	msgbox CogilysCity_Text_CitySign, MSGBOX_SIGN
 	end

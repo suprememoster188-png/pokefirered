@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "gflib.h"
 #include "battle.h"
 #include "berry_crush.h"
@@ -404,6 +405,7 @@ static void Task_TryBecomeLinkLeader(u8 taskId)
         sPlayerCurrActivity = sLinkGroupToActivityAndCapacity[gSpecialVar_0x8004];
         sPlayerActivityGroupSize = sLinkGroupToActivityAndCapacity[gSpecialVar_0x8004] >> 8;
         SetHostRfuGameData(sPlayerCurrActivity, 0, 0);
+        Cogilys_SetHostRoomData();
         SetWirelessCommType1();
         OpenLink();
         InitializeRfuLinkManager_LinkLeader(GROUP_MAX(sPlayerActivityGroupSize));
@@ -459,6 +461,9 @@ static void Task_TryBecomeLinkLeader(u8 taskId)
         {
             GetAwaitingCommunicationText(gStringVar4, sPlayerCurrActivity);
         }
+
+        if (Cogilys_HasRoomCode())
+            StringExpandPlaceholders(gStringVar4, gText_CogilysRoomWaiting);
 
         PrintNumPlayersWaitingForMsg(data->nPlayerModeWindowId, sPlayerActivityGroupSize, data->playerCount);
         data->state = LL_STATE_PRINT_AWAITING_PLAYERS;
@@ -556,9 +561,10 @@ static void Task_TryBecomeLinkLeader(u8 taskId)
 #endif
         break;
     case LL_STATE_ACCEPT_NEW_MEMBER_PROMPT_HANDLE_INPUT:
-        switch (UnionRoomHandleYesNo(&data->textState, HasTrainerLeftPartnersList(
-            ReadAsU16(data->playerList->players[data->playerCount].rfu.data.compatibility.playerTrainerId),
-            data->playerList->players[data->playerCount].rfu.name)))
+        // Knowing the room code is permission enough
+        val = HasTrainerLeftPartnersList(ReadAsU16(data->playerList->players[data->playerCount].rfu.data.compatibility.playerTrainerId),
+                                         data->playerList->players[data->playerCount].rfu.name);
+        switch ((s8)(Cogilys_HasRoomCode() ? (val ? -3 : 0) : UnionRoomHandleYesNo(&data->textState, val)))
         {
         case 0: // YES
             LoadWirelessStatusIndicatorSpriteGfx();
@@ -960,6 +966,8 @@ static bool8 Leader_SetStateIfMemberListChanged(struct WirelessLink_Leader * dat
         RedrawListMenu(data->listTaskId);
         CopyAndTranslatePlayerName(gStringVar2, data->playerList->players[data->playerCount]);
         Leader_GetAcceptNewMemberPrompt(gStringVar4, sPlayerCurrActivity);
+        if (Cogilys_HasRoomCode())
+            StringExpandPlaceholders(gStringVar4, gText_CogilysFriendJoined);
         data->state = joinedState;
 #if REVISION >= 0xA
         svc_4f(0);
@@ -1157,6 +1165,7 @@ static void Task_TryJoinLinkGroup(u8 taskId)
     {
     case LG_STATE_INIT:
         SetHostRfuGameData(sLinkGroupToURoomActivity[gSpecialVar_0x8004], 0, 0);
+        Cogilys_SetHostRoomData();
         sPlayerCurrActivity = sLinkGroupToURoomActivity[gSpecialVar_0x8004];
         SetWirelessCommType1();
         OpenLink();
@@ -1166,7 +1175,7 @@ static void Task_TryJoinLinkGroup(u8 taskId)
         data->state = LG_STATE_CHOOSE_LEADER_MSG;
         break;
     case LG_STATE_CHOOSE_LEADER_MSG:
-        if (PrintOnTextbox(&data->textState, gTexts_UR_ChooseTrainer[gSpecialVar_0x8004]))
+        if (PrintOnTextbox(&data->textState, Cogilys_HasRoomCode() ? gText_CogilysRoomSearching : gTexts_UR_ChooseTrainer[gSpecialVar_0x8004]))
             data->state = LG_STATE_INIT_WINDOWS;
         break;
     case LG_STATE_INIT_WINDOWS:
@@ -1205,6 +1214,21 @@ static void Task_TryJoinLinkGroup(u8 taskId)
             RedrawListMenu(data->listTaskId);
             break;
         case 0:
+            if (Cogilys_HasRoomCode())
+            {
+                // Only the host with the same code is on the list, so join without asking
+                for (id = 0; id < MAX_RFU_PLAYER_LIST_SIZE; id++)
+                {
+                    if (data->playerList->players[id].groupScheduledAnim == UNION_ROOM_SPAWN_IN
+                     && !data->playerList->players[id].rfu.data.startedActivity)
+                    {
+                        AskToJoinRfuGroup(data, id);
+                        data->state = LG_STATE_ASK_JOIN_GROUP;
+                        PlaySE(SE_POKENAV_ON);
+                        return;
+                    }
+                }
+            }
             id = ListMenu_ProcessInput(data->listTaskId);
             if (JOY_NEW(A_BUTTON) && id != LIST_NOTHING_CHOSEN)
             {
@@ -1872,6 +1896,7 @@ static void CreateTrainerCardInBuffer(void *dest, bool32 setWonderCard)
 static void Task_StartActivity(u8 taskId)
 {
     MysteryGift_DisableStats();
+    Cogilys_ClearRoomCode();
     switch (sPlayerCurrActivity)
     {
     case ACTIVITY_BATTLE_SINGLE:
@@ -3763,6 +3788,8 @@ static void Task_ListenForCompatiblePartners(u8 taskId)
     {
         Rfu_GetCompatiblePlayerData(&list[0]->players[i].rfu.data, list[0]->players[i].rfu.name, i);
         if (!IsPartnerActivityAcceptable(list[0]->players[i].rfu.data.activity, gTasks[taskId].data[2]))
+            list[0]->players[i].rfu = sRfuPlayerData_Dummy;
+        if (!Cogilys_IsSameRoom(list[0]->players[i].rfu.data.tradeSpecies, list[0]->players[i].rfu.data.tradeLevel))
             list[0]->players[i].rfu = sRfuPlayerData_Dummy;
 
         for (j = 0; j < i; j++)

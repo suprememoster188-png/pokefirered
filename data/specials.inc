@@ -464,4 +464,11 @@ gSpecials::
 	def_special Cogilys_EnterCode
 	def_special Cogilys_ReadCode
 	def_special Cogilys_BeginCodeBattle
+	def_special Cogilys_CreateRoom
+	def_special Cogilys_EnterRoomCode
+	def_special Cogilys_ReadRoomCode
+	def_special Cogilys_ClearRoomCode
+	def_special Outfit_CheckOwned
+	def_special Outfit_Buy
+	def_special Outfit_Wear
 gSpecialsEnd::

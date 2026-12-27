@@ -1,7 +1,8 @@
 CogilysCity_PokemonCenter_2F_Text_Scientist::
-	.string "O código guarda os 3 primeiros\n"
-	.string "POKéMON do seu time. Se você mudar\l"
-	.string "o time, gere outro código!$"
+	.string "Para achar o seu amigo, os dois\n"
+	.string "jogos precisam estar ligados pela\l"
+	.string "mesma rede. Aí é só usar o código\l"
+	.string "da sala!$"
 
 CogilysCity_PokemonCenter_2F_Text_Boy::
 	.string "Mandei o meu código para um amigo e\n"
@@ -9,12 +10,14 @@ CogilysCity_PokemonCenter_2F_Text_Boy::
 
 CogilysCity_PokemonCenter_2F_Text_Welcome::
 	.string "Olá! Este é o SALÃO DOS AMIGOS.\n"
-	.string "Aqui você enfrenta o time de um\l"
-	.string "colega usando um código.$"
+	.string "Aqui dois treinadores lutam ao\l"
+	.string "vivo, cada um no seu aparelho!\p"
+	.string "Um gera o código da sala e o outro\n"
+	.string "digita.$"
 
 CogilysCity_PokemonCenter_2F_Text_ComputerOn::
-	.string "{PLAYER} ligou o computador dos\n"
-	.string "códigos.$"
+	.string "{PLAYER} ligou o computador das\n"
+	.string "batalhas online.$"
 
 CogilysCity_PokemonCenter_2F_Text_WhatToDo::
 	.string "O que você quer fazer?$"
@@ -85,3 +88,39 @@ CogilysCity_PokemonCenter_2F_Text_FriendNeedsTwo::
 
 CogilysCity_PokemonCenter_2F_Text_Bye::
 	.string "Volte quando quiser!$"
+
+CogilysCity_PokemonCenter_2F_Text_RoomCreated::
+	.string "Sala criada! O código é:\n"
+	.string "{STR_VAR_1}\p"
+	.string "Passe estas 4 letras para o seu\n"
+	.string "amigo. Ele escolhe DIGITAR CÓDIGO.$"
+
+CogilysCity_PokemonCenter_2F_Text_TypeRoomCode::
+	.string "Digite as 4 letras do código da\n"
+	.string "sala do seu amigo.$"
+
+CogilysCity_PokemonCenter_2F_Text_WrongRoomCode::
+	.string "Este código não existe. São 4\n"
+	.string "letras, sem vogais, sem W e sem Y.$"
+
+CogilysCity_PokemonCenter_2F_Text_Connected::
+	.string "Conectado! Entrando na sala de\n"
+	.string "batalha...$"
+
+CogilysCity_PokemonCenter_2F_Text_OnlineCanceled::
+	.string "A conexão foi encerrada.$"
+
+CogilysCity_PokemonCenter_2F_Text_NoAdapter::
+	.string "O adaptador sem fio não foi\n"
+	.string "encontrado. Quer tentar pelo cabo?$"
+
+CogilysCity_PokemonCenter_2F_Text_WaitingCable::
+	.string "Seu amigo deve escolher a mesma\n"
+	.string "coisa. Esperando... B para\l"
+	.string "desistir.$"
+
+CogilysCity_PokemonCenter_2F_Text_OfflineInfo::
+	.string "Aqui você luta sem conexão, contra\n"
+	.string "o time do seu amigo controlado pelo\l"
+	.string "jogo. É só trocar os códigos do\l"
+	.string "time.$"
