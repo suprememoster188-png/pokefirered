@@ -31,7 +31,7 @@ CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
 CinnabarIsland_Gym_Text_BlainePostBattle::
     .string "TM38 contains FIRE BLAST.\n"
     .string "Teach it to FIRE-type POKéMON.\p"
-    .string "VULPIX or CHARMELEON would be\n"
+    .string "VULPIX or ARDIDILO would be\n"
     .string "ideal for that move.$"
 
 CinnabarIsland_Gym_Text_MakeSpaceForThis::
