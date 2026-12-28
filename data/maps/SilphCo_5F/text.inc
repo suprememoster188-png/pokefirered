@@ -51,7 +51,7 @@ SilphCo_5F_Text_Grunt2Defeat::
 
 SilphCo_5F_Text_Grunt2PostBattle::
     .string "Which reminds me.\p"
-    .string "KOFFING evolves into WEEZING!$"
+    .string "QUIBOTTLE evolves into WEEZING!$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
     .string "It's a POKéMON REPORT!\p"

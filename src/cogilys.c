@@ -361,7 +361,8 @@ static u16 EvolveForLevel(u16 species, u8 level, u8 maxStage)
             u16 method = gEvolutionTable[species][i].method;
             u16 needed = MAX_LEVEL + 1;
 
-            if (method == EVO_LEVEL || method == EVO_LEVEL_ATK_GT_DEF || method == EVO_LEVEL_ATK_EQ_DEF || method == EVO_LEVEL_ATK_LT_DEF)
+            if (method == EVO_LEVEL || method == EVO_LEVEL_ATK_GT_DEF || method == EVO_LEVEL_ATK_EQ_DEF || method == EVO_LEVEL_ATK_LT_DEF
+             || method == EVO_LEVEL_MALE || method == EVO_LEVEL_FEMALE)
                 needed = gEvolutionTable[species][i].param;
             else if (method == EVO_FRIENDSHIP)
                 needed = 35;

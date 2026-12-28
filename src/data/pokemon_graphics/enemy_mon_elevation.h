@@ -16,7 +16,6 @@ const u8 gEnemyMonElevation[NUM_SPECIES] =
     [SPECIES_HAUNTER] = 4,
     [SPECIES_VOLTORB] = 8,
     [SPECIES_ELECTRODE] = 8,
-    [SPECIES_KOFFING] = 8,
     [SPECIES_WEEZING] = 6,
     [SPECIES_AERODACTYL] = 7,
     [SPECIES_ARTICUNO] = 6,

@@ -762,9 +762,9 @@ const u8 gLickitungPokedexText[] = _(
 const u8 gLickitungPokedexTextUnused[] = _("");
 
 const u8 gKoffingPokedexText[] = _(
-    "Its thin, balloon-like body is inflated by\n"
-    "horribly toxic gases. It reeks when it is\n"
-    "nearby.");
+    "A poção venenosa dentro dele nunca\n"
+    "acaba. Dizem que o macho e a fêmea\n"
+    "evoluem para formas diferentes.");
 
 const u8 gKoffingPokedexTextUnused[] = _("");
 

@@ -1419,13 +1419,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KOFFING] =
     {
-        .categoryName = _("POISON GAS"),
+        .categoryName = _("POÇÃO"),
         .height = 6,
-        .weight = 10,
+        .weight = 60,
         .description = gKoffingPokedexText,
         .unusedDescription = gKoffingPokedexTextUnused,
-        .pokemonScale = 369,
-        .pokemonOffset = -1,
+        .pokemonScale = 460,
+        .pokemonOffset = 11,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
