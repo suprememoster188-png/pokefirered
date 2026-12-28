@@ -232,8 +232,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_PARAS] =
     {
-        .size = MON_COORDS_SIZE(48, 32),
-        .y_offset = 18,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_PARASECT] =
     {

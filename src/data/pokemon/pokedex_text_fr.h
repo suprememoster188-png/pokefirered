@@ -321,9 +321,9 @@ const u8 gVileplumePokedexText[] = _(
 const u8 gVileplumePokedexTextUnused[] = _("");
 
 const u8 gParasPokedexText[] = _(
-    "Growing out of the bug's back are\n"
-    "mushrooms called tochukaso. The mushrooms\n"
-    "grow with the bug host.");
+    "Esconde o rosto embaixo do chapéu\n"
+    "vermelho. Se alguém chega perto, solta\n"
+    "esporos que dão muito sono.");
 
 const u8 gParasPokedexTextUnused[] = _("");
 
