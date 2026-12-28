@@ -2752,6 +2752,7 @@ u8 GetGenderFromSpeciesAndPersonality(u16 species, u32 personality)
 static const u16 sGenderGfxSpecies[][2] =
 {
     {SPECIES_TAUROS, SPECIES_TAUROS_FEMALE_GFX},
+    {SPECIES_KAKUNA, SPECIES_KAKUNA_FEMALE_GFX},
 };
 
 u16 GetGenderGfxSpecies(u16 species, u32 personality)

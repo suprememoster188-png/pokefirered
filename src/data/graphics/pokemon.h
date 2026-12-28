@@ -94,6 +94,9 @@ const u32 gMonPalette_Kakuna[] = INCBIN_U32("graphics/pokemon/kakuna/normal.gbap
 const u32 gMonBackPic_Kakuna[] = INCBIN_U32("graphics/pokemon/kakuna/back.4bpp.lz");
 const u32 gMonShinyPalette_Kakuna[] = INCBIN_U32("graphics/pokemon/kakuna/shiny.gbapal.lz");
 const u8 gMonIcon_Kakuna[] = INCBIN_U8("graphics/pokemon/kakuna/icon.4bpp");
+const u32 gMonFrontPic_KakunaFemale[] = INCBIN_U32("graphics/pokemon/kakuna/female_front.4bpp.lz");
+const u32 gMonBackPic_KakunaFemale[] = INCBIN_U32("graphics/pokemon/kakuna/female_back.4bpp.lz");
+const u8 gMonIcon_KakunaFemale[] = INCBIN_U8("graphics/pokemon/kakuna/female_icon.4bpp");
 const u8 gMonFootprint_Kakuna[] = INCBIN_U8("graphics/pokemon/kakuna/footprint.1bpp");
 
 const u32 gMonFrontPic_Beedrill[] = INCBIN_U32("graphics/pokemon/beedrill/front.4bpp.lz");

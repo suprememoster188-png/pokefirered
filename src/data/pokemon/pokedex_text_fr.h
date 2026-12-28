@@ -97,9 +97,9 @@ const u8 gWeedlePokedexText[] = _(
 const u8 gWeedlePokedexTextUnused[] = _("");
 
 const u8 gKakunaPokedexText[] = _(
-    "This POKéMON is in a temporary stage\n"
-    "while making its body. It is almost\n"
-    "completely unable to move on its own.");
+    "Uma flor nasce nas costas quando a casca\n"
+    "se abre em asas. A do macho é branca,\n"
+    "e a da fêmea é vermelha.");
 
 const u8 gKakunaPokedexTextUnused[] = _("");
 

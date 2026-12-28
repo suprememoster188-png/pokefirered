@@ -72,8 +72,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_KAKUNA] =
     {
-        .size = MON_COORDS_SIZE(32, 48),
-        .y_offset = 10,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_BEEDRILL] =
     {

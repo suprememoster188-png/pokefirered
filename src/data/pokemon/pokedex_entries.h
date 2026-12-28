@@ -184,13 +184,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KAKUNA] =
     {
-        .categoryName = _("COCOON"),
+        .categoryName = _("BESOURO"),
         .height = 6,
         .weight = 100,
         .description = gKakunaPokedexText,
         .unusedDescription = gKakunaPokedexTextUnused,
-        .pokemonScale = 424,
-        .pokemonOffset = 14,
+        .pokemonScale = 420,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

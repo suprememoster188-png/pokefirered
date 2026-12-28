@@ -284,6 +284,7 @@
 #define SPECIES_OLD_UNOWN_Z 276
 // Unused slot that only holds the female art of SPECIES_TAUROS (see GetGenderGfxSpecies)
 #define SPECIES_TAUROS_FEMALE_GFX SPECIES_OLD_UNOWN_Z
+#define SPECIES_KAKUNA_FEMALE_GFX SPECIES_OLD_UNOWN_Y // Same, for SPECIES_KAKUNA
 
 #define SPECIES_TREECKO 277
 #define SPECIES_GROVYLE 278
