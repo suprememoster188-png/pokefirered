@@ -146,9 +146,9 @@ const u8 gRaticatePokedexText[] = _(
 const u8 gRaticatePokedexTextUnused[] = _("");
 
 const u8 gSpearowPokedexText[] = _(
-    "It busily flits around here and there.\n"
-    "Even if it is frail, it can be a tough\n"
-    "foe that uses MIRROR MOVE.");
+    "Bebe o néctar das flores e deixa um\n"
+    "brilho por onde passa. Dizem que ver um\n"
+    "FLORIBI ao acordar traz sorte.");
 
 const u8 gSpearowPokedexTextUnused[] = _("");
 

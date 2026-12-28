@@ -618,12 +618,12 @@ const struct SpeciesInfo gSpeciesInfo[] =
     [SPECIES_SPEAROW] =
     {
         .baseHP = 40,
-        .baseAttack = 60,
+        .baseAttack = 40,
         .baseDefense = 30,
         .baseSpeed = 70,
-        .baseSpAttack = 31,
+        .baseSpAttack = 51,
         .baseSpDefense = 31,
-        .types = {TYPE_NORMAL, TYPE_FLYING},
+        .types = {TYPE_FAIRY, TYPE_FLYING},
         .catchRate = 255,
         .expYield = 58,
         .evYield_HP = 0,
@@ -641,7 +641,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_FLYING, EGG_GROUP_FLYING},
         .abilities = {ABILITY_KEEN_EYE, ABILITY_NONE},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_BROWN,
+        .bodyColor = BODY_COLOR_BLUE,
         .noFlip = FALSE,
     },
     [SPECIES_FEAROW] =

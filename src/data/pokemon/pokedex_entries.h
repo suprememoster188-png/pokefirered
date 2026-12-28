@@ -275,13 +275,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SPEAROW] =
     {
-        .categoryName = _("TINY BIRD"),
+        .categoryName = _("BEIJA-FLOR"),
         .height = 3,
         .weight = 20,
         .description = gSpearowPokedexText,
         .unusedDescription = gSpearowPokedexTextUnused,
-        .pokemonScale = 571,
-        .pokemonOffset = 19,
+        .pokemonScale = 560,
+        .pokemonOffset = 12,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

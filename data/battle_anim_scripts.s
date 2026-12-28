@@ -375,7 +375,10 @@ gBattleAnims_Moves::
 	.4byte Move_WATER_PULSE
 	.4byte Move_DOOM_DESIRE
 	.4byte Move_PSYCHO_BOOST
-	.4byte Move_COUNT @ cannot be reached, because last move is Psycho Boost
+	.4byte Move_SILVER_WIND @ MOVE_FAIRY_WIND
+	.4byte Move_SWEET_KISS @ MOVE_DRAINING_KISS
+	.4byte Move_MIST_BALL @ MOVE_MOONBLAST
+	.4byte Move_COUNT @ cannot be reached, because last move is Moonblast
 
 	.align 2
 gBattleAnims_StatusConditions::

@@ -4,6 +4,7 @@ const u8 gEnemyMonElevation[NUM_SPECIES] =
 {
     [SPECIES_BUTTERFREE] = 8,
     [SPECIES_PIDGEOT] = 4,
+    [SPECIES_SPEAROW] = 8,
     [SPECIES_FEAROW] = 6,
     [SPECIES_PIKACHU] = 8,
     [SPECIES_RAICHU] = 6,
