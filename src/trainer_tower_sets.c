@@ -1452,7 +1452,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_1 = {
 				{
 					.species = SPECIES_SMOOCHUM,
 					.heldItem = ITEM_LAX_INCENSE,
-					.moves = {MOVE_FAKE_TEARS, MOVE_PSYCHIC, MOVE_MEAN_LOOK, MOVE_SING},
+					.moves = {MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_DRILL_PECK, MOVE_SLASH},
 					.hpEV = 210,
 					.attackEV = 0,
 					.defenseEV = 45,
@@ -1468,7 +1468,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_1 = {
 					.spDefenseIV = 10,
 					.abilityNum = 0,
 					.personality = 0x11, // FEMALE QUIET
-					.nickname = _("SMOOCHUM"),
+					.nickname = _("KARVINET"),
 					.friendship = 255
 				},
 				{
@@ -1595,7 +1595,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_1 = {
 				{
 					.species = SPECIES_SMOOCHUM,
 					.heldItem = ITEM_QUICK_CLAW,
-					.moves = {MOVE_MEAN_LOOK, MOVE_PERISH_SONG, MOVE_TOXIC, MOVE_FLASH},
+					.moves = {MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_DRILL_PECK, MOVE_SLASH},
 					.hpEV = 90,
 					.attackEV = 0,
 					.defenseEV = 210,
@@ -1611,7 +1611,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_1 = {
 					.spDefenseIV = 10,
 					.abilityNum = 0,
 					.personality = 0x16, // FEMALE SASSY
-					.nickname = _("SMOOCHUM"),
+					.nickname = _("KARVINET"),
 					.friendship = 0
 				},
 				{
@@ -1760,7 +1760,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_1 = {
 				{
 					.species = SPECIES_SMOOCHUM,
 					.heldItem = ITEM_BRIGHT_POWDER,
-					.moves = {MOVE_SWEET_KISS, MOVE_PERISH_SONG, MOVE_TOXIC, MOVE_ATTRACT},
+					.moves = {MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_DRILL_PECK, MOVE_SLASH},
 					.hpEV = 110,
 					.attackEV = 0,
 					.defenseEV = 200,
@@ -1776,7 +1776,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_1 = {
 					.spDefenseIV = 10,
 					.abilityNum = 0,
 					.personality = 0x16, // FEMALE SASSY
-					.nickname = _("SMOOCHUM"),
+					.nickname = _("KARVINET"),
 					.friendship = 0
 				},
 				{
@@ -5348,7 +5348,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_8 = {
 				{
 					.species = SPECIES_JYNX,
 					.heldItem = ITEM_BRIGHT_POWDER,
-					.moves = {MOVE_CRUNCH, MOVE_DRILL_PECK, MOVE_SHADOW_BALL, MOVE_PROTECT},
+					.moves = {MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_DRILL_PECK, MOVE_PROTECT},
 					.hpEV = 255,
 					.attackEV = 0,
 					.defenseEV = 155,

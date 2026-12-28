@@ -1670,9 +1670,9 @@ const u8 gHitmontopPokedexText[] = _(
 const u8 gHitmontopPokedexTextUnused[] = _("");
 
 const u8 gSmoochumPokedexText[] = _(
-    "It always rocks its head slowly backwards\n"
-    "and forwards as if it is trying to kiss\n"
-    "someone.");
+    "Usa máscara de osso e garras em forma\n"
+    "de foice. Quando ele voa por perto, o ar\n"
+    "congela e tudo fica em silêncio.");
 
 const u8 gSmoochumPokedexTextUnused[] = _("");
 

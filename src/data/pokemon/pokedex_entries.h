@@ -3096,15 +3096,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SMOOCHUM] =
     {
-        .categoryName = _("KISS"),
-        .height = 4,
-        .weight = 60,
+        .categoryName = _("CEIFADOR"),
+        .height = 19,
+        .weight = 420,
         .description = gSmoochumPokedexText,
         .unusedDescription = gSmoochumPokedexTextUnused,
-        .pokemonScale = 440,
-        .pokemonOffset = 19,
-        .trainerScale = 256,
-        .trainerOffset = -2,
+        .pokemonScale = 350,
+        .pokemonOffset = 5,
+        .trainerScale = 400,
+        .trainerOffset = 7,
     },
 
     [NATIONAL_DEX_ELEKID] =

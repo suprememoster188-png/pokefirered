@@ -1192,8 +1192,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SMOOCHUM] =
     {
-        .size = MON_COORDS_SIZE(40, 48),
-        .y_offset = 9,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_ELEKID] =
     {

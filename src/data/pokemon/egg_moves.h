@@ -858,12 +858,12 @@ const u16 gEggMoves[] = {
               MOVE_MIND_READER,
               MOVE_HELPING_HAND),
 
-    egg_moves(SMOOCHUM,
-              MOVE_MEDITATE,
+    egg_moves(JYNX,
+              MOVE_HAZE,
               MOVE_PSYCH_UP,
-              MOVE_FAKE_OUT,
+              MOVE_PURSUIT,
               MOVE_WISH,
-              MOVE_ICE_PUNCH),
+              MOVE_FAINT_ATTACK),
 
     egg_moves(ELEKID,
               MOVE_KARATE_CHOP,

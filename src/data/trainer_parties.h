@@ -5476,7 +5476,7 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourLorelei[] = {
         .lvl = 54,
         .species = SPECIES_JYNX,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_CRUNCH, MOVE_DRILL_PECK, MOVE_MEAN_LOOK, MOVE_ATTRACT},
+        .moves = {MOVE_ICY_WIND, MOVE_PSYBEAM, MOVE_MEAN_LOOK, MOVE_ATTRACT},
     },
     {
         .iv = 250,
@@ -10588,7 +10588,7 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourLorelei2[] = {
         .lvl = 66,
         .species = SPECIES_JYNX,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_CRUNCH, MOVE_DRILL_PECK, MOVE_SHADOW_BALL, MOVE_ATTRACT},
+        .moves = {MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_DRILL_PECK, MOVE_ATTRACT},
     },
     {
         .iv = 255,
