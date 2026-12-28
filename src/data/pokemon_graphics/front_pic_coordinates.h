@@ -467,8 +467,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_HAUNTER] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 7,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_GENGAR] =
     {

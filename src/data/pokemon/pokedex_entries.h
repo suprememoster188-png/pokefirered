@@ -1211,14 +1211,14 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HAUNTER] =
     {
-        .categoryName = _("GAS"),
-        .height = 16,
+        .categoryName = _("TRAVESSO"),
+        .height = 14,
         .weight = 1,
         .description = gHaunterPokedexText,
         .unusedDescription = gHaunterPokedexTextUnused,
-        .pokemonScale = 269,
-        .pokemonOffset = 2,
-        .trainerScale = 308,
+        .pokemonScale = 300,
+        .pokemonOffset = 1,
+        .trainerScale = 300,
         .trainerOffset = 1,
     },
 

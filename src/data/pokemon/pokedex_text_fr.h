@@ -650,9 +650,9 @@ const u8 gGastlyPokedexText[] = _(
 const u8 gGastlyPokedexTextUnused[] = _("");
 
 const u8 gHaunterPokedexText[] = _(
-    "If you get the feeling of being watched\n"
-    "in darkness when nobody is around,\n"
-    "HAUNTER is there.");
+    "Trocou a raiva pela malandragem. Com os\n"
+    "bigodes, sente o medo dos outros de\n"
+    "longe e aparece rindo no escuro.");
 
 const u8 gHaunterPokedexTextUnused[] = _("");
 
