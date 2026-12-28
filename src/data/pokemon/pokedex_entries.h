@@ -1627,13 +1627,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ELECTABUZZ] =
     {
-        .categoryName = _("ELECTRIC"),
+        .categoryName = _("GUEPARDO"),
         .height = 11,
         .weight = 300,
         .description = gElectabuzzPokedexText,
         .unusedDescription = gElectabuzzPokedexTextUnused,
-        .pokemonScale = 330,
-        .pokemonOffset = 7,
+        .pokemonScale = 350,
+        .pokemonOffset = 5,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

@@ -874,9 +874,9 @@ const u8 gJynxPokedexText[] = _(
 const u8 gJynxPokedexTextUnused[] = _("");
 
 const u8 gElectabuzzPokedexText[] = _(
-    "It loves to feed on strong electricity.\n"
-    "It occasionally appears around large\n"
-    "power plants and so on.");
+    "As patas têm rodas que giram com a\n"
+    "eletricidade do corpo. Corre tão rápido\n"
+    "que deixa faíscas pelo caminho.");
 
 const u8 gElectabuzzPokedexTextUnused[] = _("");
 
