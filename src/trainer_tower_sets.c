@@ -6732,7 +6732,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Single_3 = {
 				{
 					.species = SPECIES_ELECTRODE,
 					.heldItem = ITEM_FOCUS_BAND,
-					.moves = {MOVE_EXPLOSION, MOVE_LIGHT_SCREEN, MOVE_SCREECH, MOVE_THUNDERBOLT},
+					.moves = {MOVE_SLUDGE_BOMB, MOVE_LIGHT_SCREEN, MOVE_SCREECH, MOVE_THUNDERBOLT},
 					.hpEV = 10,
 					.attackEV = 150,
 					.defenseEV = 100,
@@ -6748,7 +6748,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Single_3 = {
 					.spDefenseIV = 10,
 					.abilityNum = 1,
 					.personality = 0x0D, // GENDERLESS JOLLY
-					.nickname = _("ELECTRODE"),
+					.nickname = _("KAMAZUMA"),
 					.friendship = 255
 				},
 				{
@@ -7285,7 +7285,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_Unused2 = {
 				{
 					.species = SPECIES_ELECTRODE,
 					.heldItem = ITEM_LIECHI_BERRY,
-					.moves = {MOVE_THUNDERBOLT, MOVE_EXPLOSION, MOVE_MIRROR_COAT, MOVE_LIGHT_SCREEN},
+					.moves = {MOVE_THUNDERBOLT, MOVE_SLUDGE_BOMB, MOVE_AGILITY, MOVE_LIGHT_SCREEN},
 					.hpEV = 0,
 					.attackEV = 55,
 					.defenseEV = 0,
@@ -7301,7 +7301,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_Unused2 = {
 					.spDefenseIV = 31,
 					.abilityNum = 0,
 					.personality = 0x14, // GENDERLESS CALM
-					.nickname = _("ELECTRODE"),
+					.nickname = _("KAMAZUMA"),
 					.friendship = 255
 				},
 				{
@@ -8088,7 +8088,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_6 = {
 				{
 					.species = SPECIES_ELECTRODE,
 					.heldItem = ITEM_LIECHI_BERRY,
-					.moves = {MOVE_THUNDERBOLT, MOVE_MIRROR_COAT, MOVE_EXPLOSION, MOVE_THUNDER_WAVE},
+					.moves = {MOVE_THUNDERBOLT, MOVE_AGILITY, MOVE_SLUDGE_BOMB, MOVE_THUNDER_WAVE},
 					.hpEV = 0,
 					.attackEV = 0,
 					.defenseEV = 55,
@@ -8104,7 +8104,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_6 = {
 					.spDefenseIV = 20,
 					.abilityNum = 1,
 					.personality = 0x14, // GENDERLESS CALM
-					.nickname = _("ELECTRODE"),
+					.nickname = _("KAMAZUMA"),
 					.friendship = 255
 				},
 				{

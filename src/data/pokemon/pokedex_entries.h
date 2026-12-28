@@ -1315,13 +1315,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ELECTRODE] =
     {
-        .categoryName = _("BALL"),
+        .categoryName = _("MORCEGO"),
         .height = 12,
-        .weight = 666,
+        .weight = 240,
         .description = gElectrodePokedexText,
         .unusedDescription = gElectrodePokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 0,
+        .pokemonScale = 330,
+        .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

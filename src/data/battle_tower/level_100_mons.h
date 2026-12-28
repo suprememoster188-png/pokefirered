@@ -528,7 +528,7 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 			MOVE_SONIC_BOOM,
 			MOVE_SCREECH,
 			MOVE_SPARK,
-			MOVE_SELF_DESTRUCT
+			MOVE_POISON_FANG
 		},
 		.evSpread = F_EV_SPREAD_SP_ATTACK | F_EV_SPREAD_DEFENSE,
 		.nature = NATURE_QUIRKY,
@@ -1735,9 +1735,9 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.teamFlags = 0xC3,
 		.moves = {
 			MOVE_THUNDERBOLT,
-			MOVE_MIRROR_COAT,
+			MOVE_AGILITY,
 			MOVE_LIGHT_SCREEN,
-			MOVE_SELF_DESTRUCT
+			MOVE_POISON_FANG
 		},
 		.evSpread = F_EV_SPREAD_SP_DEFENSE | F_EV_SPREAD_SPEED | F_EV_SPREAD_DEFENSE,
 		.nature = NATURE_HARDY,
@@ -2750,8 +2750,8 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.moves = {
 			MOVE_THUNDERBOLT,
 			MOVE_PROTECT,
-			MOVE_MIRROR_COAT,
-			MOVE_EXPLOSION
+			MOVE_AGILITY,
+			MOVE_SLUDGE_BOMB
 		},
 		.evSpread = F_EV_SPREAD_SPEED | F_EV_SPREAD_DEFENSE | F_EV_SPREAD_ATTACK,
 		.nature = NATURE_BASHFUL,
@@ -3140,8 +3140,8 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.moves = {
 			MOVE_THUNDERBOLT,
 			MOVE_LIGHT_SCREEN,
-			MOVE_MIRROR_COAT,
-			MOVE_EXPLOSION
+			MOVE_AGILITY,
+			MOVE_SLUDGE_BOMB
 		},
 		.evSpread = F_EV_SPREAD_DEFENSE | F_EV_SPREAD_ATTACK | F_EV_SPREAD_HP,
 		.nature = NATURE_BASHFUL,
@@ -3530,8 +3530,8 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.moves = {
 			MOVE_THUNDER,
 			MOVE_SWIFT,
-			MOVE_MIRROR_COAT,
-			MOVE_EXPLOSION
+			MOVE_AGILITY,
+			MOVE_SLUDGE_BOMB
 		},
 		.evSpread = F_EV_SPREAD_SPEED | F_EV_SPREAD_DEFENSE,
 		.nature = NATURE_BASHFUL,

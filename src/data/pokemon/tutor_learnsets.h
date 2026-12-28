@@ -734,7 +734,6 @@ static const u16 sTutorLearnsets[] =
 
     [SPECIES_ELECTRODE] = TUTOR(MOVE_MIMIC)
                         | TUTOR(MOVE_THUNDER_WAVE)
-                        | TUTOR(MOVE_EXPLOSION)
                         | TUTOR(MOVE_SUBSTITUTE),
 
     [SPECIES_EXEGGCUTE] = TUTOR(MOVE_DOUBLE_EDGE)

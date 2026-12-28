@@ -706,9 +706,9 @@ const u8 gVoltorbPokedexText[] = _(
 const u8 gVoltorbPokedexTextUnused[] = _("");
 
 const u8 gElectrodePokedexText[] = _(
-    "It explodes in response to even minor\n"
-    "stimuli. It is feared, with the nickname\n"
-    "of “The Bomb Ball.”");
+    "Mistura choque com veneno nas asas. A\n"
+    "fumaça da cabeça dá tontura em quem\n"
+    "chega perto demais.");
 
 const u8 gElectrodePokedexTextUnused[] = _("");
 

@@ -507,8 +507,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_ELECTRODE] =
     {
-        .size = MON_COORDS_SIZE(48, 40),
-        .y_offset = 13,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_EXEGGCUTE] =
     {
