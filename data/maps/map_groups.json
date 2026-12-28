@@ -43,7 +43,8 @@
     "gMapGroup_IndoorTwoIslandRoute",
     "gMapGroup_IndoorSixIslandRoute",
     "gMapGroup_IndoorSevenIslandRoute",
-    "gMapGroup_IndoorCogilys"
+    "gMapGroup_IndoorCogilys",
+    "gMapGroup_IndoorMonteBilpopo"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -307,7 +308,8 @@
     "SevenIsland_SevaultCanyon",
     "SevenIsland_TanobyRuins",
     "CogilysCity",
-    "CogilysRoute"
+    "CogilysRoute",
+    "MonteBilpopo"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",
@@ -634,5 +636,13 @@
     "CogilysCity_House1",
     "CogilysCity_House2",
     "CogilysCity_House3"
+  ],
+  "gMapGroup_IndoorMonteBilpopo": [
+    "MonteBilpopo_PokemonCenter_1F",
+    "MonteBilpopo_PokemonCenter_2F",
+    "MonteBilpopo_Mart",
+    "MonteBilpopo_House1",
+    "MonteBilpopo_House2",
+    "MonteBilpopo_House3"
   ]
 }

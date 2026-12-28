@@ -767,3 +767,14 @@ const struct Tileset gTileset_PokerCabin =
     .metatileAttributes = gMetatileAttributes_PokerCabin,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Bilpopo =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Bilpopo,
+    .palettes = gTilesetPalettes_Bilpopo,
+    .metatiles = gMetatiles_Bilpopo,
+    .metatileAttributes = gMetatileAttributes_Bilpopo,
+    .callback = NULL,
+};

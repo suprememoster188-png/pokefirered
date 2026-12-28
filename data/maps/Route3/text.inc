@@ -102,3 +102,6 @@ Route3_Text_RouteSign::
     .string "ROUTE 3\n"
     .string "MT. MOON AHEAD$"
 
+Route3_Text_BilpopoSign::
+	.string "SUBIDA PARA O MONTE BILPOPO\n"
+	.string "Siga em frente!$"

@@ -4434,6 +4434,18 @@
       "secondary_tileset": "gTileset_PokerCabin",
       "border_filepath": "data/layouts/Route24_Cabin/border.bin",
       "blockdata_filepath": "data/layouts/Route24_Cabin/map.bin"
+    },
+    {
+      "id": "LAYOUT_MONTE_BILPOPO",
+      "name": "MonteBilpopo_Layout",
+      "width": 46,
+      "height": 45,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Bilpopo",
+      "border_filepath": "data/layouts/MonteBilpopo/border.bin",
+      "blockdata_filepath": "data/layouts/MonteBilpopo/map.bin"
     }
   ]
 }

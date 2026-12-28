@@ -167,6 +167,14 @@
       "y": 19,
       "respawn_map": "MAP_COGILYS_CITY_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_COGILYS_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_MONTE_BILPOPO",
+      "map": "MAP_MONTE_BILPOPO",
+      "x": 14,
+      "y": 15,
+      "respawn_map": "MAP_MONTE_BILPOPO_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_BILPOPO_NURSE"
     }
   ]
 }

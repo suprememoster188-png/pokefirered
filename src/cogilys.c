@@ -7,6 +7,7 @@
 #include "battle_transition.h"
 #include "cogilys.h"
 #include "event_data.h"
+#include "item.h"
 #include "link_rfu.h"
 #include "load_save.h"
 #include "naming_screen.h"
@@ -21,7 +22,9 @@
 #include "data.h"
 #include "constants/battle.h"
 #include "constants/event_objects.h"
+#include "constants/items.h"
 #include "constants/pokemon.h"
+#include "constants/songs.h"
 #include "constants/species.h"
 #include "constants/trainers.h"
 
@@ -55,6 +58,7 @@ struct CogilysState
     bool8 active;      // A battle set up by this file is running
     u8 mode;
     u8 round;          // 1-6 in the tournament, 0 in code battles
+    bool8 story;       // The hooded trainer of Monte Bilpopo
     bool8 friendFoe;   // The opponent is the team stored in the code
     u8 partnerStart;   // First slot of the partner's Pokémon, 0 without a partner
     u8 opponentA;
@@ -285,6 +289,206 @@ static u8 KeepFirstHalfOfParty(void)
     return count;
 }
 
+//--------------------------------------------------
+// Monte Bilpopo: the player and the rival against the hooded trainer
+//--------------------------------------------------
+
+#define NUM_STARTERS 3
+
+extern const struct Evolution gEvolutionTable[NUM_SPECIES][EVOS_PER_MON];
+
+static const u16 sStarters[NUM_STARTERS] = {SPECIES_BULBASAUR, SPECIES_SQUIRTLE, SPECIES_CHARMANDER}; // By VAR_STARTER_MON
+
+// First forms. EvolveForLevel gives the form that suits the level.
+static const u16 sFirstRoutesMons[] =
+{
+    SPECIES_PIDGEY, SPECIES_RATTATA, SPECIES_SPEAROW, SPECIES_CATERPIE, SPECIES_WEEDLE,
+};
+
+static const u16 sFightingMons[] =
+{
+    SPECIES_MANKEY, SPECIES_MACHOP, SPECIES_HITMONLEE, SPECIES_HITMONCHAN, SPECIES_HITMONTOP, SPECIES_MAKUHITA,
+    SPECIES_MEDITITE, SPECIES_HERACROSS,
+};
+
+static const u16 sSafariMons[] =
+{
+    SPECIES_EXEGGCUTE, SPECIES_RHYHORN, SPECIES_VENONAT, SPECIES_PARAS, SPECIES_DODUO, SPECIES_NIDORAN_M, SPECIES_NIDORAN_F,
+    SPECIES_SCYTHER, SPECIES_KANGASKHAN, SPECIES_TAUROS, SPECIES_CHANSEY, SPECIES_PSYDUCK, SPECIES_SLOWPOKE,
+};
+
+static const u16 sStrongMons[] =
+{
+    SPECIES_DRATINI, SPECIES_LARVITAR, SPECIES_BAGON, SPECIES_BELDUM, SPECIES_GASTLY, SPECIES_ABRA, SPECIES_MAGIKARP,
+    SPECIES_ARON, SPECIES_RALTS,
+};
+
+static const u16 sStrongMonsLate[] = // Joins the list above from level 30 on
+{
+    SPECIES_SNORLAX, SPECIES_LAPRAS, SPECIES_AERODACTYL,
+};
+
+static const u16 sRivalMons[] =
+{
+    SPECIES_PIDGEY, SPECIES_ABRA, SPECIES_GROWLITHE, SPECIES_RHYHORN,
+};
+
+static const u16 sPotions[] =
+{
+    ITEM_POTION, ITEM_SUPER_POTION, ITEM_HYPER_POTION, ITEM_MAX_POTION, ITEM_FULL_RESTORE,
+};
+
+static const u8 sText_HoodName[] = _("???");
+static const u8 sText_HoodLose[] = _("Hahaha! Agora sim!\nVocês lutaram como um time!");
+static const u8 sText_HoodWin[] = _("Vocês só pensam em si mesmos.\nAinda falta muito...");
+
+// maxStage: how many times it may evolve
+static u16 EvolveForLevel(u16 species, u8 level, u8 maxStage)
+{
+    u32 i;
+    u8 stage;
+
+    for (stage = 0; stage < maxStage; stage++)
+    {
+        u16 target = SPECIES_NONE;
+
+        for (i = 0; i < EVOS_PER_MON; i++)
+        {
+            u16 method = gEvolutionTable[species][i].method;
+            u16 needed = MAX_LEVEL + 1;
+
+            if (method == EVO_LEVEL || method == EVO_LEVEL_ATK_GT_DEF || method == EVO_LEVEL_ATK_EQ_DEF || method == EVO_LEVEL_ATK_LT_DEF)
+                needed = gEvolutionTable[species][i].param;
+            else if (method == EVO_FRIENDSHIP)
+                needed = 35;
+            else if (method == EVO_TRADE || method == EVO_TRADE_ITEM)
+                needed = 40;
+
+            if (level >= needed)
+            {
+                target = gEvolutionTable[species][i].targetSpecies;
+                break;
+            }
+        }
+        if (target == SPECIES_NONE)
+            break;
+        species = target;
+    }
+    return species;
+}
+
+// The stage (0-2) of the player's starter if it is in the party, otherwise the usual one for the level.
+static u16 GetStarterForStory(u8 starter, u8 level)
+{
+    u32 i, stage;
+    u16 species = sStarters[VarGet(VAR_STARTER_MON) % NUM_STARTERS];
+
+    for (stage = 0; stage < 3; stage++)
+    {
+        for (i = 0; i < PARTY_SIZE; i++)
+        {
+            if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG) == species + stage)
+                return sStarters[starter] + stage; // The three forms are in a row
+        }
+    }
+    return EvolveForLevel(sStarters[starter], level, 2);
+}
+
+static bool8 IsInList(const u16 *list, u8 count, u16 species)
+{
+    u32 i;
+
+    for (i = 0; i < count; i++)
+    {
+        if (list[i] == species)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+static u16 GetRandomStoneEvolution(void)
+{
+    u32 i;
+    u16 found = SPECIES_NONE;
+    u16 count = 0;
+    u16 species;
+
+    for (species = SPECIES_BULBASAUR; species <= SPECIES_CHIMECHO; species++)
+    {
+        for (i = 0; i < EVOS_PER_MON; i++)
+        {
+            if (gEvolutionTable[species][i].method == EVO_ITEM)
+            {
+                count++;
+                if (Random() % count == 0)
+                    found = gEvolutionTable[species][i].targetSpecies;
+            }
+        }
+    }
+    return found;
+}
+
+static u16 GetHoodSpecies(u8 slot, u8 level)
+{
+    u8 id;
+
+    switch (slot)
+    {
+    case 0: // The starter nobody chose. The rival has the one after next.
+        return GetStarterForStory((VarGet(VAR_STARTER_MON) + 1) % NUM_STARTERS, level);
+    case 1:
+        return EvolveForLevel(sFirstRoutesMons[Random() % ARRAY_COUNT(sFirstRoutesMons)], level, 2);
+    case 2:
+        return EvolveForLevel(sFightingMons[Random() % ARRAY_COUNT(sFightingMons)], level, 2);
+    case 3:
+        return GetRandomStoneEvolution();
+    case 4:
+        return EvolveForLevel(sSafariMons[Random() % ARRAY_COUNT(sSafariMons)], level, 2);
+    default:
+        id = Random() % (ARRAY_COUNT(sStrongMons) + (level >= 30 ? ARRAY_COUNT(sStrongMonsLate) : 0));
+        if (id >= ARRAY_COUNT(sStrongMons))
+            return sStrongMonsLate[id - ARRAY_COUNT(sStrongMons)];
+        return EvolveForLevel(sStrongMons[id], level, 2);
+    }
+}
+
+static void BuildStoryParties(void)
+{
+    u32 i;
+    u8 level, count;
+    u16 total = 0;
+    u16 species[PARTY_SIZE];
+    u16 rivalStarter = GetStarterForStory((VarGet(VAR_STARTER_MON) + 2) % NUM_STARTERS, GetHighestLevel());
+
+    // The leftover starter copies the stage of the player's, so look before the party is cut in half
+    for (i = 0; i < PARTY_SIZE; i++)
+        species[i] = SPECIES_NONE;
+    species[0] = GetHoodSpecies(0, GetHighestLevel());
+
+    ZeroEnemyPartyMons();
+    count = KeepFirstHalfOfParty();
+    for (i = 0; i < count; i++)
+        total += GetMonData(&gPlayerParty[i], MON_DATA_LEVEL);
+    level = ClampLevel((total / count + GetHighestLevel() + 1) / 2);
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        while (species[i] == SPECIES_NONE || IsLegendary(species[i]) || IsInList(species, i, species[i]))
+            species[i] = GetHoodSpecies(i, level);
+        CreateMon(&gEnemyParty[i], species[i], ClampLevel(level - 1 + Random() % 3), 15, FALSE, 0, OT_ID_RANDOM_NO_SHINY, 0);
+    }
+
+    // The rival completes a team of six
+    sCogilys.partnerStart = count;
+    for (i = 0; count + i < PARTY_SIZE; i++)
+    {
+        u16 rivalSpecies = (i == 0) ? rivalStarter : EvolveForLevel(sRivalMons[i - 1], level, 2);
+
+        CreateMon(&gPlayerParty[count + i], rivalSpecies, level, 15, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    }
+    CalculatePlayerPartyCount();
+}
+
 static void BuildParties(void)
 {
     u32 i;
@@ -294,6 +498,12 @@ static void BuildParties(void)
 
     sCogilys.partnerStart = 0;
     ZeroEnemyPartyMons();
+
+    if (sCogilys.story)
+    {
+        BuildStoryParties();
+        return;
+    }
 
     if (sCogilys.friendFoe)
     {
@@ -394,6 +604,7 @@ void Cogilys_CheckEntry(void)
 void Cogilys_BeginTournament(void)
 {
     sCogilys.active = FALSE;
+    sCogilys.story = FALSE;
     sCogilys.mode = gSpecialVar_0x8004;
     sCogilys.round = 0;
     sCogilys.friendFoe = FALSE;
@@ -449,9 +660,9 @@ void Cogilys_StartBattle(void)
     gBattleTypeFlags = BATTLE_TYPE_TRAINER | BATTLE_TYPE_TRAINER_TOWER;
     if (sCogilys.mode != MODE_SINGLE)
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
-    gTrainerBattleOpponent_A = sCogilys.friendFoe ? TRAINER_PLAYER_RED : sTrainers[sCogilys.opponentA].trainerId;
+    gTrainerBattleOpponent_A = (sCogilys.friendFoe || sCogilys.story) ? TRAINER_PLAYER_RED : sTrainers[sCogilys.opponentA].trainerId;
     CreateTask(Task_DoCogilysBattle, 1);
-    PlayMapChosenOrBattleBGM(0);
+    PlayMapChosenOrBattleBGM(sCogilys.story ? MUS_VS_MEWTWO : 0);
     BattleTransition_StartOnField(BattleSetup_GetBattleTowerBattleTransition());
 }
 
@@ -642,6 +853,7 @@ void Cogilys_ReadCode(void)
 void Cogilys_BeginCodeBattle(void)
 {
     sCogilys.active = FALSE;
+    sCogilys.story = FALSE;
     sCogilys.mode = gSpecialVar_0x8004;
     sCogilys.round = 0;
     sCogilys.partnerStart = 0;
@@ -781,6 +993,8 @@ bool8 Cogilys_CanBattlerUseSlot(u8 battler, u8 slot)
 
 u8 Cogilys_GetOpponentPic(u8 battler)
 {
+    if (sCogilys.story)
+        return TRAINER_PIC_HOODED;
     if (sCogilys.friendFoe)
         return gSaveBlock2Ptr->playerGender == MALE ? TRAINER_PIC_LEAF : TRAINER_PIC_RED;
     if (Cogilys_HasTwoOpponents() && GetBattlerPosition(battler) == B_POSITION_OPPONENT_RIGHT)
@@ -790,6 +1004,8 @@ u8 Cogilys_GetOpponentPic(u8 battler)
 
 u8 Cogilys_GetOpponentClass(void)
 {
+    if (sCogilys.story)
+        return TRAINER_CLASS_RS_AROMA_LADY; // Renamed
     if (sCogilys.friendFoe)
         return TRAINER_CLASS_PKMN_TRAINER;
     return gTrainers[sTrainers[sCogilys.opponentA].trainerId].trainerClass;
@@ -797,6 +1013,11 @@ u8 Cogilys_GetOpponentClass(void)
 
 void Cogilys_CopyOpponentName(u8 *dest)
 {
+    if (sCogilys.story)
+    {
+        StringCopy(dest, sText_HoodName);
+        return;
+    }
     if (sCogilys.friendFoe)
     {
         StringCopy(dest, sText_Friend);
@@ -812,7 +1033,80 @@ void Cogilys_CopyOpponentName(u8 *dest)
 
 const u8 *Cogilys_GetEndText(bool8 opponentWon, u8 opponentIdx)
 {
+    if (sCogilys.story)
+        return opponentWon ? sText_HoodWin : sText_HoodLose;
     if (opponentWon)
         return opponentIdx == 0 ? sText_Win1 : sText_Win2;
     return opponentIdx == 0 ? sText_Lose1 : sText_Lose2;
+}
+
+
+// What the hooded trainer finds out about the player.
+// VAR_0x8004: a strong Pokémon is in the PC (STR_VAR_1), VAR_0x8005: the starter is the strongest of the team (STR_VAR_2),
+// VAR_0x8006: there are potions in the bag (STR_VAR_3)
+void Bilpopo_JudgePlayer(void)
+{
+    u32 i, j;
+    u8 best = 0;
+    u8 highest = GetHighestLevel();
+    u16 bestSpecies = SPECIES_NONE;
+    u16 starter = sStarters[VarGet(VAR_STARTER_MON) % NUM_STARTERS];
+
+    gSpecialVar_0x8004 = FALSE;
+    gSpecialVar_0x8005 = FALSE;
+    gSpecialVar_0x8006 = FALSE;
+
+    for (i = 0; i < TOTAL_BOXES_COUNT; i++)
+    {
+        for (j = 0; j < IN_BOX_COUNT; j++)
+        {
+            struct BoxPokemon *mon = GetBoxedMonPtr(i, j);
+            u16 species = GetBoxMonData(mon, MON_DATA_SPECIES_OR_EGG);
+
+            if (species != SPECIES_NONE && species != SPECIES_EGG && GetLevelFromBoxMonExp(mon) > best)
+            {
+                best = GetLevelFromBoxMonExp(mon);
+                bestSpecies = species;
+            }
+        }
+    }
+    if (bestSpecies != SPECIES_NONE)
+    {
+        gSpecialVar_0x8004 = TRUE;
+        StringCopy(gStringVar1, gSpeciesNames[bestSpecies]);
+    }
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        u16 species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG);
+
+        if (species >= starter && species <= starter + 2 && GetMonData(&gPlayerParty[i], MON_DATA_LEVEL) == highest)
+        {
+            gSpecialVar_0x8005 = TRUE;
+            StringCopy(gStringVar2, gSpeciesNames[species]);
+        }
+    }
+
+    for (i = 0; i < ARRAY_COUNT(sPotions); i++)
+    {
+        if (CheckBagHasItem(sPotions[i], 1))
+        {
+            gSpecialVar_0x8006 = TRUE;
+            CopyItemName(sPotions[i], gStringVar3);
+        }
+    }
+}
+
+void Bilpopo_StartBattle(void)
+{
+    sCogilys.active = FALSE;
+    sCogilys.story = TRUE;
+    sCogilys.mode = MODE_DOUBLE;
+    sCogilys.round = 0;
+    sCogilys.friendFoe = FALSE;
+    sCogilys.partnerStart = 0;
+    sCogilys.used = 0;
+    HealPlayerParty();
+    SavePlayerParty();
+    Cogilys_StartBattle();
 }

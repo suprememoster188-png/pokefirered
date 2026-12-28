@@ -190,8 +190,8 @@
 #define FLAG_HIDE_SAFFRON_CITY_POKECENTER_SABRINA_JOURNALS 0x0AE
 
 // Unused?
-#define FLAG_0x0AF               0x0AF
-#define FLAG_0x0B0               0x0B0
+#define FLAG_BILPOPO_MET_HOODED     0x0AF
+#define FLAG_BILPOPO_OAK_REVEALED   0x0B0
 #define FLAG_0x0B1               0x0B1
 #define FLAG_0x0B2               0x0B2
 #define FLAG_0x0B3               0x0B3
@@ -1513,6 +1513,7 @@
 #define FLAG_0x8F4                                                  (SYS_FLAGS + 0xF4)
 #define FLAG_WORLD_MAP_COGILYS_CITY FLAG_0x8F5
 #define FLAG_0x8F5                                                  (SYS_FLAGS + 0xF5)
+#define FLAG_WORLD_MAP_MONTE_BILPOPO FLAG_0x8F6
 #define FLAG_0x8F6                                                  (SYS_FLAGS + 0xF6)
 #define FLAG_0x8F7                                                  (SYS_FLAGS + 0xF7)
 #define FLAG_0x8F8                                                  (SYS_FLAGS + 0xF8)

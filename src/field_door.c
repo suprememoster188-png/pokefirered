@@ -180,6 +180,8 @@ static const u16 sDoorNullPalette63[16] = {};
 static const u8 sDoorAnimTiles_TrainerTowerRoofElevator[] = INCBIN_U8("graphics/door_anims/trainer_tower_roof_elevator.4bpp");
 static const u16 sDoorNullPalette64[16] = {};
 static const u8 sDoorAnimTiles_PokerCabin[] = INCBIN_U8("graphics/door_anims/poker_cabin.4bpp");
+static const u8 sDoorAnimTiles_BilpopoHouse[] = INCBIN_U8("graphics/door_anims/bilpopo_house.4bpp");
+static const u8 sDoorAnimTiles_BilpopoGlass[] = INCBIN_U8("graphics/door_anims/bilpopo_glass.4bpp");
 
 #define CLOSED_DOOR_TILES_OFFSET 0xFFFF
 
@@ -247,6 +249,8 @@ static const u8 sDoorAnimPalettes_Sevii67[] = {5, 5, 5, 5, 5, 5, 5, 5};
 static const u8 sDoorAnimPalettes_Teleporter[] = {8, 8, 8, 8, 8, 8, 8, 8};
 static const u8 sDoorAnimPalettes_TrainerTowerLobbyElevator[] = {8, 8, 2, 2, 2, 2, 2, 2};
 static const u8 sDoorAnimPalettes_TrainerTowerRoofElevator[] = {11, 11, 2, 2, 2, 2, 2, 2};
+static const u8 sDoorAnimPalettes_BilpopoHouse[] = {7, 7, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_BilpopoGlass[] = {9, 9, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimPalettes_PokerCabin[] = {7, 7, 7, 7, 7, 7, 7, 7};
 
 static const struct DoorGraphics sDoorGraphics[] = {
@@ -287,6 +291,8 @@ static const struct DoorGraphics sDoorGraphics[] = {
     {METATILE_TrainerTower_LobbyElevatorDoor,              DOOR_SOUND_SLIDING, DOOR_SIZE_1x2, sDoorAnimTiles_TrainerTowerLobbyElevator, sDoorAnimPalettes_TrainerTowerLobbyElevator},
     {METATILE_TrainerTower_RoofElevatorDoor,               DOOR_SOUND_SLIDING, DOOR_SIZE_1x2, sDoorAnimTiles_TrainerTowerRoofElevator, sDoorAnimPalettes_TrainerTowerRoofElevator},
     {METATILE_CeruleanCity_CabinDoor,                      DOOR_SOUND_NORMAL,  DOOR_SIZE_1x1, sDoorAnimTiles_PokerCabin, sDoorAnimPalettes_PokerCabin},
+    {METATILE_Bilpopo_DoorHouse, DOOR_SOUND_NORMAL, DOOR_SIZE_1x1, sDoorAnimTiles_BilpopoHouse, sDoorAnimPalettes_BilpopoHouse},
+    {METATILE_Bilpopo_DoorGlass, DOOR_SOUND_SLIDING, DOOR_SIZE_1x1, sDoorAnimTiles_BilpopoGlass, sDoorAnimPalettes_BilpopoGlass},
     {}
 };
 

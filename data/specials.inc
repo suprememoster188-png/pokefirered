@@ -468,6 +468,9 @@ gSpecials::
 	def_special Cogilys_EnterRoomCode
 	def_special Cogilys_ReadRoomCode
 	def_special Cogilys_ClearRoomCode
+	def_special Bilpopo_JudgePlayer
+	def_special Bilpopo_StartBattle
+	def_special DoHoodScene
 	def_special Outfit_CheckOwned
 	def_special Outfit_Buy
 	def_special Outfit_Wear

@@ -206,3 +206,5 @@ const u16 gMetatiles_Cogilys[] = INCBIN_U16("data/tilesets/secondary/cogilys/met
 const u32 gMetatileAttributes_Cogilys[] = INCBIN_U32("data/tilesets/secondary/cogilys/metatile_attributes.bin");
 const u16 gMetatiles_PokerCabin[] = INCBIN_U16("data/tilesets/secondary/poker_cabin/metatiles.bin");
 const u32 gMetatileAttributes_PokerCabin[] = INCBIN_U32("data/tilesets/secondary/poker_cabin/metatile_attributes.bin");
+const u16 gMetatiles_Bilpopo[] = INCBIN_U16("data/tilesets/secondary/bilpopo/metatiles.bin");
+const u32 gMetatileAttributes_Bilpopo[] = INCBIN_U32("data/tilesets/secondary/bilpopo/metatile_attributes.bin");

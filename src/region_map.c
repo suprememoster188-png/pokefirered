@@ -571,7 +571,6 @@ static const u8 sSeviiMapsecs[3][30] = {
         MAPSEC_CANYON_ENTRANCE,
         MAPSEC_SEVAULT_CANYON,
         MAPSEC_TANOBY_RUINS,
-        MAPSEC_SEVII_ISLE_22,
         MAPSEC_TRAINER_TOWER_2,
         MAPSEC_DOTTED_HOLE,
         MAPSEC_PATTERN_BUSH,
@@ -907,7 +906,7 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_CANYON_ENTRANCE     - KANTO_MAPSEC_START] = {MAP(MAP_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE),  HEAL_LOCATION_NONE},
     [MAPSEC_SEVAULT_CANYON      - KANTO_MAPSEC_START] = {MAP(MAP_SEVEN_ISLAND_SEVAULT_CANYON),           HEAL_LOCATION_NONE},
     [MAPSEC_TANOBY_RUINS        - KANTO_MAPSEC_START] = {MAP(MAP_SEVEN_ISLAND_TANOBY_RUINS),             HEAL_LOCATION_NONE},
-    [MAPSEC_SEVII_ISLE_22       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
+    [MAPSEC_MONTE_BILPOPO       - KANTO_MAPSEC_START] = {MAP(MAP_MONTE_BILPOPO),                         HEAL_LOCATION_MONTE_BILPOPO},
     [MAPSEC_COGILYS_ROUTE       - KANTO_MAPSEC_START] = {MAP(MAP_COGILYS_ROUTE),                           HEAL_LOCATION_NONE},
     [MAPSEC_COGILYS             - KANTO_MAPSEC_START] = {MAP(MAP_COGILYS_CITY),                          HEAL_LOCATION_COGILYS_CITY},
     [MAPSEC_NAVEL_ROCK          - KANTO_MAPSEC_START] = {MAP(MAP_NAVEL_ROCK_EXTERIOR),                   HEAL_LOCATION_NONE},
@@ -1030,6 +1029,7 @@ static void InitRegionMapType(void)
     // Cogilys and its route use Sevii mapsecs that had no map, but they are in Kanto
     if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START
      && gMapHeader.regionMapSectionId != MAPSEC_COGILYS
+     && gMapHeader.regionMapSectionId != MAPSEC_MONTE_BILPOPO
      && gMapHeader.regionMapSectionId != MAPSEC_COGILYS_ROUTE)
     {
         // Mapsec is in Sevii Islands, determine which map to use
@@ -2976,6 +2976,8 @@ static u8 GetMapsecType(u8 mapsec)
         return FlagGet(FLAG_WORLD_MAP_INDIGO_PLATEAU_EXTERIOR) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_SAFFRON_CITY:
         return FlagGet(FLAG_WORLD_MAP_SAFFRON_CITY) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+    case MAPSEC_MONTE_BILPOPO:
+        return FlagGet(FLAG_WORLD_MAP_MONTE_BILPOPO) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_COGILYS:
         return FlagGet(FLAG_WORLD_MAP_COGILYS_CITY) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_ONE_ISLAND:
