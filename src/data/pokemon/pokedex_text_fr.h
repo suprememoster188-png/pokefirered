@@ -356,9 +356,9 @@ const u8 gDiglettPokedexText[] = _(
 const u8 gDiglettPokedexTextUnused[] = _("");
 
 const u8 gDugtrioPokedexText[] = _(
-    "In battle, it digs through the ground and\n"
-    "strikes the unsuspecting foe from an\n"
-    "unexpected direction.");
+    "O nome completo é GRAPTOPETALUM. O\n"
+    "macho usa uma flor rosa na cabeça para\n"
+    "chamar a atenção da fêmea.");
 
 const u8 gDugtrioPokedexTextUnused[] = _("");
 

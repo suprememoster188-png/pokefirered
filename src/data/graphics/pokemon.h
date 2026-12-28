@@ -607,6 +607,9 @@ const u8 gMonIcon_Seel[] = INCBIN_U8("graphics/pokemon/seel/icon.4bpp");
 const u32 gMonFrontPic_SeelFemale[] = INCBIN_U32("graphics/pokemon/seel/female_front.4bpp.lz");
 const u32 gMonBackPic_SeelFemale[] = INCBIN_U32("graphics/pokemon/seel/female_back.4bpp.lz");
 const u8 gMonIcon_SeelFemale[] = INCBIN_U8("graphics/pokemon/seel/female_icon.4bpp");
+const u32 gMonFrontPic_DugtrioFemale[] = INCBIN_U32("graphics/pokemon/dugtrio/female_front.4bpp.lz");
+const u32 gMonBackPic_DugtrioFemale[] = INCBIN_U32("graphics/pokemon/dugtrio/female_back.4bpp.lz");
+const u8 gMonIcon_DugtrioFemale[] = INCBIN_U8("graphics/pokemon/dugtrio/female_icon.4bpp");
 const u8 gMonFootprint_Seel[] = INCBIN_U8("graphics/pokemon/seel/footprint.1bpp");
 
 const u32 gMonFrontPic_Dewgong[] = INCBIN_U32("graphics/pokemon/dewgong/front.4bpp.lz");

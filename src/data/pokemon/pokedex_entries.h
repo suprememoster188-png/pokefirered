@@ -665,13 +665,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DUGTRIO] =
     {
-        .categoryName = _("MOLE"),
-        .height = 7,
-        .weight = 333,
+        .categoryName = _("SUCULENTA"),
+        .height = 9,
+        .weight = 300,
         .description = gDugtrioPokedexText,
         .unusedDescription = gDugtrioPokedexTextUnused,
-        .pokemonScale = 384,
-        .pokemonOffset = 14,
+        .pokemonScale = 420,
+        .pokemonOffset = 9,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

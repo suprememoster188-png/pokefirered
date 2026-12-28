@@ -2209,6 +2209,7 @@ static u32 DexScreen_GetDefaultPersonality(int species)
     case SPECIES_SEEL:
     case SPECIES_ONIX:
     case SPECIES_STEELIX:
+    case SPECIES_DUGTRIO:
         return 0xFF; // Always show the male
     default:
         return 0;
