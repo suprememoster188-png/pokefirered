@@ -743,12 +743,12 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PRIMEAPE] =
     {
-        .categoryName = _("PIG MONKEY"),
+        .categoryName = _("MACACO"),
         .height = 10,
         .weight = 320,
         .description = gPrimeapePokedexText,
         .unusedDescription = gPrimeapePokedexTextUnused,
-        .pokemonScale = 326,
+        .pokemonScale = 390,
         .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,

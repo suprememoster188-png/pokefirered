@@ -398,9 +398,9 @@ const u8 gMankeyPokedexText[] = _(
 const u8 gMankeyPokedexTextUnused[] = _("");
 
 const u8 gPrimeapePokedexText[] = _(
-    "It is always outrageously furious. If it\n"
-    "gives chase, it will tenaciously track the\n"
-    "target no matter how far.");
+    "Ri na luta para confundir o rival. Usa\n"
+    "a cauda enrolada como mola e acerta\n"
+    "socos que vêm de cima.");
 
 const u8 gPrimeapePokedexTextUnused[] = _("");
 
