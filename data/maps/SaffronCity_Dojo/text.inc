@@ -81,8 +81,8 @@ SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
     .string "from the KARATE MASTER.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonchan::
-    .string "You want the piston-punching\n"
-    .string "HITMONCHAN?$"
+    .string "You want the one-eyed giant\n"
+    .string "ABISSON?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster2::
     .string "{PLAYER}は　カラテ　だいおう　から\n"

@@ -3111,12 +3111,12 @@ const struct SpeciesInfo gSpeciesInfo[] =
     },
     [SPECIES_HITMONCHAN] =
     {
-        .baseHP = 50,
-        .baseAttack = 105,
-        .baseDefense = 79,
-        .baseSpeed = 76,
+        .baseHP = 90,
+        .baseAttack = 115,
+        .baseDefense = 100,
+        .baseSpeed = 45,
         .baseSpAttack = 35,
-        .baseSpDefense = 110,
+        .baseSpDefense = 70,
         .types = {TYPE_FIGHTING, TYPE_FIGHTING},
         .catchRate = 45,
         .expYield = 140,
@@ -3135,7 +3135,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_HUMAN_LIKE, EGG_GROUP_HUMAN_LIKE},
         .abilities = {ABILITY_KEEN_EYE, ABILITY_NONE},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_BROWN,
+        .bodyColor = BODY_COLOR_GRAY,
         .noFlip = FALSE,
     },
     [SPECIES_LICKITUNG] =

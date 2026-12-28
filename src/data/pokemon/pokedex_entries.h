@@ -1393,15 +1393,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HITMONCHAN] =
     {
-        .categoryName = _("PUNCHING"),
-        .height = 14,
-        .weight = 502,
+        .categoryName = _("GUARDIÃO"),
+        .height = 26,
+        .weight = 2800,
         .description = gHitmonchanPokedexText,
         .unusedDescription = gHitmonchanPokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 1,
-        .trainerScale = 264,
-        .trainerOffset = -2,
+        .pokemonScale = 280,
+        .pokemonOffset = 0,
+        .trainerScale = 440,
+        .trainerOffset = 9,
     },
 
     [NATIONAL_DEX_LICKITUNG] =

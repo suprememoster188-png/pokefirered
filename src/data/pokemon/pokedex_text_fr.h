@@ -748,9 +748,9 @@ const u8 gHitmonleePokedexText[] = _(
 const u8 gHitmonleePokedexTextUnused[] = _("");
 
 const u8 gHitmonchanPokedexText[] = _(
-    "The spirit of a pro boxer has infused this\n"
-    "POKéMON. It throws punches that are\n"
-    "faster than a bullet train.");
+    "Dormiu tanto tempo que nasceu musgo nas\n"
+    "costas. Seu olho gigante vê tudo, e um\n"
+    "soco dele faz a terra tremer.");
 
 const u8 gHitmonchanPokedexTextUnused[] = _("");
 
