@@ -613,13 +613,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PARASECT] =
     {
-        .categoryName = _("MUSHROOM"),
-        .height = 10,
-        .weight = 295,
+        .categoryName = _("COGUMELO"),
+        .height = 14,
+        .weight = 450,
         .description = gParasectPokedexText,
         .unusedDescription = gParasectPokedexTextUnused,
-        .pokemonScale = 307,
-        .pokemonOffset = 8,
+        .pokemonScale = 300,
+        .pokemonOffset = 2,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

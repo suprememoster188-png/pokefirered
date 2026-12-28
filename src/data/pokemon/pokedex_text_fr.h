@@ -328,9 +328,9 @@ const u8 gParasPokedexText[] = _(
 const u8 gParasPokedexTextUnused[] = _("");
 
 const u8 gParasectPokedexText[] = _(
-    "It scatters toxic spores from the\n"
-    "mushroom cap. In China, the spores are\n"
-    "used as herbal medicine.");
+    "Um mofo verde tomou conta do corpo\n"
+    "dele. Os olhos brilham no escuro e os\n"
+    "esporos fazem qualquer um dormir.");
 
 const u8 gParasectPokedexTextUnused[] = _("");
 
