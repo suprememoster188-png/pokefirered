@@ -338,6 +338,10 @@ static const u16 sPotions[] =
     ITEM_POTION, ITEM_SUPER_POTION, ITEM_HYPER_POTION, ITEM_MAX_POTION, ITEM_FULL_RESTORE,
 };
 
+static EWRAM_DATA u8 sPartnerText[48] = {0};
+
+static const u8 sText_PartnerIntro[] = _(" sent out {B_PLAYER_MON2_NAME}!\nGo! {B_PLAYER_MON1_NAME}!");
+static const u8 sText_PartnerSentOut[] = _(" sent\nout {B_BUFF1}!");
 static const u8 sText_HoodName[] = _("???");
 static const u8 sText_HoodLose[] = _("Hahaha! Agora sim!\nVocês lutaram como um time!");
 static const u8 sText_HoodWin[] = _("Vocês só pensam em si mesmos.\nAinda falta muito...");
@@ -1109,4 +1113,15 @@ void Bilpopo_StartBattle(void)
     HealPlayerParty();
     SavePlayerParty();
     Cogilys_StartBattle();
+}
+
+// "BLUE sent out X!" instead of "Go! X!" for the Pokémon of the trainer beside the player.
+const u8 *Cogilys_GetPartnerSendOutText(bool8 intro)
+{
+    if (sCogilys.story)
+        StringCopy(sPartnerText, gSaveBlock1Ptr->rivalName);
+    else
+        StringCopy(sPartnerText, gTrainers[sTrainers[sCogilys.partner].trainerId].trainerName);
+    StringAppend(sPartnerText, intro ? sText_PartnerIntro : sText_PartnerSentOut);
+    return sPartnerText;
 }

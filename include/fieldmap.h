@@ -46,6 +46,7 @@ bool8 CameraMove(s32 x, s32 y);
 void CopyMapTilesetsToVram(struct MapLayout const * mapLayout);
 void LoadMapTilesetPalettes(struct MapLayout const * mapLayout);
 void InitMap(void);
+void CopyPrimaryTilesetToVramUsingHeap(const struct MapLayout *mapLayout);
 void CopySecondaryTilesetToVramUsingHeap(const struct MapLayout * mapLayout);
 void LoadSecondaryTilesetPalette(const struct MapLayout * mapLayout);
 void InitMapFromSavedGame(void);

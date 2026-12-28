@@ -80,6 +80,10 @@ MonteBilpopo_Text_Challenge::
 	.string "Vou curar os seus POKéMON antes.\n"
 	.string "Quero uma luta justa!$"
 
+MonteBilpopo_Text_Posts::
+	.string "???: Cada um no seu posto! Que\n"
+	.string "comece o duelo!$"
+
 MonteBilpopo_Text_RivalReady::
 	.string "{RIVAL}: Ha! Vamos, {PLAYER}! Vê se\n"
 	.string "não me atrapalha!$"

@@ -208,3 +208,5 @@ const u16 gMetatiles_PokerCabin[] = INCBIN_U16("data/tilesets/secondary/poker_ca
 const u32 gMetatileAttributes_PokerCabin[] = INCBIN_U32("data/tilesets/secondary/poker_cabin/metatile_attributes.bin");
 const u16 gMetatiles_Bilpopo[] = INCBIN_U16("data/tilesets/secondary/bilpopo/metatiles.bin");
 const u32 gMetatileAttributes_Bilpopo[] = INCBIN_U32("data/tilesets/secondary/bilpopo/metatile_attributes.bin");
+const u16 gMetatiles_BilpopoGeneral[] = INCBIN_U16("data/tilesets/primary/bilpopo_general/metatiles.bin");
+const u32 gMetatileAttributes_BilpopoGeneral[] = INCBIN_U32("data/tilesets/primary/bilpopo_general/metatile_attributes.bin");

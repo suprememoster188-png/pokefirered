@@ -778,3 +778,14 @@ const struct Tileset gTileset_Bilpopo =
     .metatileAttributes = gMetatileAttributes_Bilpopo,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_BilpopoGeneral =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_BilpopoGeneral,
+    .palettes = gTilesetPalettes_BilpopoGeneral,
+    .metatiles = gMetatiles_BilpopoGeneral,
+    .metatileAttributes = gMetatileAttributes_BilpopoGeneral,
+    .callback = NULL,
+};

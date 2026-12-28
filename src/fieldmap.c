@@ -917,6 +917,11 @@ void CopySecondaryTilesetToVram(const struct MapLayout *mapLayout)
     CopyTilesetToVram(mapLayout->secondaryTileset, NUM_TILES_TOTAL - NUM_TILES_IN_PRIMARY, NUM_TILES_IN_PRIMARY);
 }
 
+void CopyPrimaryTilesetToVramUsingHeap(const struct MapLayout *mapLayout)
+{
+    CopyTilesetToVramUsingHeap(mapLayout->primaryTileset, NUM_TILES_IN_PRIMARY, 0);
+}
+
 void CopySecondaryTilesetToVramUsingHeap(const struct MapLayout *mapLayout)
 {
     CopyTilesetToVramUsingHeap(mapLayout->secondaryTileset, NUM_TILES_TOTAL - NUM_TILES_IN_PRIMARY, NUM_TILES_IN_PRIMARY);

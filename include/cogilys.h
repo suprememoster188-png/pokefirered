@@ -8,6 +8,7 @@ bool8 Cogilys_HasPartner(void);
 // FALSE when that party slot belongs to the trainer fighting beside this battler.
 bool8 Cogilys_CanBattlerUseSlot(u8 battler, u8 slot);
 u8 Cogilys_GetOpponentPic(u8 battler);
+const u8 *Cogilys_GetPartnerSendOutText(bool8 intro);
 u8 Cogilys_GetOpponentClass(void);
 void Cogilys_CopyOpponentName(u8 *dest);
 const u8 *Cogilys_GetEndText(bool8 opponentWon, u8 opponentIdx);

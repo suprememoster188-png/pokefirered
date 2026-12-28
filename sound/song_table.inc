@@ -348,6 +348,7 @@ gSongTable::
 	song mus_teachy_tv_menu, 0, 0
 	song mus_champion_gate, 0, 0
 	song mus_cogilys, 0, 0
+	song mus_monte_bilpopo, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

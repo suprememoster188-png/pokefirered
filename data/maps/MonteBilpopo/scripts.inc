@@ -126,15 +126,33 @@ MonteBilpopo_EventScript_Challenge::
 	playbgm MUS_ENCOUNTER_ROCKET, 0
 	msgbox MonteBilpopo_Text_LearnNothing
 	closemessage
-	applymovement LOCALID_BILPOPO_HOODED, MonteBilpopo_Movement_StepBack
-	waitmovement 0
 	msgbox MonteBilpopo_Text_Challenge
+	closemessage
+	applymovement LOCALID_BILPOPO_HOODED, MonteBilpopo_Movement_HoodedToPost
+	waitmovement 0
 	msgbox MonteBilpopo_Text_RivalReady
 	closemessage
+	applymovement LOCALID_PLAYER, MonteBilpopo_Movement_PlayerToPost
+	applymovement LOCALID_BILPOPO_RIVAL, MonteBilpopo_Movement_RivalToPost
+	waitmovement 0
+	waitmovement LOCALID_BILPOPO_RIVAL
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, MonteBilpopo_Movement_CameraRight
+	waitmovement 0
+	msgbox MonteBilpopo_Text_Posts
+	closemessage
+	playse SE_PIN
+	applymovement LOCALID_BILPOPO_HOODED, MonteBilpopo_Movement_Ready
+	waitmovement 0
+	applymovement LOCALID_CAMERA, MonteBilpopo_Movement_CameraBack
+	waitmovement 0
+	special RemoveCameraObject
 	special Bilpopo_StartBattle
 	waitstate
 	special Cogilys_FinishBattle
 	goto_if_eq VAR_RESULT, FALSE, MonteBilpopo_EventScript_Lost
+	applymovement LOCALID_BILPOPO_HOODED, MonteBilpopo_Movement_HoodedComes
+	waitmovement 0
 	msgbox MonteBilpopo_Text_Won
 	closemessage
 	delay 30
@@ -149,6 +167,9 @@ MonteBilpopo_EventScript_Challenge::
 	applymovement LOCALID_BILPOPO_RIVAL, MonteBilpopo_Movement_Shock
 	waitmovement 0
 	msgbox MonteBilpopo_Text_RivalShock
+	closemessage
+	applymovement LOCALID_BILPOPO_OAK, MonteBilpopo_Movement_OakComes
+	waitmovement 0
 	msgbox MonteBilpopo_Text_OakReveal
 	closemessage
 	applymovement LOCALID_BILPOPO_OAK, MonteBilpopo_Movement_OakLeaves
@@ -284,16 +305,47 @@ MonteBilpopo_Movement_FromBehind::
 	face_up
 	step_end
 
-MonteBilpopo_Movement_StepBack::
-	lock_facing_direction
-	walk_up
-	unlock_facing_direction
+MonteBilpopo_Movement_HoodedToPost::
+	walk_right
+	walk_right
+	walk_right
+	face_left
 	delay_16
 	delay_16
 	step_end
 
 MonteBilpopo_Movement_StepForward::
-	walk_down
+	walk_left
+	walk_left
+	walk_left
+	face_down
+	step_end
+
+MonteBilpopo_Movement_PlayerToPost::
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	face_right
+	delay_16
+	step_end
+
+MonteBilpopo_Movement_RivalToPost::
+	delay_16
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_left
+	face_right
+	delay_16
+	step_end
+
+MonteBilpopo_Movement_Ready::
+	emote_exclamation_mark
+	delay_16
+	delay_16
 	step_end
 
 MonteBilpopo_Movement_Shock::
@@ -312,7 +364,8 @@ MonteBilpopo_Movement_OakLeaves::
 	walk_down
 	walk_down
 	walk_down
-	walk_down
+	walk_right
+	walk_right
 	walk_right
 	walk_right
 	walk_right
@@ -322,12 +375,38 @@ MonteBilpopo_Movement_OakLeaves::
 	walk_right
 	step_end
 
+MonteBilpopo_Movement_OakComes::
+	walk_left
+	walk_left
+	step_end
+
+MonteBilpopo_Movement_HoodedComes::
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+MonteBilpopo_Movement_CameraRight::
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+MonteBilpopo_Movement_CameraBack::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
 MonteBilpopo_Movement_RivalTurns::
-	walk_down
-	walk_down
+	walk_right
+	walk_right
+	walk_right
 	delay_16
 	delay_16
-	face_up
+	face_left
 	delay_16
 	step_end
 
@@ -335,12 +414,18 @@ MonteBilpopo_Movement_WatchRival::
 	delay_16
 	delay_16
 	delay_16
-	walk_in_place_fast_down
+	walk_in_place_fast_right
 	step_end
 
 MonteBilpopo_Movement_RivalLeaves::
+	walk_right
+	walk_right
 	walk_down
 	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
 	walk_right
 	walk_right
 	walk_right

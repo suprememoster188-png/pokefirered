@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cogilys.h"
 #include "gflib.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -1597,6 +1598,8 @@ void BufferStringBattle(u16 stringId)
             {
                 if (gBattleTypeFlags & BATTLE_TYPE_MULTI)
                     stringPtr = sText_LinkPartnerSentOutPkmnGoPkmn;
+                else if (Cogilys_HasPartner())
+                    stringPtr = Cogilys_GetPartnerSendOutText(TRUE);
                 else
                     stringPtr = sText_GoTwoPkmn;
             }
@@ -1657,7 +1660,9 @@ void BufferStringBattle(u16 stringId)
     case STRINGID_SWITCHINMON: // switch-in msg
         if (GetBattlerSide(gBattleScripting.battler) == B_SIDE_PLAYER)
         {
-            if (*(&gBattleStruct->hpScale) == 0 || gBattleTypeFlags & BATTLE_TYPE_DOUBLE)
+            if (Cogilys_HasPartner() && GetBattlerPosition(gBattleScripting.battler) == B_POSITION_PLAYER_RIGHT)
+                stringPtr = Cogilys_GetPartnerSendOutText(FALSE);
+            else if (*(&gBattleStruct->hpScale) == 0 || gBattleTypeFlags & BATTLE_TYPE_DOUBLE)
                 stringPtr = sText_GoPkmn2;
             else if (*(&gBattleStruct->hpScale) == 1)
                 stringPtr = sText_DoItPkmn;

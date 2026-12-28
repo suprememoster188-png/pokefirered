@@ -354,6 +354,7 @@
 #define MUS_TEACHY_TV_MENU        346 // MUS_TVNOIZE
 #define MUS_CHAMPION_GATE         347
 #define MUS_COGILYS               348
+#define MUS_MONTE_BILPOPO         349
 
 #define MUS_NONE                    0xFFFF
 

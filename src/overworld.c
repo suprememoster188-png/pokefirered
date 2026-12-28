@@ -752,6 +752,7 @@ bool8 SetDiveWarpDive(u16 x, u16 y)
 void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
 {
     int paletteIndex;
+    const struct Tileset *oldPrimaryTileset = gMapHeader.mapLayout->primaryTileset;
 
     SetWarpDestination(mapGroup, mapNum, -1, -1, -1);
     Overworld_TryMapConnectionMusicTransition();
@@ -770,11 +771,16 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
     RunOnTransitionMapScript();
     TryRegenerateRenewableHiddenItems();
     InitMap();
+    if (gMapHeader.mapLayout->primaryTileset != oldPrimaryTileset)
+        CopyPrimaryTilesetToVramUsingHeap(gMapHeader.mapLayout);
     CopySecondaryTilesetToVramUsingHeap(gMapHeader.mapLayout);
     LoadSecondaryTilesetPalette(gMapHeader.mapLayout);
     for (paletteIndex = 7; paletteIndex < 13; paletteIndex++)
         ApplyWeatherGammaShiftToPal(paletteIndex);
-    InitSecondaryTilesetAnimation();
+    if (gMapHeader.mapLayout->primaryTileset != oldPrimaryTileset)
+        InitTilesetAnimations();
+    else
+        InitSecondaryTilesetAnimation();
     UpdateLocationHistoryForRoamer();
     RoamerMove();
     QL_ResetDefeatedWildMonRecord();
