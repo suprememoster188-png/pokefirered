@@ -8,21 +8,21 @@ VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
     .string "that one!$"
 
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
-    .string "I just adore my SEEL!\n"
+    .string "I just adore my ESEELK!\n"
     .string "It's so lovable!\p"
-    .string "It squeals, “Kyuuuh,” when I\n"
+    .string "It squeals, “Eseee,” when I\n"
     .string "hug it!$"
 
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
     .string "Oh, dear!\p"
-    .string "My SEEL is far more attractive.\n"
+    .string "My ESEELK is far more attractive.\n"
     .string "By double, I would say.$"
 
 VermilionCity_PokemonFanClub_Text_Pikachu::
     .string "A CLOUD: Bzzt! Bzzzt!$"
 
 VermilionCity_PokemonFanClub_Text_Seel::
-    .string "SEEL: Kyuoo!$"
+    .string "ESEELK: Eseee!$"
 
 VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
     .string "I chair the POKéMON Fan Club!\p"

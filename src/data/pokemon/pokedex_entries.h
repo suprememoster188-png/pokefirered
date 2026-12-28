@@ -1120,13 +1120,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SEEL] =
     {
-        .categoryName = _("SEA LION"),
+        .categoryName = _("MOREIA"),
         .height = 11,
-        .weight = 900,
+        .weight = 300,
         .description = gSeelPokedexText,
         .unusedDescription = gSeelPokedexTextUnused,
-        .pokemonScale = 298,
-        .pokemonOffset = 8,
+        .pokemonScale = 320,
+        .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

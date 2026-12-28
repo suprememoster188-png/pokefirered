@@ -272,7 +272,7 @@ const struct CompressedSpriteSheet gMonFrontPicTable[] =
     SPECIES_SPRITE(OLD_UNOWN_S, gMonFrontPic_DoubleQuestionMark),
     SPECIES_SPRITE(OLD_UNOWN_T, gMonFrontPic_DoubleQuestionMark),
     SPECIES_SPRITE(OLD_UNOWN_U, gMonFrontPic_DoubleQuestionMark),
-    SPECIES_SPRITE(OLD_UNOWN_V, gMonFrontPic_DoubleQuestionMark),
+    SPECIES_SPRITE(OLD_UNOWN_V, gMonFrontPic_SeelFemale),
     SPECIES_SPRITE(OLD_UNOWN_W, gMonFrontPic_SeadraFemale),
     SPECIES_SPRITE(OLD_UNOWN_X, gMonFrontPic_Beedrill),
     SPECIES_SPRITE(OLD_UNOWN_Y, gMonFrontPic_KakunaFemale),

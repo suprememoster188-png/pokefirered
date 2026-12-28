@@ -601,9 +601,9 @@ const u8 gDodrioPokedexText[] = _(
 const u8 gDodrioPokedexTextUnused[] = _("");
 
 const u8 gSeelPokedexText[] = _(
-    "Covered with light blue fur, its hide is\n"
-    "thick and tough. It is active in bitter\n"
-    "cold of minus 40 degrees Fahrenheit.");
+    "Mora nas cavernas geladas do mar e ataca\n"
+    "de boca aberta. A fêmea atrai as presas\n"
+    "balançando a ponta roxa da cauda.");
 
 const u8 gSeelPokedexTextUnused[] = _("");
 
