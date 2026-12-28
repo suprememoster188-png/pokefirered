@@ -804,9 +804,9 @@ const u8 gTangelaPokedexText[] = _(
 const u8 gTangelaPokedexTextUnused[] = _("");
 
 const u8 gKangaskhanPokedexText[] = _(
-    "The female raises its offspring in a pouch\n"
-    "on its belly. It is skilled at attacking\n"
-    "using COMET PUNCH.");
+    "Leva uma espada nas costas e nunca sorri.\n"
+    "Quem tenta tirar a coleira dele descobre\n"
+    "por que ele é tão respeitado.");
 
 const u8 gKangaskhanPokedexTextUnused[] = _("");
 

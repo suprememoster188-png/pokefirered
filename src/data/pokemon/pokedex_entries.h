@@ -1497,15 +1497,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KANGASKHAN] =
     {
-        .categoryName = _("PARENT"),
-        .height = 22,
-        .weight = 800,
+        .categoryName = _("GUERREIRO"),
+        .height = 9,
+        .weight = 350,
         .description = gKangaskhanPokedexText,
         .unusedDescription = gKangaskhanPokedexTextUnused,
-        .pokemonScale = 257,
-        .pokemonOffset = -3,
-        .trainerScale = 349,
-        .trainerOffset = 5,
+        .pokemonScale = 350,
+        .pokemonOffset = 5,
+        .trainerScale = 256,
+        .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_HORSEA] =

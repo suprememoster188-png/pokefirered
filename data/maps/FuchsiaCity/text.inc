@@ -54,9 +54,9 @@ FuchsiaCity_Text_VoltorbSign::
     .string "The very image of a POKé BALL.$"
 
 FuchsiaCity_Text_KangaskhanSign::
-    .string "Name: KANGASKHAN\p"
-    .string "A maternal POKéMON that raises its\n"
-    .string "young in a pouch on its belly.$"
+    .string "Nome: ORDOCOMM\p"
+    .string "Um cão guerreiro de cara fechada.\n"
+    .string "A espada nunca sai das costas dele.$"
 
 FuchsiaCity_Text_SlowpokeSign::
     .string "Name: SLOWPOKE\n"
@@ -81,16 +81,16 @@ FuchsiaCity_Text_Ellipsis::
     .string "……$"
 
 Text_SubstituteTeach::
-    .string "Aww, I wish I was a KANGASKHAN\n"
-    .string "baby.\p"
-    .string "I'd love to be a substitute for the\n"
-    .string "baby…\p"
-    .string "And snuggle in the mother\n"
-    .string "KANGASKHAN's belly pouch.\p"
-    .string "But only POKéMON can use the\n"
-    .string "technique SUBSTITUTE…\p"
-    .string "Want me to teach SUBSTITUTE to\n"
-    .string "one of your POKéMON?$"
+    .string "Ah, eu queria ser um filhote de\n"
+    .string "ORDOCOMM!\p"
+    .string "Eu ia amar ficar no lugar do\n"
+    .string "filhote…\p"
+    .string "E dormir quentinho no pelo macio\n"
+    .string "do ORDOCOMM.\p"
+    .string "Mas só POKéMON conseguem usar o\n"
+    .string "golpe SUBSTITUTE…\p"
+    .string "Quer que eu ensine SUBSTITUTE para\n"
+    .string "um dos seus POKéMON?$"
 
 Text_SubstituteDeclined::
     .string "Oh, really?\n"
@@ -101,8 +101,8 @@ Text_SubstituteWhichMon::
     .string "SUBSTITUTE?$"
 
 Text_SubstituteTaught::
-    .string "Boy, what I'd give to crawl inside\n"
-    .string "a KANGASKHAN belly pouch…$"
+    .string "Nossa, o que eu não daria para\n"
+    .string "abraçar um ORDOCOMM…$"
 
 FuchsiaCity_Text_MyFatherIsGymLeader::
     .string "My father is the GYM LEADER of\n"
