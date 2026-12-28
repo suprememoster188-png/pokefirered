@@ -391,9 +391,9 @@ const u8 gGolduckPokedexText[] = _(
 const u8 gGolduckPokedexTextUnused[] = _("");
 
 const u8 gMankeyPokedexText[] = _(
-    "Light and agile on its feet, and ferocious\n"
-    "in temperament. When angered, it flies into\n"
-    "an uncontrollable frenzy.");
+    "Anda sempre sorrindo, mas luta como\n"
+    "ninguém. As marcas vermelhas ficam mais\n"
+    "quentes a cada soco.");
 
 const u8 gMankeyPokedexTextUnused[] = _("");
 

@@ -282,8 +282,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_MANKEY] =
     {
-        .size = MON_COORDS_SIZE(48, 48),
-        .y_offset = 14,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_PRIMEAPE] =
     {

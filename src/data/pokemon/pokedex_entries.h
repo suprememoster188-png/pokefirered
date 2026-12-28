@@ -730,13 +730,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MANKEY] =
     {
-        .categoryName = _("PIG MONKEY"),
+        .categoryName = _("MACACO"),
         .height = 5,
         .weight = 280,
         .description = gMankeyPokedexText,
         .unusedDescription = gMankeyPokedexTextUnused,
-        .pokemonScale = 388,
-        .pokemonOffset = 16,
+        .pokemonScale = 470,
+        .pokemonOffset = 11,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
