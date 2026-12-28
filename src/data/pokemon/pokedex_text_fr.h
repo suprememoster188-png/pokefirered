@@ -153,9 +153,9 @@ const u8 gSpearowPokedexText[] = _(
 const u8 gSpearowPokedexTextUnused[] = _("");
 
 const u8 gFearowPokedexText[] = _(
-    "Its huge and magnificent wings can keep it\n"
-    "aloft in the sky. It can remain flying a\n"
-    "whole day without landing.");
+    "Quem o vê no céu só tem um vislumbre: um\n"
+    "risco de cores e ele já sumiu. Voa de\n"
+    "uma cidade a outra sem descansar.");
 
 const u8 gFearowPokedexTextUnused[] = _("");
 

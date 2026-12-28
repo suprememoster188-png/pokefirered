@@ -1027,7 +1027,10 @@ static void InitRegionMapType(void)
         sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = FALSE;
     region = REGIONMAP_KANTO;
     j = REGIONMAP_KANTO;
-    if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START)
+    // Cogilys and its route use Sevii mapsecs that had no map, but they are in Kanto
+    if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START
+     && gMapHeader.regionMapSectionId != MAPSEC_COGILYS
+     && gMapHeader.regionMapSectionId != MAPSEC_COGILYS_ROUTE)
     {
         // Mapsec is in Sevii Islands, determine which map to use
         while (region == REGIONMAP_KANTO)

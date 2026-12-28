@@ -288,14 +288,14 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FEAROW] =
     {
-        .categoryName = _("BEAK"),
+        .categoryName = _("BEIJA-FLOR"),
         .height = 12,
         .weight = 380,
         .description = gFearowPokedexText,
         .unusedDescription = gFearowPokedexTextUnused,
-        .pokemonScale = 282,
-        .pokemonOffset = -1,
-        .trainerScale = 272,
+        .pokemonScale = 370,
+        .pokemonOffset = 6,
+        .trainerScale = 256,
         .trainerOffset = -2,
     },
 

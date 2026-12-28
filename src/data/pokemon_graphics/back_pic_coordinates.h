@@ -112,8 +112,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_FEAROW] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 5,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_EKANS] =
     {

@@ -59,7 +59,7 @@ VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
     .string "BIKE SHOP in CERULEAN CITY.\p"
     .string "Exchange that for a BICYCLE\n"
     .string "free of charge!\p"
-    .string "Don't worry, my favorite FEAROW\n"
+    .string "Don't worry, my favorite VISLUMBIRD\n"
     .string "will FLY me anywhere I need to go.\p"
     .string "So, I have no need for a BICYCLE.\p"
     .string "I hope you like cycling!$"
