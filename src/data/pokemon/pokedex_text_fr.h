@@ -90,9 +90,9 @@ const u8 gButterfreePokedexText[] = _(
 const u8 gButterfreePokedexTextUnused[] = _("");
 
 const u8 gWeedlePokedexText[] = _(
-    "Often found in forests and grasslands.\n"
-    "It has a sharp, toxic barb of around two\n"
-    "inches on top of its head.");
+    "Vive debaixo da terra, roendo raízes.\n"
+    "Sua casca dourada é dura, e a mordida\n"
+    "da boca vermelha tem veneno.");
 
 const u8 gWeedlePokedexTextUnused[] = _("");
 
