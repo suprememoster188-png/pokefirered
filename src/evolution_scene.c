@@ -641,8 +641,9 @@ static void Task_EvolutionScene(u8 taskId)
     if (!IsNationalPokedexEnabled()
         && gTasks[taskId].tState == EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
-        && gTasks[taskId].tPostEvoSpecies != SPECIES_MANECTRIC // SRI2 and Katanask are always allowed
-        && gTasks[taskId].tPostEvoSpecies != SPECIES_BLAZIKEN)
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_MANECTRIC // SRI2, Katanask and Angel King are always allowed
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_BLAZIKEN
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_KINGDRA)
     {
         gTasks[taskId].tState = EVOSTATE_CANCEL;
         gTasks[taskId].tEvoWasStopped = TRUE;
@@ -1101,8 +1102,9 @@ static void Task_TradeEvolutionScene(u8 taskId)
     if (!IsNationalPokedexEnabled()
         && gTasks[taskId].tState == T_EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
-        && gTasks[taskId].tPostEvoSpecies != SPECIES_MANECTRIC // SRI2 and Katanask are always allowed
-        && gTasks[taskId].tPostEvoSpecies != SPECIES_BLAZIKEN)
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_MANECTRIC // SRI2, Katanask and Angel King are always allowed
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_BLAZIKEN
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_KINGDRA)
     {
         gTasks[taskId].tState = EVOSTATE_TRY_LEARN_MOVE;
         gTasks[taskId].tEvoWasStopped = TRUE;

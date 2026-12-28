@@ -10695,7 +10695,7 @@ static const struct TrainerMonItemCustomMoves sParty_EliteFourLance2[] = {
         .lvl = 66,
         .species = SPECIES_KINGDRA,
         .heldItem = ITEM_NONE,
-        .moves = {MOVE_HYPER_BEAM, MOVE_DRAGON_DANCE, MOVE_SURF, MOVE_ICE_BEAM},
+        .moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
     },
     {
         .iv = 255,

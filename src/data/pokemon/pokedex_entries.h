@@ -2992,15 +2992,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KINGDRA] =
     {
-        .categoryName = _("DRAGON"),
-        .height = 18,
-        .weight = 1520,
+        .categoryName = _("ANJO"),
+        .height = 15,
+        .weight = 450,
         .description = gKingdraPokedexText,
         .unusedDescription = gKingdraPokedexTextUnused,
-        .pokemonScale = 257,
-        .pokemonOffset = 1,
-        .trainerScale = 293,
-        .trainerOffset = 1,
+        .pokemonScale = 310,
+        .pokemonOffset = 2,
+        .trainerScale = 256,
+        .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_PHANPY] =

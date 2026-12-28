@@ -1614,9 +1614,9 @@ const u8 gHoundoomPokedexText[] = _(
 const u8 gHoundoomPokedexTextUnused[] = _("");
 
 const u8 gKingdraPokedexText[] = _(
-    "It sleeps deep on the ocean floor to\n"
-    "build its energy. It is said to cause\n"
-    "tornadoes as it wakes.");
+    "ANGEL OF THE KING. Metade dele virou\n"
+    "brasa, mas sua mão enfaixada ainda lança\n"
+    "raios para defender o rei.");
 
 const u8 gKingdraPokedexTextUnused[] = _("");
 

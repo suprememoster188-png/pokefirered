@@ -3906,7 +3906,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_8 = {
 				{
 					.species = SPECIES_KINGDRA,
 					.heldItem = ITEM_SALAC_BERRY,
-					.moves = {MOVE_TWISTER, MOVE_OCTAZOOKA, MOVE_AURORA_BEAM, MOVE_RETURN},
+					.moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
 					.hpEV = 255,
 					.attackEV = 0,
 					.defenseEV = 0,
@@ -3922,7 +3922,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_8 = {
 					.spDefenseIV = 31,
 					.abilityNum = 0,
 					.personality = 0x15, // FEMALE GENTLE
-					.nickname = _("KINGDRA"),
+					.nickname = _("ANGEL KING"),
 					.friendship = 255
 				},
 				{
@@ -4697,7 +4697,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Mixed_1 = {
 				{
 					.species = SPECIES_KINGDRA,
 					.heldItem = ITEM_CHESTO_BERRY,
-					.moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_DRAGON_BREATH, MOVE_REST},
+					.moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
 					.hpEV = 0,
 					.attackEV = 0,
 					.defenseEV = 100,
@@ -4713,7 +4713,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Mixed_1 = {
 					.spDefenseIV = 31,
 					.abilityNum = 0,
 					.personality = 0x8C, // MALE MODEST
-					.nickname = _("KINGDRA"),
+					.nickname = _("ANGEL KING"),
 					.friendship = 255
 				},
 				{
@@ -6315,7 +6315,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_4 = {
 				{
 					.species = SPECIES_KINGDRA,
 					.heldItem = ITEM_CHESTO_BERRY,
-					.moves = {MOVE_HYDRO_PUMP, MOVE_BLIZZARD, MOVE_DRAGON_BREATH, MOVE_REST},
+					.moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
 					.hpEV = 0,
 					.attackEV = 0,
 					.defenseEV = 0,
@@ -6331,7 +6331,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_4 = {
 					.spDefenseIV = 10,
 					.abilityNum = 0,
 					.personality = 0x8C, // MALE MODEST
-					.nickname = _("KINGDRA"),
+					.nickname = _("ANGEL KING"),
 					.friendship = 255
 				},
 				{
