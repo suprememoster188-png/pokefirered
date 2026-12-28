@@ -1341,15 +1341,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_EXEGGUTOR] =
     {
-        .categoryName = _("COCONUT"),
-        .height = 20,
-        .weight = 1200,
+        .categoryName = _("GUARDIÃO"),
+        .height = 10,
+        .weight = 250,
         .description = gExeggutorPokedexText,
         .unusedDescription = gExeggutorPokedexTextUnused,
-        .pokemonScale = 283,
-        .pokemonOffset = 0,
-        .trainerScale = 376,
-        .trainerOffset = 7,
+        .pokemonScale = 370,
+        .pokemonOffset = 7,
+        .trainerScale = 256,
+        .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_CUBONE] =

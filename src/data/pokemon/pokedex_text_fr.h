@@ -720,9 +720,9 @@ const u8 gExeggcutePokedexText[] = _(
 const u8 gExeggcutePokedexTextUnused[] = _("");
 
 const u8 gExeggutorPokedexText[] = _(
-    "It is called “The Walking Tropical\n"
-    "Rainforest.” Each of the nuts has\n"
-    "a face and a will of its own.");
+    "Cerverosteel usa as folhas da cabeça\n"
+    "como lâminas. Depois de tantas lutas,\n"
+    "ele protege a floresta sozinho.");
 
 const u8 gExeggutorPokedexTextUnused[] = _("");
 
