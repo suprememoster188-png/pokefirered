@@ -825,9 +825,9 @@ const u8 gSeadraPokedexText[] = _(
 const u8 gSeadraPokedexTextUnused[] = _("");
 
 const u8 gGoldeenPokedexText[] = _(
-    "Its dorsal and pectoral fins are strongly\n"
-    "developed like muscles. It can swim at a\n"
-    "speed of five knots.");
+    "Nada sorrindo o dia todo. Dizem que ver\n"
+    "um deles pular da água traz sorte pra\n"
+    "quem está pescando.");
 
 const u8 gGoldeenPokedexTextUnused[] = _("");
 

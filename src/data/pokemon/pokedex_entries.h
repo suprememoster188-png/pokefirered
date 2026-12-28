@@ -1536,13 +1536,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GOLDEEN] =
     {
-        .categoryName = _("GOLDFISH"),
-        .height = 6,
-        .weight = 150,
+        .categoryName = _("PEIXINHO"),
+        .height = 5,
+        .weight = 70,
         .description = gGoldeenPokedexText,
         .unusedDescription = gGoldeenPokedexTextUnused,
-        .pokemonScale = 379,
-        .pokemonOffset = 4,
+        .pokemonScale = 420,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
