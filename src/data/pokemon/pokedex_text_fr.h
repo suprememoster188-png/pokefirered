@@ -783,9 +783,9 @@ const u8 gRhyhornPokedexText[] = _(
 const u8 gRhyhornPokedexTextUnused[] = _("");
 
 const u8 gRhydonPokedexText[] = _(
-    "It begins walking on its hind legs after\n"
-    "evolution. It can punch holes through\n"
-    "boulders with its horn.");
+    "As placas do corpo são duras como rocha.\n"
+    "As marcas verdes brilham no escuro logo\n"
+    "antes de ele atacar.");
 
 const u8 gRhydonPokedexTextUnused[] = _("");
 

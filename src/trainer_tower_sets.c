@@ -1869,7 +1869,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_2 = {
 				{
 					.species = SPECIES_RHYDON,
 					.heldItem = ITEM_SCOPE_LENS,
-					.moves = {MOVE_MEGAHORN, MOVE_HORN_DRILL, MOVE_CRUSH_CLAW, MOVE_BRICK_BREAK},
+					.moves = {MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_CRUSH_CLAW, MOVE_BRICK_BREAK},
 					.hpEV = 100,
 					.attackEV = 210,
 					.defenseEV = 200,
@@ -1885,7 +1885,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Knockout_2 = {
 					.spDefenseIV = 15,
 					.abilityNum = 0,
 					.personality = 0x09, // FEMALE LAX
-					.nickname = _("RHYDON"),
+					.nickname = _("CRUEPTILE"),
 					.friendship = 255
 				},
 				{
@@ -2751,7 +2751,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_3 = {
 				{
 					.species = SPECIES_RHYDON,
 					.heldItem = ITEM_SHELL_BELL,
-					.moves = {MOVE_MEGAHORN, MOVE_ROCK_BLAST, MOVE_BRICK_BREAK, MOVE_PROTECT},
+					.moves = {MOVE_DRAGON_CLAW, MOVE_ROCK_BLAST, MOVE_BRICK_BREAK, MOVE_PROTECT},
 					.hpEV = 255,
 					.attackEV = 255,
 					.defenseEV = 0,
@@ -2767,7 +2767,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_3 = {
 					.spDefenseIV = 20,
 					.abilityNum = 0,
 					.personality = 0x7F, // MALE BRAVE
-					.nickname = _("RHYDON"),
+					.nickname = _("CRUEPTILE"),
 					.friendship = 255
 				},
 				{
@@ -5513,7 +5513,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_8 = {
 				{
 					.species = SPECIES_RHYDON,
 					.heldItem = ITEM_QUICK_CLAW,
-					.moves = {MOVE_EARTHQUAKE, MOVE_PROTECT, MOVE_MEGAHORN, MOVE_ROCK_SLIDE},
+					.moves = {MOVE_EARTHQUAKE, MOVE_PROTECT, MOVE_DRAGON_CLAW, MOVE_ROCK_SLIDE},
 					.hpEV = 255,
 					.attackEV = 0,
 					.defenseEV = 0,
@@ -5529,7 +5529,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_8 = {
 					.spDefenseIV = 20,
 					.abilityNum = 0,
 					.personality = 0x93, // MALE SASSY
-					.nickname = _("RHYDON"),
+					.nickname = _("CRUEPTILE"),
 					.friendship = 255
 				},
 			}
@@ -7406,7 +7406,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_Unused2 = {
 				{
 					.species = SPECIES_RHYDON,
 					.heldItem = ITEM_CHOICE_BAND,
-					.moves = {MOVE_THUNDERBOLT, MOVE_MEGAHORN, MOVE_HORN_DRILL, MOVE_ROCK_TOMB},
+					.moves = {MOVE_THUNDERBOLT, MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_ROCK_TOMB},
 					.hpEV = 0,
 					.attackEV = 255,
 					.defenseEV = 0,
@@ -7422,7 +7422,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_Unused2 = {
 					.spDefenseIV = 31,
 					.abilityNum = 1,
 					.personality = 0x80, // MALE ADAMANT
-					.nickname = _("RHYDON"),
+					.nickname = _("CRUEPTILE"),
 					.friendship = 255
 				},
 				{

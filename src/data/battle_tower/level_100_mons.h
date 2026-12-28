@@ -447,7 +447,7 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_FOCUS_BAND,
 		.teamFlags = 0x05,
 		.moves = {
-			MOVE_TAKE_DOWN,
+			MOVE_SLASH,
 			MOVE_SCARY_FACE,
 			MOVE_TAIL_WHIP,
 			MOVE_ROAR
@@ -2580,9 +2580,9 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.teamFlags = 0x71,
 		.moves = {
 			MOVE_EARTHQUAKE,
-			MOVE_MEGAHORN,
+			MOVE_DRAGON_CLAW,
 			MOVE_BRICK_BREAK,
-			MOVE_HORN_DRILL
+			MOVE_CRUNCH
 		},
 		.evSpread = F_EV_SPREAD_SP_DEFENSE | F_EV_SPREAD_ATTACK | F_EV_SPREAD_HP,
 		.nature = NATURE_GENTLE,

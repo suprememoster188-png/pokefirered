@@ -563,7 +563,7 @@ const struct MonCoords gMonBackPicCoords[] =
     [SPECIES_RHYDON] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 3,
+        .y_offset = 1,
     },
     [SPECIES_CHANSEY] =
     {

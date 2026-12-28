@@ -1458,15 +1458,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RHYDON] =
     {
-        .categoryName = _("DRILL"),
-        .height = 19,
-        .weight = 1200,
+        .categoryName = _("LAGARTO"),
+        .height = 22,
+        .weight = 1680,
         .description = gRhydonPokedexText,
         .unusedDescription = gRhydonPokedexTextUnused,
-        .pokemonScale = 272,
-        .pokemonOffset = -1,
-        .trainerScale = 344,
-        .trainerOffset = 3,
+        .pokemonScale = 256,
+        .pokemonOffset = -3,
+        .trainerScale = 369,
+        .trainerOffset = 5,
     },
 
     [NATIONAL_DEX_CHANSEY] =

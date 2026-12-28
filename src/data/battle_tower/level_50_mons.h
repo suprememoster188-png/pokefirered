@@ -2580,8 +2580,8 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel50Mons[] =
 		.teamFlags = 0x21,
 		.moves = {
 			MOVE_EARTHQUAKE,
-			MOVE_MEGAHORN,
-			MOVE_HORN_DRILL,
+			MOVE_DRAGON_CLAW,
+			MOVE_CRUNCH,
 			MOVE_ROCK_SLIDE
 		},
 		.evSpread = F_EV_SPREAD_ATTACK | F_EV_SPREAD_HP,
