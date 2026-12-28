@@ -1510,13 +1510,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HORSEA] =
     {
-        .categoryName = _("DRAGON"),
+        .categoryName = _("LÁGRIMA"),
         .height = 4,
         .weight = 80,
         .description = gHorseaPokedexText,
         .unusedDescription = gHorseaPokedexTextUnused,
-        .pokemonScale = 399,
-        .pokemonOffset = -1,
+        .pokemonScale = 480,
+        .pokemonOffset = 11,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

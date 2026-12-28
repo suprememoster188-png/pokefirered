@@ -811,9 +811,9 @@ const u8 gKangaskhanPokedexText[] = _(
 const u8 gKangaskhanPokedexTextUnused[] = _("");
 
 const u8 gHorseaPokedexText[] = _(
-    "It maintains balance using its tail, which\n"
-    "is wound up like a coil. It may spray ink\n"
-    "from its mouth.");
+    "Mora dentro da própria poça e não tira o\n"
+    "cachecol nem para nadar. Quando ele\n"
+    "chora, a maré sobe.");
 
 const u8 gHorseaPokedexTextUnused[] = _("");
 

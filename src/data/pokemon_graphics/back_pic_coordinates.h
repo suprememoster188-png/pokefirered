@@ -582,8 +582,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_HORSEA] =
     {
-        .size = MON_COORDS_SIZE(48, 48),
-        .y_offset = 9,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_SEADRA] =
     {
