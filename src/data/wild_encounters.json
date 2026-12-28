@@ -2109,9 +2109,9 @@
                 "species": "SPECIES_PARASECT"
               },
               {
-                "min_level": 46,
-                "max_level": 46,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 50,
+                "max_level": 50,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 46,
@@ -2298,9 +2298,9 @@
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 52,
-                "max_level": 52,
-                "species": "SPECIES_PARASECT"
+                "min_level": 54,
+                "max_level": 54,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 55,
@@ -2397,9 +2397,9 @@
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 55,
-                "max_level": 55,
-                "species": "SPECIES_PARASECT"
+                "min_level": 57,
+                "max_level": 57,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 52,
@@ -2606,9 +2606,9 @@
                 "species": "SPECIES_MACHOP"
               },
               {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 16,
+                "max_level": 16,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 13,
@@ -2675,9 +2675,9 @@
                 "species": "SPECIES_ONIX"
               },
               {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 17,
+                "max_level": 17,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 15,
@@ -3291,7 +3291,7 @@
               {
                 "min_level": 17,
                 "max_level": 17,
-                "species": "SPECIES_GASTLY"
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 17,
@@ -3360,7 +3360,7 @@
               {
                 "min_level": 17,
                 "max_level": 17,
-                "species": "SPECIES_GASTLY"
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 17,
@@ -3427,9 +3427,9 @@
                 "species": "SPECIES_CUBONE"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_GASTLY"
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 17,
@@ -3496,9 +3496,9 @@
                 "species": "SPECIES_CUBONE"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_GASTLY"
+                "min_level": 19,
+                "max_level": 19,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 19,
@@ -3565,9 +3565,9 @@
                 "species": "SPECIES_CUBONE"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_GASTLY"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 23,
@@ -14651,9 +14651,9 @@
                 "species": "SPECIES_PARASECT"
               },
               {
-                "min_level": 46,
-                "max_level": 46,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 50,
+                "max_level": 50,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 46,
@@ -14840,9 +14840,9 @@
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 52,
-                "max_level": 52,
-                "species": "SPECIES_PARASECT"
+                "min_level": 54,
+                "max_level": 54,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 55,
@@ -14939,9 +14939,9 @@
                 "species": "SPECIES_MAGNETON"
               },
               {
-                "min_level": 55,
-                "max_level": 55,
-                "species": "SPECIES_PARASECT"
+                "min_level": 57,
+                "max_level": 57,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 52,
@@ -15148,9 +15148,9 @@
                 "species": "SPECIES_MACHOP"
               },
               {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 16,
+                "max_level": 16,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 13,
@@ -15217,9 +15217,9 @@
                 "species": "SPECIES_ONIX"
               },
               {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 17,
+                "max_level": 17,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 15,
@@ -15833,7 +15833,7 @@
               {
                 "min_level": 17,
                 "max_level": 17,
-                "species": "SPECIES_GASTLY"
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 17,
@@ -15902,7 +15902,7 @@
               {
                 "min_level": 17,
                 "max_level": 17,
-                "species": "SPECIES_GASTLY"
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 17,
@@ -15969,9 +15969,9 @@
                 "species": "SPECIES_CUBONE"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_GASTLY"
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 17,
@@ -16038,9 +16038,9 @@
                 "species": "SPECIES_CUBONE"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_GASTLY"
+                "min_level": 19,
+                "max_level": 19,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 19,
@@ -16107,9 +16107,9 @@
                 "species": "SPECIES_CUBONE"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_GASTLY"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_SABLEYE"
               },
               {
                 "min_level": 23,

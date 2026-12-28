@@ -512,9 +512,9 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_SPELL_TAG,
 		.teamFlags = 0x0A,
 		.moves = {
-			MOVE_NIGHT_SHADE,
-			MOVE_FAKE_OUT,
-			MOVE_PSYCH_UP,
+			MOVE_BRICK_BREAK,
+			MOVE_EARTHQUAKE,
+			MOVE_CRUNCH,
 			MOVE_DETECT
 		},
 		.evSpread = F_EV_SPREAD_SPEED,
@@ -2113,7 +2113,7 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.moves = {
 			MOVE_TOXIC,
 			MOVE_DETECT,
-			MOVE_RECOVER,
+			MOVE_BULK_UP,
 			MOVE_TORMENT
 		},
 		.evSpread = F_EV_SPREAD_SP_DEFENSE | F_EV_SPREAD_DEFENSE | F_EV_SPREAD_HP,
@@ -2553,9 +2553,9 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_LEFTOVERS,
 		.teamFlags = 0x32,
 		.moves = {
-			MOVE_SHADOW_BALL,
+			MOVE_CRUNCH,
 			MOVE_TOXIC,
-			MOVE_RECOVER,
+			MOVE_BULK_UP,
 			MOVE_DOUBLE_TEAM
 		},
 		.evSpread = F_EV_SPREAD_SP_DEFENSE | F_EV_SPREAD_DEFENSE | F_EV_SPREAD_HP,

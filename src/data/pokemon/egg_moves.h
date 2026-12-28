@@ -1037,9 +1037,9 @@ const u16 gEggMoves[] = {
               MOVE_YAWN),
 
     egg_moves(SABLEYE,
-              MOVE_PSYCH_UP,
-              MOVE_RECOVER,
-              MOVE_MOONLIGHT),
+              MOVE_PURSUIT,
+              MOVE_ROCK_SLIDE,
+              MOVE_COUNTER),
 
     egg_moves(BARBOACH,
               MOVE_THRASH,

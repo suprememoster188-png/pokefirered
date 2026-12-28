@@ -2125,9 +2125,9 @@ const u8 gDelcattyPokedexText[] = _(
 const u8 gDelcattyPokedexTextUnused[] = _("");
 
 const u8 gSableyePokedexText[] = _(
-    "It feeds on gemstone crystals.\n"
-    "In darkness, its eyes sparkle with the\n"
-    "glitter of jewels.");
+    "Arrebentou as correntes que o prendiam.\n"
+    "Vive em lugares escuros e parte pra cima\n"
+    "de quem chega perto.");
 
 const u8 gSableyePokedexTextUnused[] = _("");
 

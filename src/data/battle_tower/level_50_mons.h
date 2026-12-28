@@ -473,10 +473,10 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel50Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_CHERI_BERRY,
 		.teamFlags = 0x09,
 		.moves = {
-			MOVE_SHADOW_BALL,
-			MOVE_NIGHT_SHADE,
-			MOVE_SNATCH,
-			MOVE_FAKE_OUT
+			MOVE_CRUNCH,
+			MOVE_BRICK_BREAK,
+			MOVE_CROSS_CHOP,
+			MOVE_EARTHQUAKE
 		},
 		.evSpread = F_EV_SPREAD_SP_ATTACK | F_EV_SPREAD_ATTACK,
 		.nature = NATURE_HARDY,
@@ -1279,10 +1279,10 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel50Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_SPELL_TAG,
 		.teamFlags = 0x49,
 		.moves = {
-			MOVE_SHADOW_BALL,
-			MOVE_SNATCH,
+			MOVE_CRUNCH,
+			MOVE_CROSS_CHOP,
 			MOVE_DIG,
-			MOVE_CONFUSE_RAY
+			MOVE_BULK_UP
 		},
 		.evSpread = F_EV_SPREAD_SPEED | F_EV_SPREAD_DEFENSE,
 		.nature = NATURE_HARDY,

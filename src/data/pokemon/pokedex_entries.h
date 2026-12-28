@@ -3928,15 +3928,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SABLEYE] =
     {
-        .categoryName = _("DARKNESS"),
-        .height = 5,
-        .weight = 110,
+        .categoryName = _("BRUTO"),
+        .height = 18,
+        .weight = 2100,
         .description = gSableyePokedexText,
         .unusedDescription = gSableyePokedexTextUnused,
-        .pokemonScale = 451,
-        .pokemonOffset = 15,
-        .trainerScale = 256,
-        .trainerOffset = -2,
+        .pokemonScale = 340,
+        .pokemonOffset = 4,
+        .trainerScale = 400,
+        .trainerOffset = 7,
     },
 
     [NATIONAL_DEX_MAWILE] =
