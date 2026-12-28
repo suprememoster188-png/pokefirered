@@ -502,8 +502,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_VOLTORB] =
     {
-        .size = MON_COORDS_SIZE(40, 40),
-        .y_offset = 14,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_ELECTRODE] =
     {

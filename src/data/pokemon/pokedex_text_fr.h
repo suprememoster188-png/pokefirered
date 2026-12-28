@@ -699,9 +699,9 @@ const u8 gKinglerPokedexText[] = _(
 const u8 gKinglerPokedexTextUnused[] = _("");
 
 const u8 gVoltorbPokedexText[] = _(
-    "A life-form whose identity is unknown.\n"
-    "It is said to SCREECH or suddenly\n"
-    "SELFDESTRUCT.");
+    "Bate as asas pra juntar eletricidade. À\n"
+    "noite, os bandos dele brilham no céu e\n"
+    "parecem uma tempestade de raios.");
 
 const u8 gVoltorbPokedexTextUnused[] = _("");
 

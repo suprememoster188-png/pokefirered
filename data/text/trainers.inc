@@ -468,7 +468,7 @@ Route17_Text_BillyRematchIntro::
 	.string "We rule the roads, man!$"
 
 Route17_Text_NikolasRematchIntro::
-	.string "VOLTORB's going to seriously\n"
+	.string "DENKAMARI's going to seriously\n"
 	.string "electrify you today!$"
 
 Route17_Text_ZeekRematchIntro::

@@ -1302,13 +1302,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VOLTORB] =
     {
-        .categoryName = _("BALL"),
+        .categoryName = _("MORCEGO"),
         .height = 5,
-        .weight = 104,
+        .weight = 38,
         .description = gVoltorbPokedexText,
         .unusedDescription = gVoltorbPokedexTextUnused,
-        .pokemonScale = 364,
-        .pokemonOffset = -8,
+        .pokemonScale = 420,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

@@ -50,8 +50,8 @@ FuchsiaCity_Text_ChanseySign::
     .string "Catching one is all up to chance.$"
 
 FuchsiaCity_Text_VoltorbSign::
-    .string "Name: VOLTORB\n"
-    .string "The very image of a POKé BALL.$"
+    .string "Nome: DENKAMARI\n"
+    .string "As asas dele guardam eletricidade.$"
 
 FuchsiaCity_Text_KangaskhanSign::
     .string "Nome: ORDOCOMM\p"
