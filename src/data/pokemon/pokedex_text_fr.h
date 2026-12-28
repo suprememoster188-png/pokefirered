@@ -119,7 +119,7 @@ const u8 gPidgeyPokedexTextUnused[] = _("");
 
 const u8 gPidgeottoPokedexText[] = _(
     "The claws on its feet are well developed.\n"
-    "It can carry prey such as an EXEGGCUTE\n"
+    "It can carry prey such as a THURTHROM\n"
     "to its nest over 60 miles away.");
 
 const u8 gPidgeottoPokedexTextUnused[] = _("");
@@ -713,9 +713,9 @@ const u8 gElectrodePokedexText[] = _(
 const u8 gElectrodePokedexTextUnused[] = _("");
 
 const u8 gExeggcutePokedexText[] = _(
-    "Even though it appears to be eggs of\n"
-    "some sort, it was discovered to be a life-\n"
-    "form more like plant seeds.");
+    "Ganhou a cicatriz defendendo os amigos.\n"
+    "A folha na cabeça balança quando ele\n"
+    "está feliz e murcha quando tem fome.");
 
 const u8 gExeggcutePokedexTextUnused[] = _("");
 

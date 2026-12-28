@@ -2972,7 +2972,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .baseSpeed = 40,
         .baseSpAttack = 60,
         .baseSpDefense = 45,
-        .types = {TYPE_GRASS, TYPE_PSYCHIC},
+        .types = {TYPE_GRASS, TYPE_GRASS},
         .catchRate = 90,
         .expYield = 98,
         .evYield_HP = 0,
@@ -2990,7 +2990,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_GRASS, EGG_GROUP_GRASS},
         .abilities = {ABILITY_CHLOROPHYLL, ABILITY_NONE},
         .safariZoneFleeRate = 75,
-        .bodyColor = BODY_COLOR_PINK,
+        .bodyColor = BODY_COLOR_GREEN,
         .noFlip = FALSE,
     },
     [SPECIES_EXEGGUTOR] =

@@ -725,7 +725,7 @@ const u8 gExeggcutePokedexTextUnused[] = _("");
 const u8 gExeggutorPokedexText[] = _(
     "It is said that on rare occasions, one\n"
     "of its heads will drop off and continue on\n"
-    "as an EXEGGCUTE.");
+    "as a THURTHROM.");
 
 const u8 gExeggutorPokedexTextUnused[] = _("");
 

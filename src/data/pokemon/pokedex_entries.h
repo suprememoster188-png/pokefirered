@@ -1328,13 +1328,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_EXEGGCUTE] =
     {
-        .categoryName = _("EGG"),
+        .categoryName = _("PINTINHO"),
         .height = 4,
         .weight = 25,
         .description = gExeggcutePokedexText,
         .unusedDescription = gExeggcutePokedexTextUnused,
         .pokemonScale = 495,
-        .pokemonOffset = -4,
+        .pokemonOffset = 12,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
