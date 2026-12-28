@@ -1432,13 +1432,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WEEZING] =
     {
-        .categoryName = _("POISON GAS"),
-        .height = 12,
-        .weight = 95,
+        .categoryName = _("FUMAÇA"),
+        .height = 15,
+        .weight = 180,
         .description = gWeezingPokedexText,
         .unusedDescription = gWeezingPokedexTextUnused,
-        .pokemonScale = 321,
-        .pokemonOffset = -1,
+        .pokemonScale = 300,
+        .pokemonOffset = 2,
         .trainerScale = 276,
         .trainerOffset = -1,
     },
@@ -4123,15 +4123,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SWALOT] =
     {
-        .categoryName = _("POISON BAG"),
-        .height = 17,
-        .weight = 800,
+        .categoryName = _("FUMAÇA"),
+        .height = 14,
+        .weight = 120,
         .description = gSwalotPokedexText,
         .unusedDescription = gSwalotPokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 5,
-        .trainerScale = 345,
-        .trainerOffset = 4,
+        .pokemonScale = 300,
+        .pokemonOffset = 2,
+        .trainerScale = 276,
+        .trainerOffset = -1,
     },
 
     [NATIONAL_DEX_CARVANHA] =

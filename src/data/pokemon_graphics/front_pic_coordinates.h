@@ -553,7 +553,7 @@ const struct MonCoords gMonFrontPicCoords[] =
     [SPECIES_WEEZING] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 7,
+        .y_offset = 0,
     },
     [SPECIES_RHYHORN] =
     {
@@ -1842,8 +1842,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_SWALOT] =
     {
-        .size = MON_COORDS_SIZE(48, 48),
-        .y_offset = 8,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 3,
     },
     [SPECIES_TROPIUS] =
     {

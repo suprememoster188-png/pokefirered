@@ -769,9 +769,9 @@ const u8 gKoffingPokedexText[] = _(
 const u8 gKoffingPokedexTextUnused[] = _("");
 
 const u8 gWeezingPokedexText[] = _(
-    "Very rarely, a sudden mutation can result\n"
-    "in two small KOFFING twins becoming\n"
-    "conjoined as a WEEZING.");
+    "Só o macho vira ZAFUMO. A fumaça\n"
+    "vermelha que sai do frasco é tão tóxica\n"
+    "que murcha as plantas por perto.");
 
 const u8 gWeezingPokedexTextUnused[] = _("");
 
@@ -2230,9 +2230,9 @@ const u8 gGulpinPokedexText[] = _(
 const u8 gGulpinPokedexTextUnused[] = _("");
 
 const u8 gSwalotPokedexText[] = _(
-    "It can swallow a tire whole in one gulp.\n"
-    "It secretes a horribly toxic fluid from\n"
-    "the pores on its body.");
+    "Só a fêmea vira XUMORA. Ela flutua no\n"
+    "meio da fumaça roxa e agarra quem passa\n"
+    "com as garras de vidro.");
 
 const u8 gSwalotPokedexTextUnused[] = _("");
 
