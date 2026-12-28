@@ -1549,13 +1549,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SEAKING] =
     {
-        .categoryName = _("GOLDFISH"),
-        .height = 13,
-        .weight = 390,
+        .categoryName = _("FANTASMA"),
+        .height = 16,
+        .weight = 480,
         .description = gSeakingPokedexText,
         .unusedDescription = gSeakingPokedexTextUnused,
-        .pokemonScale = 304,
-        .pokemonOffset = 1,
+        .pokemonScale = 320,
+        .pokemonOffset = 3,
         .trainerScale = 288,
         .trainerOffset = -2,
     },

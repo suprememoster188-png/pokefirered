@@ -597,8 +597,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SEAKING] =
     {
-        .size = MON_COORDS_SIZE(56, 48),
-        .y_offset = 11,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_STARYU] =
     {

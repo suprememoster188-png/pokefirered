@@ -3460,12 +3460,12 @@ const struct SpeciesInfo gSpeciesInfo[] =
     [SPECIES_SEAKING] =
     {
         .baseHP = 80,
-        .baseAttack = 92,
-        .baseDefense = 65,
-        .baseSpeed = 68,
-        .baseSpAttack = 65,
+        .baseAttack = 90,
+        .baseDefense = 70,
+        .baseSpeed = 80,
+        .baseSpAttack = 75,
         .baseSpDefense = 80,
-        .types = {TYPE_WATER, TYPE_WATER},
+        .types = {TYPE_WATER, TYPE_GHOST},
         .catchRate = 60,
         .expYield = 170,
         .evYield_HP = 0,
@@ -3483,7 +3483,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_WATER_2, EGG_GROUP_WATER_2},
         .abilities = {ABILITY_SWIFT_SWIM, ABILITY_WATER_VEIL},
         .safariZoneFleeRate = 75,
-        .bodyColor = BODY_COLOR_RED,
+        .bodyColor = BODY_COLOR_BLUE,
         .noFlip = FALSE,
     },
     [SPECIES_STARYU] =

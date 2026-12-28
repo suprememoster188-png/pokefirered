@@ -57,9 +57,9 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel50Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_MYSTIC_WATER,
 		.teamFlags = 0x07,
 		.moves = {
-			MOVE_PECK,
+			MOVE_ASTONISH,
 			MOVE_FLAIL,
-			MOVE_FURY_ATTACK,
+			MOVE_CONFUSE_RAY,
 			MOVE_SURF
 		},
 		.evSpread = F_EV_SPREAD_SPEED,
@@ -787,8 +787,8 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel50Mons[] =
 		.moves = {
 			MOVE_RAIN_DANCE,
 			MOVE_SURF,
-			MOVE_HORN_ATTACK,
-			MOVE_HORN_DRILL
+			MOVE_CRUNCH,
+			MOVE_SHADOW_BALL
 		},
 		.evSpread = F_EV_SPREAD_SP_DEFENSE,
 		.nature = NATURE_LONELY,
@@ -2410,7 +2410,7 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel50Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_LEPPA_BERRY,
 		.teamFlags = 0xB2,
 		.moves = {
-			MOVE_HORN_DRILL,
+			MOVE_SHADOW_BALL,
 			MOVE_AGILITY,
 			MOVE_SLEEP_TALK,
 			MOVE_REST

@@ -832,9 +832,9 @@ const u8 gGoldeenPokedexText[] = _(
 const u8 gGoldeenPokedexTextUnused[] = _("");
 
 const u8 gSeakingPokedexText[] = _(
-    "The horn on its head is sharp like a\n"
-    "drill. It bores a hole in a boulder to\n"
-    "make its nest.");
+    "O anel dourado prende o espírito dele ao\n"
+    "corpo. À noite, guia barcos perdidos até\n"
+    "a praia com um sorriso.");
 
 const u8 gSeakingPokedexTextUnused[] = _("");
 

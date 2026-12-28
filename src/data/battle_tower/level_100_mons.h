@@ -2410,7 +2410,7 @@ const struct BattleTowerPokemonTemplate gBattleTowerLevel100Mons[] =
 		.heldItem = BATTLE_TOWER_ITEM_LEPPA_BERRY,
 		.teamFlags = 0x20,
 		.moves = {
-			MOVE_HORN_DRILL,
+			MOVE_SHADOW_BALL,
 			MOVE_AGILITY,
 			MOVE_SLEEP_TALK,
 			MOVE_REST
