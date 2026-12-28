@@ -104,9 +104,9 @@ const u8 gKakunaPokedexText[] = _(
 const u8 gKakunaPokedexTextUnused[] = _("");
 
 const u8 gBeedrillPokedexText[] = _(
-    "May appear in a swarm. Flies at violent\n"
-    "speeds, all the while stabbing with the\n"
-    "toxic stinger on its rear.");
+    "Derruba árvores com o chifre gigante.\n"
+    "O macho tem a cabeça vermelha, e a\n"
+    "fêmea, azul. A flor nunca murcha.");
 
 const u8 gBeedrillPokedexTextUnused[] = _("");
 

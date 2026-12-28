@@ -197,13 +197,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BEEDRILL] =
     {
-        .categoryName = _("POISON BEE"),
+        .categoryName = _("TITÃ"),
         .height = 10,
         .weight = 295,
         .description = gBeedrillPokedexText,
         .unusedDescription = gBeedrillPokedexTextUnused,
-        .pokemonScale = 366,
-        .pokemonOffset = 2,
+        .pokemonScale = 330,
+        .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

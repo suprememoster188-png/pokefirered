@@ -104,6 +104,9 @@ const u32 gMonPalette_Beedrill[] = INCBIN_U32("graphics/pokemon/beedrill/normal.
 const u32 gMonBackPic_Beedrill[] = INCBIN_U32("graphics/pokemon/beedrill/back.4bpp.lz");
 const u32 gMonShinyPalette_Beedrill[] = INCBIN_U32("graphics/pokemon/beedrill/shiny.gbapal.lz");
 const u8 gMonIcon_Beedrill[] = INCBIN_U8("graphics/pokemon/beedrill/icon.4bpp");
+const u32 gMonPalette_BeedrillFemale[] = INCBIN_U32("graphics/pokemon/beedrill/female_normal.gbapal.lz");
+const u32 gMonShinyPalette_BeedrillFemale[] = INCBIN_U32("graphics/pokemon/beedrill/female_shiny.gbapal.lz");
+const u8 gMonIcon_BeedrillFemale[] = INCBIN_U8("graphics/pokemon/beedrill/female_icon.4bpp");
 const u8 gMonFootprint_Beedrill[] = INCBIN_U8("graphics/pokemon/beedrill/footprint.1bpp");
 
 const u32 gMonFrontPic_Pidgey[] = INCBIN_U32("graphics/pokemon/pidgey/front.4bpp.lz");

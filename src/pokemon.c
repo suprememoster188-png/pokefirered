@@ -2748,11 +2748,13 @@ u8 GetGenderFromSpeciesAndPersonality(u16 species, u32 personality)
 }
 
 // Species whose females have their own front, back and icon art.
-// The female art lives in an unused species slot; palette, name and stats stay shared.
+// The female art lives in an unused species slot; name and stats stay shared.
+// The palette is shared too, except for the species in GetGenderPaletteSpecies.
 static const u16 sGenderGfxSpecies[][2] =
 {
     {SPECIES_TAUROS, SPECIES_TAUROS_FEMALE_GFX},
     {SPECIES_KAKUNA, SPECIES_KAKUNA_FEMALE_GFX},
+    {SPECIES_BEEDRILL, SPECIES_BEEDRILL_FEMALE_GFX},
 };
 
 u16 GetGenderGfxSpecies(u16 species, u32 personality)
@@ -5925,6 +5927,13 @@ const u32 *GetMonFrontSpritePal(struct Pokemon *mon)
     return GetMonSpritePalFromSpeciesAndPersonality(species, otId, personality);
 }
 
+static u16 GetGenderPaletteSpecies(u16 species, u32 personality)
+{
+    if (species == SPECIES_BEEDRILL)
+        return GetGenderGfxSpecies(species, personality);
+    return species;
+}
+
 const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 personality)
 {
     u32 shinyValue;
@@ -5932,6 +5941,7 @@ const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 p
     if (species > SPECIES_EGG)
         return gMonPaletteTable[0].data;
 
+    species = GetGenderPaletteSpecies(species, personality);
     shinyValue = GET_SHINY_VALUE(otId, personality);
     if (shinyValue < SHINY_ODDS)
         return gMonShinyPaletteTable[species].data;
@@ -5951,6 +5961,7 @@ const struct CompressedSpritePalette *GetMonSpritePalStructFromOtIdPersonality(u
 {
     u32 shinyValue;
 
+    species = GetGenderPaletteSpecies(species, personality);
     shinyValue = GET_SHINY_VALUE(otId, personality);
     if (shinyValue < SHINY_ODDS)
         return &gMonShinyPaletteTable[species];
