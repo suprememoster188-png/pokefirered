@@ -7,14 +7,14 @@ CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
     .string "All right!\p"
     .string "My buddy's going to trade me his\n"
-    .string "ORDOCOMM for my THULI!$"
+    .string "ORDOCOMM for my KADABRA!$"
 
 CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
-    .string "Come on, THULI!\p"
-    .string "I love THULI!\n"
+    .string "Come on, KADABRA!\p"
+    .string "I love KADABRA!\n"
     .string "I collect them!\p"
     .string "Huh?\p"
-    .string "THULI turned into a different\n"
+    .string "KADABRA turned into a different\n"
     .string "POKéMON while being traded!$"
 
 CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID::

@@ -1224,15 +1224,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GENGAR] =
     {
-        .categoryName = _("SHADOW"),
-        .height = 15,
-        .weight = 405,
+        .categoryName = _("ABISMO"),
+        .height = 21,
+        .weight = 950,
         .description = gGengarPokedexText,
         .unusedDescription = gGengarPokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 4,
-        .trainerScale = 317,
-        .trainerOffset = 1,
+        .pokemonScale = 290,
+        .pokemonOffset = 1,
+        .trainerScale = 400,
+        .trainerOffset = 7,
     },
 
     [NATIONAL_DEX_ONIX] =

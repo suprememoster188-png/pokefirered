@@ -657,9 +657,9 @@ const u8 gHaunterPokedexText[] = _(
 const u8 gHaunterPokedexTextUnused[] = _("");
 
 const u8 gGengarPokedexText[] = _(
-    "It is said to emerge from darkness to\n"
-    "steal the lives of those who become lost\n"
-    "in mountains.");
+    "Veio do fundo do abismo. Enquanto uma\n"
+    "cabeça ri, as outras duas vigiam. Nada\n"
+    "escapa dos seus seis olhos.");
 
 const u8 gGengarPokedexTextUnused[] = _("");
 
