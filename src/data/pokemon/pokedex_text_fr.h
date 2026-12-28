@@ -1810,9 +1810,9 @@ const u8 gCombuskenPokedexText[] = _(
 const u8 gCombuskenPokedexTextUnused[] = _("");
 
 const u8 gBlazikenPokedexText[] = _(
-    "When facing a tough foe, it looses flames\n"
-    "from its wrists. Its powerful legs let it\n"
-    "jump clear over buildings.");
+    "Evolui com a FIRE STONE. Quando os olhos\n"
+    "da máscara brilham, sua espada em chamas\n"
+    "corta até o aço.");
 
 const u8 gBlazikenPokedexTextUnused[] = _("");
 

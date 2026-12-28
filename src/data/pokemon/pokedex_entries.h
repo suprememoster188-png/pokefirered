@@ -3343,15 +3343,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BLAZIKEN] =
     {
-        .categoryName = _("BLAZE"),
-        .height = 19,
+        .categoryName = _("SAMURAI"),
+        .height = 16,
         .weight = 520,
         .description = gBlazikenPokedexText,
         .unusedDescription = gBlazikenPokedexTextUnused,
-        .pokemonScale = 275,
-        .pokemonOffset = -1,
-        .trainerScale = 314,
-        .trainerOffset = 3,
+        .pokemonScale = 330,
+        .pokemonOffset = 4,
+        .trainerScale = 256,
+        .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_MUDKIP] =
