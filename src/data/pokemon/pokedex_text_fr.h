@@ -867,9 +867,9 @@ const u8 gScytherPokedexText[] = _(
 const u8 gScytherPokedexTextUnused[] = _("");
 
 const u8 gJynxPokedexText[] = _(
-    "It speaks using a language that sounds\n"
-    "human. Research is under way to determine\n"
-    "what is being said.");
+    "É esperto e guarda tudo que brilha no\n"
+    "ninho. Nunca esquece o rosto de quem\n"
+    "tratou ele mal.");
 
 const u8 gJynxPokedexTextUnused[] = _("");
 

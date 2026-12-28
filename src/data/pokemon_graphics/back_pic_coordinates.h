@@ -622,8 +622,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_JYNX] =
     {
-        .size = MON_COORDS_SIZE(64, 40),
-        .y_offset = 13,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_ELECTABUZZ] =
     {

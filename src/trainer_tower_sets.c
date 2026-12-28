@@ -5348,7 +5348,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_8 = {
 				{
 					.species = SPECIES_JYNX,
 					.heldItem = ITEM_BRIGHT_POWDER,
-					.moves = {MOVE_WATER_PULSE, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_PSYCHIC},
+					.moves = {MOVE_CRUNCH, MOVE_DRILL_PECK, MOVE_SHADOW_BALL, MOVE_PROTECT},
 					.hpEV = 255,
 					.attackEV = 0,
 					.defenseEV = 155,
@@ -5364,7 +5364,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_8 = {
 					.spDefenseIV = 20,
 					.abilityNum = 0,
 					.personality = 0x00, // FEMALE HARDY
-					.nickname = _("JYNX"),
+					.nickname = _("COVING"),
 					.friendship = 255
 				},
 				{

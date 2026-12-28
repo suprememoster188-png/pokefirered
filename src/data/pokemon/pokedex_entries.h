@@ -1614,15 +1614,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_JYNX] =
     {
-        .categoryName = _("HUMAN SHAPE"),
-        .height = 14,
-        .weight = 406,
+        .categoryName = _("CORVO"),
+        .height = 9,
+        .weight = 95,
         .description = gJynxPokedexText,
         .unusedDescription = gJynxPokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 3,
-        .trainerScale = 300,
-        .trainerOffset = 1,
+        .pokemonScale = 350,
+        .pokemonOffset = 5,
+        .trainerScale = 256,
+        .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_ELECTABUZZ] =
