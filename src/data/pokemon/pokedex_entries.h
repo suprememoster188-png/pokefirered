@@ -652,13 +652,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DIGLETT] =
     {
-        .categoryName = _("MOLE"),
-        .height = 2,
-        .weight = 8,
+        .categoryName = _("SUCULENTA"),
+        .height = 4,
+        .weight = 35,
         .description = gDiglettPokedexText,
         .unusedDescription = gDiglettPokedexTextUnused,
-        .pokemonScale = 706,
-        .pokemonOffset = 22,
+        .pokemonScale = 660,
+        .pokemonOffset = 17,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

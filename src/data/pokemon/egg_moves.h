@@ -137,11 +137,11 @@ const u16 gEggMoves[] = {
               MOVE_SIGNAL_BEAM),
 
     egg_moves(DIGLETT,
-              MOVE_FAINT_ATTACK,
+              MOVE_INGRAIN,
               MOVE_SCREECH,
               MOVE_ANCIENT_POWER,
-              MOVE_PURSUIT,
-              MOVE_BEAT_UP,
+              MOVE_SWEET_SCENT,
+              MOVE_STUN_SPORE,
               MOVE_UPROAR,
               MOVE_ROCK_SLIDE),
 

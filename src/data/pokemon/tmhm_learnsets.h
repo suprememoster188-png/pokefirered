@@ -1128,7 +1128,9 @@ static const u32 sTMHMLearnsets[][2] =
 
     [SPECIES_DIGLETT]     = TMHM_LEARNSET(TMHM(TM06_TOXIC)
                                         | TMHM(TM10_HIDDEN_POWER)
+                                        | TMHM(TM09_BULLET_SEED)
                                         | TMHM(TM11_SUNNY_DAY)
+                                        | TMHM(TM22_SOLAR_BEAM)
                                         | TMHM(TM17_PROTECT)
                                         | TMHM(TM21_FRUSTRATION)
                                         | TMHM(TM26_EARTHQUAKE)
@@ -1137,7 +1139,7 @@ static const u32 sTMHMLearnsets[][2] =
                                         | TMHM(TM32_DOUBLE_TEAM)
                                         | TMHM(TM36_SLUDGE_BOMB)
                                         | TMHM(TM39_ROCK_TOMB)
-                                        | TMHM(TM40_AERIAL_ACE)
+                                        | TMHM(TM19_GIGA_DRAIN)
                                         | TMHM(TM42_FACADE)
                                         | TMHM(TM43_SECRET_POWER)
                                         | TMHM(TM44_REST)

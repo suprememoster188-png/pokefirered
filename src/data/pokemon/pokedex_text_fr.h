@@ -349,9 +349,9 @@ const u8 gVenomothPokedexText[] = _(
 const u8 gVenomothPokedexTextUnused[] = _("");
 
 const u8 gDiglettPokedexText[] = _(
-    "It burrows through the ground at a\n"
-    "shallow depth. It leaves raised earth in\n"
-    "its wake, making it easy to spot.");
+    "Parece uma planta comum, mas anda por\n"
+    "baixo da terra usando as raízes. No\n"
+    "escuro, só se vê os olhos vermelhos.");
 
 const u8 gDiglettPokedexTextUnused[] = _("");
 
