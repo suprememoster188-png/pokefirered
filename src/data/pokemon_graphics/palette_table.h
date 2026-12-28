@@ -270,7 +270,7 @@ const struct CompressedSpritePalette gMonPaletteTable[] =
     SPECIES_PAL(OLD_UNOWN_Q, gMonPalette_DoubleQuestionMark),
     SPECIES_PAL(OLD_UNOWN_R, gMonPalette_DoubleQuestionMark),
     SPECIES_PAL(OLD_UNOWN_S, gMonPalette_DoubleQuestionMark),
-    SPECIES_PAL(OLD_UNOWN_T, gMonPalette_DoubleQuestionMark),
+    SPECIES_PAL(OLD_UNOWN_T, gMonPalette_SteelixFemale),
     SPECIES_PAL(OLD_UNOWN_U, gMonPalette_OnixFemale),
     SPECIES_PAL(OLD_UNOWN_V, gMonPalette_DoubleQuestionMark),
     SPECIES_PAL(OLD_UNOWN_W, gMonPalette_DoubleQuestionMark),

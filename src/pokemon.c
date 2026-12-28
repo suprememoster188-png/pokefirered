@@ -2758,6 +2758,7 @@ static const u16 sGenderGfxSpecies[][2] =
     {SPECIES_SEADRA, SPECIES_SEADRA_FEMALE_GFX},
     {SPECIES_SEEL, SPECIES_SEEL_FEMALE_GFX},
     {SPECIES_ONIX, SPECIES_ONIX_FEMALE_GFX},
+    {SPECIES_STEELIX, SPECIES_STEELIX_FEMALE_GFX},
 };
 
 u16 GetGenderGfxSpecies(u16 species, u32 personality)
@@ -5932,7 +5933,7 @@ const u32 *GetMonFrontSpritePal(struct Pokemon *mon)
 
 static u16 GetGenderPaletteSpecies(u16 species, u32 personality)
 {
-    if (species == SPECIES_BEEDRILL || species == SPECIES_ONIX)
+    if (species == SPECIES_BEEDRILL || species == SPECIES_ONIX || species == SPECIES_STEELIX)
         return GetGenderGfxSpecies(species, personality);
     return species;
 }

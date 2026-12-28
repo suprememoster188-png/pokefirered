@@ -2706,15 +2706,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_STEELIX] =
     {
-        .categoryName = _("IRON SNAKE"),
-        .height = 92,
-        .weight = 4000,
+        .categoryName = _("BLINDADO"),
+        .height = 36,
+        .weight = 3200,
         .description = gSteelixPokedexText,
         .unusedDescription = gSteelixPokedexTextUnused,
-        .pokemonScale = 278,
-        .pokemonOffset = -1,
-        .trainerScale = 557,
-        .trainerOffset = 13,
+        .pokemonScale = 290,
+        .pokemonOffset = 0,
+        .trainerScale = 470,
+        .trainerOffset = 10,
     },
 
     [NATIONAL_DEX_SNUBBULL] =

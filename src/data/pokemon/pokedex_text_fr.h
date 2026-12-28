@@ -1460,9 +1460,9 @@ const u8 gGligarPokedexText[] = _(
 const u8 gGligarPokedexTextUnused[] = _("");
 
 const u8 gSteelixPokedexText[] = _(
-    "It is said that if a VELOX lives for over\n"
-    "100 years, its composition changes to\n"
-    "become diamond-like.");
+    "De tanto correr sob a terra, o metal\n"
+    "do chão grudou nele e virou armadura.\n"
+    "Um golpe da crista dele parte até aço.");
 
 const u8 gSteelixPokedexTextUnused[] = _("");
 

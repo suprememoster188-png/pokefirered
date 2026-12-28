@@ -1470,6 +1470,9 @@ const u32 gMonPalette_Steelix[] = INCBIN_U32("graphics/pokemon/steelix/normal.gb
 const u32 gMonBackPic_Steelix[] = INCBIN_U32("graphics/pokemon/steelix/back.4bpp.lz");
 const u32 gMonShinyPalette_Steelix[] = INCBIN_U32("graphics/pokemon/steelix/shiny.gbapal.lz");
 const u8 gMonIcon_Steelix[] = INCBIN_U8("graphics/pokemon/steelix/icon.4bpp");
+const u32 gMonPalette_SteelixFemale[] = INCBIN_U32("graphics/pokemon/steelix/female_normal.gbapal.lz");
+const u32 gMonShinyPalette_SteelixFemale[] = INCBIN_U32("graphics/pokemon/steelix/female_shiny.gbapal.lz");
+const u8 gMonIcon_SteelixFemale[] = INCBIN_U8("graphics/pokemon/steelix/female_icon.4bpp");
 const u8 gMonFootprint_Steelix[] = INCBIN_U8("graphics/pokemon/steelix/footprint.1bpp");
 
 const u32 gMonFrontPic_Snubbull[] = INCBIN_U32("graphics/pokemon/snubbull/front.4bpp.lz");

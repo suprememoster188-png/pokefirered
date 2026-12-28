@@ -3433,7 +3433,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_4 = {
 				{
 					.species = SPECIES_STEELIX,
 					.heldItem = ITEM_SOFT_SAND,
-					.moves = {MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_DRAGON_BREATH, MOVE_DOUBLE_EDGE},
+					.moves = {MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_HYPER_VOICE, MOVE_DOUBLE_EDGE},
 					.hpEV = 0,
 					.attackEV = 255,
 					.defenseEV = 0,
@@ -3449,7 +3449,7 @@ static const struct TrainerTowerFloor sTrainerTowerFloor_Double_4 = {
 					.spDefenseIV = 20,
 					.abilityNum = 0,
 					.personality = 0x80, // MALE ADAMANT
-					.nickname = _("STEELIX"),
+					.nickname = _("FERROLOX"),
 					.friendship = 255
 				},
 			}
