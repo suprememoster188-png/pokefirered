@@ -1198,13 +1198,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GASTLY] =
     {
-        .categoryName = _("GAS"),
-        .height = 13,
+        .categoryName = _("RABUGENTO"),
+        .height = 9,
         .weight = 1,
         .description = gGastlyPokedexText,
         .unusedDescription = gGastlyPokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 0,
+        .pokemonScale = 320,
+        .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

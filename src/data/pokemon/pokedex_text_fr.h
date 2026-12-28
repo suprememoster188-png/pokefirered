@@ -643,9 +643,9 @@ const u8 gCloysterPokedexText[] = _(
 const u8 gCloysterPokedexTextUnused[] = _("");
 
 const u8 gGastlyPokedexText[] = _(
-    "A being that exists as a thin gas. It can\n"
-    "topple an Indian elephant by enveloping\n"
-    "the prey in two seconds.");
+    "Vive de cara fechada e ninguém sabe o\n"
+    "motivo. Quando a raiva aumenta, sai uma\n"
+    "fumaça roxa em volta dele.");
 
 const u8 gGastlyPokedexTextUnused[] = _("");
 
