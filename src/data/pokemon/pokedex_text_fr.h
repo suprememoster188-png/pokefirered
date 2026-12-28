@@ -139,9 +139,9 @@ const u8 gRattataPokedexText[] = _(
 const u8 gRattataPokedexTextUnused[] = _("");
 
 const u8 gRaticatePokedexText[] = _(
-    "Its rear feet have three toes each.\n"
-    "They are webbed, enabling it to swim\n"
-    "across rivers.");
+    "Guarda sementes nas folhas das costas e\n"
+    "planta uma em cada lugar que visita. As\n"
+    "florestas nascem atrás dele.");
 
 const u8 gRaticatePokedexTextUnused[] = _("");
 

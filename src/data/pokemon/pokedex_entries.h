@@ -262,13 +262,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RATICATE] =
     {
-        .categoryName = _("MOUSE"),
+        .categoryName = _("SEMENTE"),
         .height = 7,
         .weight = 185,
         .description = gRaticatePokedexText,
         .unusedDescription = gRaticatePokedexTextUnused,
-        .pokemonScale = 401,
-        .pokemonOffset = 14,
+        .pokemonScale = 400,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
