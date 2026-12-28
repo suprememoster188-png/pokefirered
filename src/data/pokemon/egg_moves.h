@@ -302,10 +302,10 @@ const u16 gEggMoves[] = {
               MOVE_EXPLOSION),
 
     egg_moves(ONIX,
-              MOVE_ROCK_SLIDE,
+              MOVE_ANCIENT_POWER,
               MOVE_FLAIL,
-              MOVE_EXPLOSION,
-              MOVE_BLOCK),
+              MOVE_DOUBLE_KICK,
+              MOVE_PURSUIT),
 
     egg_moves(DROWZEE,
               MOVE_BARRIER,

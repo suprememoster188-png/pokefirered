@@ -477,7 +477,7 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_ONIX] =
     {
-        .size = MON_COORDS_SIZE(56, 64),
+        .size = MON_COORDS_SIZE(64, 64),
         .y_offset = 0,
     },
     [SPECIES_DROWZEE] =

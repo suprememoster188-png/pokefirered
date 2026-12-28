@@ -664,9 +664,9 @@ const u8 gGengarPokedexText[] = _(
 const u8 gGengarPokedexTextUnused[] = _("");
 
 const u8 gOnixPokedexText[] = _(
-    "It usually lives underground. It searches\n"
-    "for food while boring its way through the\n"
-    "ground at 50 miles per hour.");
+    "Corre tão rápido que quase ninguém vê.\n"
+    "A crista faz um som forte pra chamar o\n"
+    "bando. O macho é marrom e a fêmea, rosa.");
 
 const u8 gOnixPokedexTextUnused[] = _("");
 
@@ -1460,7 +1460,7 @@ const u8 gGligarPokedexText[] = _(
 const u8 gGligarPokedexTextUnused[] = _("");
 
 const u8 gSteelixPokedexText[] = _(
-    "It is said that if an ONIX lives for over\n"
+    "It is said that if a VELOX lives for over\n"
     "100 years, its composition changes to\n"
     "become diamond-like.");
 

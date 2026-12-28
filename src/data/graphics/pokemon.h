@@ -670,6 +670,9 @@ const u32 gMonPalette_Onix[] = INCBIN_U32("graphics/pokemon/onix/normal.gbapal.l
 const u32 gMonBackPic_Onix[] = INCBIN_U32("graphics/pokemon/onix/back.4bpp.lz");
 const u32 gMonShinyPalette_Onix[] = INCBIN_U32("graphics/pokemon/onix/shiny.gbapal.lz");
 const u8 gMonIcon_Onix[] = INCBIN_U8("graphics/pokemon/onix/icon.4bpp");
+const u32 gMonPalette_OnixFemale[] = INCBIN_U32("graphics/pokemon/onix/female_normal.gbapal.lz");
+const u32 gMonShinyPalette_OnixFemale[] = INCBIN_U32("graphics/pokemon/onix/female_shiny.gbapal.lz");
+const u8 gMonIcon_OnixFemale[] = INCBIN_U8("graphics/pokemon/onix/female_icon.4bpp");
 const u8 gMonFootprint_Onix[] = INCBIN_U8("graphics/pokemon/onix/footprint.1bpp");
 
 const u32 gMonFrontPic_Drowzee[] = INCBIN_U32("graphics/pokemon/drowzee/front.4bpp.lz");

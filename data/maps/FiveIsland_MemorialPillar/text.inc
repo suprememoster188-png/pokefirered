@@ -46,7 +46,7 @@ FiveIsland_MemorialPillar_Text_YourMonsLookHealthy::
     .string "Your POKéMON look healthy…$"
 
 FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix::
-    .string "This is where I buried my ONIX…\n"
+    .string "This is where I buried my VELOX…\n"
     .string "It was named TECTONIX…$"
 
 FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering::

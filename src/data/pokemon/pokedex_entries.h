@@ -1237,15 +1237,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ONIX] =
     {
-        .categoryName = _("ROCK SNAKE"),
-        .height = 88,
-        .weight = 2100,
+        .categoryName = _("CORREDOR"),
+        .height = 24,
+        .weight = 900,
         .description = gOnixPokedexText,
         .unusedDescription = gOnixPokedexTextUnused,
-        .pokemonScale = 257,
-        .pokemonOffset = 0,
-        .trainerScale = 515,
-        .trainerOffset = 12,
+        .pokemonScale = 290,
+        .pokemonOffset = 1,
+        .trainerScale = 420,
+        .trainerOffset = 8,
     },
 
     [NATIONAL_DEX_DROWZEE] =
