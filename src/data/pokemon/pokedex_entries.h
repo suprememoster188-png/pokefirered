@@ -1133,15 +1133,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DEWGONG] =
     {
-        .categoryName = _("SEA LION"),
-        .height = 17,
+        .categoryName = _("SERPENTE"),
+        .height = 25,
         .weight = 1200,
         .description = gDewgongPokedexText,
         .unusedDescription = gDewgongPokedexTextUnused,
-        .pokemonScale = 288,
-        .pokemonOffset = 1,
-        .trainerScale = 306,
-        .trainerOffset = -1,
+        .pokemonScale = 262,
+        .pokemonOffset = -3,
+        .trainerScale = 400,
+        .trainerOffset = 7,
     },
 
     [NATIONAL_DEX_GRIMER] =

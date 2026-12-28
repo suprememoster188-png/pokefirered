@@ -608,9 +608,9 @@ const u8 gSeelPokedexText[] = _(
 const u8 gSeelPokedexTextUnused[] = _("");
 
 const u8 gDewgongPokedexText[] = _(
-    "Its body is covered with a pure white\n"
-    "fur. The colder the weather, the more\n"
-    "active it becomes.");
+    "A cabeça virou uma armadura de gelo que\n"
+    "nunca derrete. Quando ele ruge, o mar em\n"
+    "volta congela em segundos.");
 
 const u8 gDewgongPokedexTextUnused[] = _("");
 
