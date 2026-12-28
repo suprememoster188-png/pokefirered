@@ -1249,6 +1249,54 @@ static const struct SpriteFrameImage sPicTable_Snorlax[] = {
     overworld_frame(gObjectEventPic_Snorlax, 4, 4, 0),
 };
 
+static const struct SpriteFrameImage sPicTable_CabinShigirai[] = {
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinShigirai, 4, 4, 1),
+};
+
+static const struct SpriteFrameImage sPicTable_CabinCerverosteel[] = {
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinCerverosteel, 4, 4, 1),
+};
+
+static const struct SpriteFrameImage sPicTable_CabinOrdocomm[] = {
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinOrdocomm, 4, 4, 1),
+};
+
+static const struct SpriteFrameImage sPicTable_CabinVolcardilo[] = {
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 0),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 1),
+    overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 1),
+};
+
 static const struct SpriteFrameImage sPicTable_Spearow[] = {
     overworld_frame(gObjectEventPic_Spearow, 2, 2, 0),
     overworld_frame(gObjectEventPic_Spearow, 2, 2, 1),

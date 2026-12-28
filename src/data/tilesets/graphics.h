@@ -1429,3 +1429,25 @@ const u16 gTilesetPalettes_Cogilys[][16] =
 	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/14.gbapal"),
 	INCBIN_U16("data/tilesets/secondary/cogilys/palettes/15.gbapal"),
 };
+
+const u32 gTilesetTiles_PokerCabin[] = INCBIN_U32("data/tilesets/secondary/poker_cabin/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_PokerCabin[][16] =
+{
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/00.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/01.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/02.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/03.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/04.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/05.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/06.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/07.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/08.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/09.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/10.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/11.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/12.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/13.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/14.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/poker_cabin/palettes/15.gbapal"),
+};

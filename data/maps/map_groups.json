@@ -483,7 +483,8 @@
     "Route23_UnusedHouse"
   ],
   "gMapGroup_IndoorRoute25": [
-    "Route25_SeaCottage"
+    "Route25_SeaCottage",
+    "Route24_Cabin"
   ],
   "gMapGroup_IndoorSevenIsland": [
     "SevenIsland_House_Room1",

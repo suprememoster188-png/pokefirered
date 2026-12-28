@@ -107,6 +107,10 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clipboard;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Meteorite;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LaprasDoll;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Seagallop;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinShigirai;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinCerverosteel;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinOrdocomm;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinVolcardilo;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Snorlax;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Spearow;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cubone;
@@ -305,4 +309,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DEOXYS_A]                 = &gObjectEventGraphicsInfo_DeoxysA,
     [OBJ_EVENT_GFX_DEOXYS_N]                 = &gObjectEventGraphicsInfo_DeoxysN,
     [OBJ_EVENT_GFX_SS_ANNE]                  = &gObjectEventGraphicsInfo_SSAnne,
+    [OBJ_EVENT_GFX_CABIN_SHIGIRAI] = &gObjectEventGraphicsInfo_CabinShigirai,
+    [OBJ_EVENT_GFX_CABIN_CERVEROSTEEL] = &gObjectEventGraphicsInfo_CabinCerverosteel,
+    [OBJ_EVENT_GFX_CABIN_ORDOCOMM] = &gObjectEventGraphicsInfo_CabinOrdocomm,
+    [OBJ_EVENT_GFX_CABIN_VOLCARDILO] = &gObjectEventGraphicsInfo_CabinVolcardilo,
 };

@@ -204,3 +204,5 @@ const u32 gMetatileAttributes_HallOfFame[] = INCBIN_U32("data/tilesets/secondary
 
 const u16 gMetatiles_Cogilys[] = INCBIN_U16("data/tilesets/secondary/cogilys/metatiles.bin");
 const u32 gMetatileAttributes_Cogilys[] = INCBIN_U32("data/tilesets/secondary/cogilys/metatile_attributes.bin");
+const u16 gMetatiles_PokerCabin[] = INCBIN_U16("data/tilesets/secondary/poker_cabin/metatiles.bin");
+const u32 gMetatileAttributes_PokerCabin[] = INCBIN_U32("data/tilesets/secondary/poker_cabin/metatile_attributes.bin");

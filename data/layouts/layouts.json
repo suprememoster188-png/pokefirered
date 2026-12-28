@@ -4422,6 +4422,18 @@
       "secondary_tileset": "gTileset_Cogilys",
       "border_filepath": "data/layouts/CogilysRoute/border.bin",
       "blockdata_filepath": "data/layouts/CogilysRoute/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE24_CABIN",
+      "name": "Route24_Cabin_Layout",
+      "width": 9,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PokerCabin",
+      "border_filepath": "data/layouts/Route24_Cabin/border.bin",
+      "blockdata_filepath": "data/layouts/Route24_Cabin/map.bin"
     }
   ]
 }
