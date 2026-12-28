@@ -776,9 +776,9 @@ const u8 gWeezingPokedexText[] = _(
 const u8 gWeezingPokedexTextUnused[] = _("");
 
 const u8 gRhyhornPokedexText[] = _(
-    "Strong, but not too bright, this POKéMON\n"
-    "can shatter even a skyscraper with its\n"
-    "charging TACKLES.");
+    "Enrola a cauda verde pra guardar força.\n"
+    "Quando ela se solta, a pancada abre uma\n"
+    "rachadura enorme no chão.");
 
 const u8 gRhyhornPokedexTextUnused[] = _("");
 

@@ -1445,13 +1445,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RHYHORN] =
     {
-        .categoryName = _("SPIKES"),
-        .height = 10,
-        .weight = 1150,
+        .categoryName = _("LAGARTO"),
+        .height = 14,
+        .weight = 620,
         .description = gRhyhornPokedexText,
         .unusedDescription = gRhyhornPokedexTextUnused,
         .pokemonScale = 291,
-        .pokemonOffset = 7,
+        .pokemonOffset = 0,
         .trainerScale = 276,
         .trainerOffset = -2,
     },
