@@ -3,7 +3,7 @@ Pokedude_Text_SpeedierBattlerGoesFirst::
 	.string "battlers gets to attack first.$"
 
 Pokedude_Text_MyRattataFasterThanPidgey::
-	.string "It looks like my RATTATA was\n"
+	.string "It looks like my PREEAH was\n"
 	.string "faster than the MASHIKD.$"
 
 Pokedude_Text_BattlersTakeTurnsAttacking::
@@ -11,7 +11,7 @@ Pokedude_Text_BattlersTakeTurnsAttacking::
 	.string "and reducing each other's HP.$"
 
 Pokedude_Text_MyRattataWonGetsEXP::
-	.string "My RATTATA reduced the foe's HP\n"
+	.string "My PREEAH reduced the foe's HP\n"
 	.string "to zero, so it wins!\p"
 	.string "The POKéMON that took part in the\n"
 	.string "battle get EXP. Points.\p"
@@ -22,7 +22,7 @@ Pokedude_Text_MyRattataWonGetsEXP::
 
 Pokedude_Text_UhOhRattataPoisoned::
 	.string "POKé DUDE: Uh-oh…\n"
-	.string "My RATTATA has been poisoned…\p"
+	.string "My PREEAH has been poisoned…\p"
 	.string "If a POKéMON is poisoned, it loses\n"
 	.string "HP steadily.$"
 

@@ -249,13 +249,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RATTATA] =
     {
-        .categoryName = _("MOUSE"),
+        .categoryName = _("HAMSTER"),
         .height = 3,
         .weight = 35,
         .description = gRattataPokedexText,
         .unusedDescription = gRattataPokedexTextUnused,
-        .pokemonScale = 481,
-        .pokemonOffset = 18,
+        .pokemonScale = 500,
+        .pokemonOffset = 12,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

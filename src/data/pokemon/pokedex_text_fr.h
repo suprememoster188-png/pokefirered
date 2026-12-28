@@ -132,9 +132,9 @@ const u8 gPidgeotPokedexText[] = _(
 const u8 gPidgeotPokedexTextUnused[] = _("");
 
 const u8 gRattataPokedexText[] = _(
-    "Its fangs are long and very sharp.\n"
-    "They grow continuously, so it gnaws on\n"
-    "hard things to whittle them down.");
+    "Seus dentes nunca param de crescer, por\n"
+    "isso ele rói de tudo. A cara de bravo é\n"
+    "só pose: ele adora carinho.");
 
 const u8 gRattataPokedexTextUnused[] = _("");
 
@@ -1140,7 +1140,7 @@ const u8 gSentretPokedexTextUnused[] = _("");
 const u8 gFurretPokedexText[] = _(
     "There is no telling where its tail begins.\n"
     "Despite its short legs, it is quick at\n"
-    "hunting RATTATA.");
+    "hunting PREEAH.");
 
 const u8 gFurretPokedexTextUnused[] = _("");
 
