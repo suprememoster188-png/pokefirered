@@ -818,9 +818,9 @@ const u8 gHorseaPokedexText[] = _(
 const u8 gHorseaPokedexTextUnused[] = _("");
 
 const u8 gSeadraPokedexText[] = _(
-    "Its body bristles with sharp spikes.\n"
-    "Carelessly trying to touch it could cause\n"
-    "fainting from the spikes.");
+    "As mãos soltam fogo e fumaça até debaixo\n"
+    "d'água. Quando a fumaça cobre a praia,\n"
+    "todos sabem que ele chegou.");
 
 const u8 gSeadraPokedexTextUnused[] = _("");
 

@@ -1523,13 +1523,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SEADRA] =
     {
-        .categoryName = _("DRAGON"),
+        .categoryName = _("FUMAÇA"),
         .height = 12,
         .weight = 250,
         .description = gSeadraPokedexText,
         .unusedDescription = gSeadraPokedexTextUnused,
-        .pokemonScale = 296,
-        .pokemonOffset = 3,
+        .pokemonScale = 330,
+        .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

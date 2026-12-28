@@ -821,6 +821,9 @@ const u32 gMonPalette_Seadra[] = INCBIN_U32("graphics/pokemon/seadra/normal.gbap
 const u32 gMonBackPic_Seadra[] = INCBIN_U32("graphics/pokemon/seadra/back.4bpp.lz");
 const u32 gMonShinyPalette_Seadra[] = INCBIN_U32("graphics/pokemon/seadra/shiny.gbapal.lz");
 const u8 gMonIcon_Seadra[] = INCBIN_U8("graphics/pokemon/seadra/icon.4bpp");
+const u32 gMonFrontPic_SeadraFemale[] = INCBIN_U32("graphics/pokemon/seadra/female_front.4bpp.lz");
+const u32 gMonBackPic_SeadraFemale[] = INCBIN_U32("graphics/pokemon/seadra/female_back.4bpp.lz");
+const u8 gMonIcon_SeadraFemale[] = INCBIN_U8("graphics/pokemon/seadra/female_icon.4bpp");
 const u8 gMonFootprint_Seadra[] = INCBIN_U8("graphics/pokemon/seadra/footprint.1bpp");
 
 const u32 gMonFrontPic_Goldeen[] = INCBIN_U32("graphics/pokemon/goldeen/front.4bpp.lz");

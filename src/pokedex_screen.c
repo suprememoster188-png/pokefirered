@@ -2205,6 +2205,7 @@ static u32 DexScreen_GetDefaultPersonality(int species)
     case SPECIES_TAUROS:
     case SPECIES_KAKUNA:
     case SPECIES_BEEDRILL:
+    case SPECIES_SEADRA:
         return 0xFF; // Always show the male
     default:
         return 0;
