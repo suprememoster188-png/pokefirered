@@ -492,13 +492,13 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_KRABBY] =
     {
-        .size = MON_COORDS_SIZE(56, 40),
-        .y_offset = 14,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_KINGLER] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 5,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_VOLTORB] =
     {

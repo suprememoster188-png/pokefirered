@@ -685,16 +685,16 @@ const u8 gHypnoPokedexText[] = _(
 const u8 gHypnoPokedexTextUnused[] = _("");
 
 const u8 gKrabbyPokedexText[] = _(
-    "It can be found near the sea. The large\n"
-    "pincers grow back if they are torn out of\n"
-    "their sockets.");
+    "Vive no mangue e na beira da praia. Ele\n"
+    "levanta a garra maior para dar oi, mas\n"
+    "muita gente acha que é ameaça.");
 
 const u8 gKrabbyPokedexTextUnused[] = _("");
 
 const u8 gKinglerPokedexText[] = _(
-    "Its large and hard pincer has 10,000-\n"
-    "horsepower strength. However, being so\n"
-    "big, it is unwieldy to move.");
+    "Perdeu uma garra e uma pata em uma\n"
+    "batalha e ganhou outras de metal. Agora\n"
+    "ele amassa um navio com um aperto.");
 
 const u8 gKinglerPokedexTextUnused[] = _("");
 

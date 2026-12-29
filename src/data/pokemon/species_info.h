@@ -2875,7 +2875,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .abilities = {ABILITY_HYPER_CUTTER, ABILITY_SHELL_ARMOR},
         .safariZoneFleeRate = 0,
         .bodyColor = BODY_COLOR_RED,
-        .noFlip = FALSE,
+        .noFlip = TRUE,
     },
     [SPECIES_KINGLER] =
     {
@@ -2885,7 +2885,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .baseSpeed = 75,
         .baseSpAttack = 50,
         .baseSpDefense = 50,
-        .types = {TYPE_WATER, TYPE_WATER},
+        .types = {TYPE_WATER, TYPE_STEEL},
         .catchRate = 60,
         .expYield = 206,
         .evYield_HP = 0,

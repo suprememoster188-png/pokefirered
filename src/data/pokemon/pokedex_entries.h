@@ -1276,26 +1276,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KRABBY] =
     {
-        .categoryName = _("RIVER CRAB"),
-        .height = 4,
-        .weight = 65,
+        .categoryName = _("CARANGUEJO"),
+        .height = 5,
+        .weight = 90,
         .description = gKrabbyPokedexText,
         .unusedDescription = gKrabbyPokedexTextUnused,
-        .pokemonScale = 469,
-        .pokemonOffset = 18,
+        .pokemonScale = 430,
+        .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_KINGLER] =
     {
-        .categoryName = _("PINCER"),
-        .height = 13,
-        .weight = 600,
+        .categoryName = _("CIBORGUE"),
+        .height = 15,
+        .weight = 1450,
         .description = gKinglerPokedexText,
         .unusedDescription = gKinglerPokedexTextUnused,
-        .pokemonScale = 287,
-        .pokemonOffset = 3,
+        .pokemonScale = 350,
+        .pokemonOffset = 5,
         .trainerScale = 308,
         .trainerOffset = 1,
     },
