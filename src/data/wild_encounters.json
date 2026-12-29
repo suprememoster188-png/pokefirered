@@ -1390,9 +1390,9 @@
                 "species": "SPECIES_ARCANINE"
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_RATTATA"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MUK"
               },
               {
                 "min_level": 32,
@@ -1400,9 +1400,9 @@
                 "species": "SPECIES_GROWLITHE"
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_RATTATA"
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
               }
             ]
           }
@@ -1459,9 +1459,9 @@
                 "species": "SPECIES_ARCANINE"
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_RATTATA"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MUK"
               },
               {
                 "min_level": 32,
@@ -1469,9 +1469,9 @@
                 "species": "SPECIES_GROWLITHE"
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_RATTATA"
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_MUK"
               }
             ]
           }
@@ -9529,9 +9529,9 @@
                 "species": "SPECIES_ODDISH"
               },
               {
-                "min_level": 27,
+                "min_level": 25,
                 "max_level": 27,
-                "species": "SPECIES_PIDGEY"
+                "species": "SPECIES_FARFETCHD"
               },
               {
                 "min_level": 25,
@@ -9683,9 +9683,9 @@
                 "species": "SPECIES_ODDISH"
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_DITTO"
+                "min_level": 25,
+                "max_level": 27,
+                "species": "SPECIES_FARFETCHD"
               },
               {
                 "min_level": 27,
@@ -9752,9 +9752,9 @@
                 "species": "SPECIES_ODDISH"
               },
               {
-                "min_level": 27,
+                "min_level": 25,
                 "max_level": 27,
-                "species": "SPECIES_PIDGEY"
+                "species": "SPECIES_FARFETCHD"
               },
               {
                 "min_level": 25,
@@ -25181,7 +25181,7 @@
               {
                 "min_level": 21,
                 "max_level": 21,
-                "species": "SPECIES_ODDISH"
+                "species": "SPECIES_FARFETCHD"
               },
               {
                 "min_level": 20,
