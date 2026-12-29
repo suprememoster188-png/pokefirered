@@ -1557,13 +1557,13 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_SURSKIT] =
     {
-        .size = MON_COORDS_SIZE(48, 40),
-        .y_offset = 15,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_MASQUERAIN] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 1,
+        .y_offset = 0,
     },
     [SPECIES_WAILMER] =
     {

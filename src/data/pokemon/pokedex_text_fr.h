@@ -1992,16 +1992,16 @@ const u8 gGardevoirPokedexText[] = _(
 const u8 gGardevoirPokedexTextUnused[] = _("");
 
 const u8 gSurskitPokedexText[] = _(
-    "They usually live on ponds, but after an\n"
-    "evening shower, they may appear on\n"
-    "puddles in towns.");
+    "Larva de dragão que vive escondida em\n"
+    "casas abandonadas. Ela come madeira\n"
+    "velha e guarda força para o seu casulo.");
 
 const u8 gSurskitPokedexTextUnused[] = _("");
 
 const u8 gMasquerainPokedexText[] = _(
-    "The antennae have distinctive patterns\n"
-    "that look like eyes. When it rains, they\n"
-    "grow heavy, making flight impossible.");
+    "Dizem que ela espera cem anos no escuro\n"
+    "por alguém corajoso. O pó das suas asas\n"
+    "brilha como as escamas de um dragão.");
 
 const u8 gMasquerainPokedexTextUnused[] = _("");
 

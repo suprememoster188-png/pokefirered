@@ -544,3 +544,5 @@ $(OBJEVENTGFXDIR)/pokemon/loose_binglit.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/pokemon/loose_karvinet.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+$(OBJEVENTGFXDIR)/pokemon/loose_uruma.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4

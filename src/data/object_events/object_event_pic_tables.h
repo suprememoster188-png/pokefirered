@@ -1873,6 +1873,18 @@ static const struct SpriteFrameImage sPicTable_LooseKarvinet[] = {
     overworld_frame(gObjectEventPic_LooseKarvinet, 4, 4, 2),
 };
 
+static const struct SpriteFrameImage sPicTable_LooseUruma[] = {
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 0),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 1),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 2),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 3),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 0),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 4),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 1),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 5),
+    overworld_frame(gObjectEventPic_LooseUruma, 4, 4, 2),
+};
+
 static const struct SpriteFrameImage sPicTable_Hooded[] = {
     overworld_frame(gObjectEventPic_Hooded, 2, 4, 0),
     overworld_frame(gObjectEventPic_Hooded, 2, 4, 1),

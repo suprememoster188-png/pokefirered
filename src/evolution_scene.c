@@ -648,6 +648,7 @@ static void Task_EvolutionScene(u8 taskId)
         && gTasks[taskId].tPostEvoSpecies != SPECIES_COMBUSKEN
         && gTasks[taskId].tPostEvoSpecies != SPECIES_TYPHLOSION
         && gTasks[taskId].tPostEvoSpecies != SPECIES_LOUDRED
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_MASQUERAIN
         && gTasks[taskId].tPostEvoSpecies != SPECIES_MILOTIC
         && gTasks[taskId].tPostEvoSpecies != SPECIES_EXPLOUD
         && gTasks[taskId].tPostEvoSpecies != SPECIES_BLAZIKEN
@@ -1117,6 +1118,7 @@ static void Task_TradeEvolutionScene(u8 taskId)
         && gTasks[taskId].tPostEvoSpecies != SPECIES_COMBUSKEN
         && gTasks[taskId].tPostEvoSpecies != SPECIES_TYPHLOSION
         && gTasks[taskId].tPostEvoSpecies != SPECIES_LOUDRED
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_MASQUERAIN
         && gTasks[taskId].tPostEvoSpecies != SPECIES_MILOTIC
         && gTasks[taskId].tPostEvoSpecies != SPECIES_EXPLOUD
         && gTasks[taskId].tPostEvoSpecies != SPECIES_BLAZIKEN

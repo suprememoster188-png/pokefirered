@@ -26,3 +26,10 @@ PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful::
     .string "We have failed to curb its vicious\n"
     .string "tendencies…$"
 
+PokemonMansion_B1F_Text_UrumaWakes::
+	.string "Uma mariposa enorme está dormindo\n"
+	.string "no escuro...\p"
+	.string "Ela abriu os olhos!$"
+
+PokemonMansion_B1F_Text_Uruma::
+	.string "URUMÃ: Uruuumãã!$"

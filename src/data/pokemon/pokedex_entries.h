@@ -3681,26 +3681,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SURSKIT] =
     {
-        .categoryName = _("POND SKATER"),
-        .height = 5,
-        .weight = 17,
+        .categoryName = _("LARVA"),
+        .height = 6,
+        .weight = 85,
         .description = gSurskitPokedexText,
         .unusedDescription = gSurskitPokedexTextUnused,
-        .pokemonScale = 375,
-        .pokemonOffset = 17,
+        .pokemonScale = 420,
+        .pokemonOffset = 12,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_MASQUERAIN] =
     {
-        .categoryName = _("EYEBALL"),
-        .height = 8,
-        .weight = 36,
+        .categoryName = _("MARIPOSA"),
+        .height = 16,
+        .weight = 420,
         .description = gMasquerainPokedexText,
         .unusedDescription = gMasquerainPokedexTextUnused,
-        .pokemonScale = 378,
-        .pokemonOffset = -1,
+        .pokemonScale = 330,
+        .pokemonOffset = 6,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
