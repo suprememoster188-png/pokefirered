@@ -514,6 +514,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_LOOSE_KARVINET              0x1159
 #define OBJ_EVENT_PAL_TAG_LOOSE_URUMA                 0x115A
 #define OBJ_EVENT_PAL_TAG_LOOSE_CAWBY                 0x115B
+#define OBJ_EVENT_PAL_TAG_SUNRISE_BOAT                0x115C
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -529,7 +530,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 // The four people borrow the slots of the reflections. The Pokémon use the two special slots.
 static bool8 HasGuestPalette(const struct ObjectEventGraphicsInfo *graphicsInfo)
 {
-    return graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_KIA && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_LOOSE_CAWBY;
+    return graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_KIA && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_SUNRISE_BOAT;
 }
 
 static const struct SpritePalette sObjectEventSpritePalettes[] = {
@@ -595,6 +596,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_LooseKarvinet,           OBJ_EVENT_PAL_TAG_LOOSE_KARVINET},
     {gObjectEventPal_LooseUruma,              OBJ_EVENT_PAL_TAG_LOOSE_URUMA},
     {gObjectEventPal_LooseCawby,              OBJ_EVENT_PAL_TAG_LOOSE_CAWBY},
+    {gObjectEventPal_SunriseBoat,             OBJ_EVENT_PAL_TAG_SUNRISE_BOAT},
     {},
 };
 

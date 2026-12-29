@@ -16,6 +16,7 @@
 #include "constants/maps.h"
 #include "constants/abilities.h"
 #include "constants/items.h"
+#include "constants/species.h"
 
 #define MAX_ENCOUNTER_RATE 1600
 
@@ -266,10 +267,26 @@ enum
 #define WILD_CHECK_REPEL    0x1
 #define WILD_CHECK_KEEN_EYE 0x2
 
+// Every legendary Pokémon may show up in the cave of Sunrise, all with the same chance
+static const u16 sSunriseCaveLegends[] =
+{
+    SPECIES_ARTICUNO, SPECIES_ZAPDOS, SPECIES_MOLTRES, SPECIES_MEWTWO, SPECIES_MEW,
+    SPECIES_RAIKOU, SPECIES_ENTEI, SPECIES_SUICUNE, SPECIES_LUGIA, SPECIES_HO_OH, SPECIES_CELEBI,
+    SPECIES_REGIROCK, SPECIES_REGICE, SPECIES_REGISTEEL, SPECIES_KYOGRE, SPECIES_GROUDON, SPECIES_RAYQUAZA,
+    SPECIES_LATIAS, SPECIES_LATIOS, SPECIES_JIRACHI, SPECIES_DEOXYS,
+};
+
+static bool8 IsPlayerInSunriseCave(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_SUNRISE_CAVE)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_SUNRISE_CAVE);
+}
+
 static bool8 TryGenerateWildMon(const struct WildPokemonInfo * info, u8 area, u8 flags)
 {
     u8 slot = 0;
     u8 level;
+    u16 species;
     switch (area)
     {
     case WILD_AREA_LAND:
@@ -287,7 +304,10 @@ static bool8 TryGenerateWildMon(const struct WildPokemonInfo * info, u8 area, u8
     {
         return FALSE;
     }
-    GenerateWildMon(info->wildPokemon[slot].species, level, slot);
+    species = info->wildPokemon[slot].species;
+    if (area == WILD_AREA_LAND && IsPlayerInSunriseCave())
+        species = sSunriseCaveLegends[Random() % ARRAY_COUNT(sSunriseCaveLegends)];
+    GenerateWildMon(species, level, slot);
     return TRUE;
 }
 

@@ -472,6 +472,7 @@ gSpecials::
 	def_special Bilpopo_JudgePlayer
 	def_special Bilpopo_StartBattle
 	def_special DoHoodScene
+	def_special DoBoatScene
 	def_special Outfit_CheckOwned
 	def_special Outfit_Buy
 	def_special Outfit_Wear

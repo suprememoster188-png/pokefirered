@@ -548,7 +548,6 @@ static const u8 sSeviiMapsecs[3][30] = {
         MAPSEC_SEVII_ISLE_6,
         MAPSEC_SEVII_ISLE_7,
         MAPSEC_SEVII_ISLE_8,
-        MAPSEC_SEVII_ISLE_9,
         MAPSEC_RESORT_GORGEOUS,
         MAPSEC_WATER_LABYRINTH,
         MAPSEC_FIVE_ISLE_MEADOW,
@@ -893,7 +892,7 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_SEVII_ISLE_6        - KANTO_MAPSEC_START] = {MAP(MAP_PROTOTYPE_SEVII_ISLE_6),                HEAL_LOCATION_NONE},
     [MAPSEC_SEVII_ISLE_7        - KANTO_MAPSEC_START] = {MAP(MAP_PROTOTYPE_SEVII_ISLE_7),                HEAL_LOCATION_NONE},
     [MAPSEC_SEVII_ISLE_8        - KANTO_MAPSEC_START] = {MAP(MAP_PROTOTYPE_SEVII_ISLE_8),                HEAL_LOCATION_NONE},
-    [MAPSEC_SEVII_ISLE_9        - KANTO_MAPSEC_START] = {MAP(MAP_PROTOTYPE_SEVII_ISLE_9),                HEAL_LOCATION_NONE},
+    [MAPSEC_SUNRISE             - KANTO_MAPSEC_START] = {MAP(MAP_SUNRISE_ISLAND),                        HEAL_LOCATION_SUNRISE},
     [MAPSEC_RESORT_GORGEOUS     - KANTO_MAPSEC_START] = {MAP(MAP_FIVE_ISLAND_RESORT_GORGEOUS),           HEAL_LOCATION_NONE},
     [MAPSEC_WATER_LABYRINTH     - KANTO_MAPSEC_START] = {MAP(MAP_FIVE_ISLAND_WATER_LABYRINTH),           HEAL_LOCATION_NONE},
     [MAPSEC_FIVE_ISLE_MEADOW    - KANTO_MAPSEC_START] = {MAP(MAP_FIVE_ISLAND_MEADOW),                    HEAL_LOCATION_NONE},
@@ -1029,6 +1028,7 @@ static void InitRegionMapType(void)
     // Cogilys and its route use Sevii mapsecs that had no map, but they are in Kanto
     if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START
      && gMapHeader.regionMapSectionId != MAPSEC_COGILYS
+     && gMapHeader.regionMapSectionId != MAPSEC_SUNRISE
      && gMapHeader.regionMapSectionId != MAPSEC_MONTE_BILPOPO
      && gMapHeader.regionMapSectionId != MAPSEC_COGILYS_ROUTE)
     {
@@ -1101,6 +1101,20 @@ static void CB2_OpenRegionMap(void)
     sRegionMap->openState++;
 }
 
+// Sunrise only shows up on the map after the Hall of Fame. It borrows the island drawn for Four Island.
+static void DrawSunriseOnKantoMap(void)
+{
+    s32 x, y;
+    u16 *kanto = sRegionMap->layouts[REGIONMAP_KANTO];
+    const u16 *sevii = sRegionMap->layouts[REGIONMAP_SEVII45];
+
+    for (y = -1; y <= 1; y++)
+    {
+        for (x = -1; x <= 1; x++)
+            kanto[(13 + y) * 30 + 14 + x] = sevii[(8 + y) * 30 + 7 + x];
+    }
+}
+
 static bool8 LoadRegionMapGfx(void)
 {
     switch (sRegionMap->loadGfxState)
@@ -1140,6 +1154,8 @@ static bool8 LoadRegionMapGfx(void)
         break;
     case 7:
         LZ77UnCompWram(sSevii45_Tilemap, sRegionMap->layouts[REGIONMAP_SEVII45]);
+        if (FlagGet(FLAG_SYS_GAME_CLEAR))
+            DrawSunriseOnKantoMap();
         break;
     case 8:
         LZ77UnCompWram(sSevii67_Tilemap, sRegionMap->layouts[REGIONMAP_SEVII67]);
@@ -2976,6 +2992,8 @@ static u8 GetMapsecType(u8 mapsec)
         return FlagGet(FLAG_WORLD_MAP_INDIGO_PLATEAU_EXTERIOR) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_SAFFRON_CITY:
         return FlagGet(FLAG_WORLD_MAP_SAFFRON_CITY) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+    case MAPSEC_SUNRISE:
+        return FlagGet(FLAG_SYS_GAME_CLEAR) ? MAPSECTYPE_VISITED : MAPSECTYPE_NONE;
     case MAPSEC_MONTE_BILPOPO:
         return FlagGet(FLAG_WORLD_MAP_MONTE_BILPOPO) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_COGILYS:
@@ -3361,6 +3379,9 @@ static u8 GetSelectedMapSection(u8 whichMap, u8 layer, s16 y, s16 x)
     switch (whichMap)
     {
     case REGIONMAP_KANTO:
+        // Nobody hears about Sunrise before becoming the Champion
+        if (sRegionMapSections_Kanto[layer][y][x] == MAPSEC_SUNRISE && !FlagGet(FLAG_SYS_GAME_CLEAR))
+            return MAPSEC_NONE;
         return sRegionMapSections_Kanto[layer][y][x];
     case REGIONMAP_SEVII123:
         return sRegionMapSections_Sevii123[layer][y][x];

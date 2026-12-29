@@ -1,4 +1,5 @@
 VermilionCity_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, VermilionCity_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, VermilionCity_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VermilionCity_OnFrame
 	.byte 0
@@ -22,6 +23,8 @@ VermilionCity_Movement_ExitSSAnne::
 
 VermilionCity_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_VERMILION_CITY
+	setflag FLAG_HIDE_SUNRISE_BOATMAN
+	call_if_set FLAG_SYS_GAME_CLEAR, VermilionCity_EventScript_ShowBoatman
 	call_if_set FLAG_TALKED_TO_OAKS_AIDE_IN_VERMILION, VermilionCity_EventScript_HideOaksAide
 	end
 
@@ -275,3 +278,86 @@ VermilionCity_EventScript_LooseBinglit::
 	release
 	end
 
+VermilionCity_OnLoad::
+	call_if_unset FLAG_SYS_GAME_CLEAR, VermilionCity_EventScript_CloseSea
+	end
+
+@ Before the Hall of Fame nobody can sail west. The water looks the same, it is only impassable.
+VermilionCity_EventScript_CloseSea::
+	setmetatile 0, 0, 473, 1
+	setmetatile 0, 1, 473, 1
+	setmetatile 0, 2, 473, 1
+	setmetatile 0, 3, 473, 1
+	setmetatile 0, 4, 473, 1
+	setmetatile 0, 5, 473, 1
+	setmetatile 0, 6, 473, 1
+	setmetatile 0, 7, 473, 1
+	setmetatile 0, 8, 473, 1
+	setmetatile 0, 9, 473, 1
+	setmetatile 0, 10, 473, 1
+	setmetatile 0, 11, 473, 1
+	setmetatile 0, 12, 473, 1
+	setmetatile 0, 13, 473, 1
+	setmetatile 0, 14, 473, 1
+	setmetatile 0, 15, 473, 1
+	setmetatile 0, 16, 473, 1
+	setmetatile 0, 17, 473, 1
+	setmetatile 0, 18, 473, 1
+	setmetatile 0, 19, 473, 1
+	setmetatile 0, 20, 473, 1
+	setmetatile 0, 21, 473, 1
+	setmetatile 0, 22, 473, 1
+	setmetatile 0, 23, 473, 1
+	setmetatile 0, 24, 473, 1
+	setmetatile 0, 25, 473, 1
+	setmetatile 0, 26, 473, 1
+	setmetatile 0, 27, 473, 1
+	setmetatile 0, 28, 473, 1
+	setmetatile 0, 29, 473, 1
+	setmetatile 0, 30, 473, 1
+	setmetatile 0, 31, 473, 1
+	setmetatile 0, 32, 473, 1
+	setmetatile 0, 33, 473, 1
+	setmetatile 0, 34, 473, 1
+	setmetatile 0, 35, 473, 1
+	setmetatile 0, 36, 473, 1
+	setmetatile 0, 37, 473, 1
+	setmetatile 0, 38, 473, 1
+	setmetatile 0, 39, 473, 1
+	return
+
+VermilionCity_EventScript_ShowBoatman::
+	clearflag FLAG_HIDE_SUNRISE_BOATMAN
+	return
+
+VermilionCity_EventScript_Boatman::
+	lock
+	faceplayer
+	showmoneybox 0, 0
+	msgbox VermilionCity_Text_BoatmanOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VermilionCity_EventScript_BoatmanNo
+	checkmoney 5000
+	goto_if_eq VAR_RESULT, FALSE, VermilionCity_EventScript_BoatmanPoor
+	removemoney 5000
+	updatemoneybox
+	playse SE_SHOP
+	msgbox VermilionCity_Text_BoatmanGo
+	closemessage
+	hidemoneybox
+	fadescreen FADE_TO_BLACK
+	special DoBoatScene
+	waitstate
+	release
+	end
+
+VermilionCity_EventScript_BoatmanNo::
+	hidemoneybox
+	msgbox VermilionCity_Text_BoatmanNo
+	release
+	end
+
+VermilionCity_EventScript_BoatmanPoor::
+	hidemoneybox
+	msgbox VermilionCity_Text_BoatmanPoor
+	release
+	end

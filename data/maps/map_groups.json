@@ -44,7 +44,8 @@
     "gMapGroup_IndoorSixIslandRoute",
     "gMapGroup_IndoorSevenIslandRoute",
     "gMapGroup_IndoorCogilys",
-    "gMapGroup_IndoorMonteBilpopo"
+    "gMapGroup_IndoorMonteBilpopo",
+    "gMapGroup_IndoorSunrise"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -176,7 +177,8 @@
     "SixIsland_DottedHole_B4F",
     "SixIsland_DottedHole_SapphireRoom",
     "SixIsland_PatternBush",
-    "SixIsland_AlteringCave"
+    "SixIsland_AlteringCave",
+    "SunriseCave"
   ],
   "gMapGroup_SpecialArea": [
     "NavelRock_Exterior",
@@ -309,7 +311,8 @@
     "SevenIsland_TanobyRuins",
     "CogilysCity",
     "CogilysRoute",
-    "MonteBilpopo"
+    "MonteBilpopo",
+    "SunriseIsland"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",
@@ -644,5 +647,15 @@
     "MonteBilpopo_House1",
     "MonteBilpopo_House2",
     "MonteBilpopo_House3"
+  ],
+  "gMapGroup_IndoorSunrise": [
+    "SunriseIsland_PokemonCenter_1F",
+    "SunriseIsland_PokemonCenter_2F",
+    "SunriseIsland_Mart",
+    "SunriseIsland_FarmHouse",
+    "SunriseIsland_House1",
+    "SunriseIsland_House2",
+    "SunriseIsland_ResearcherHouse",
+    "SunriseIsland_Hall"
   ]
 }

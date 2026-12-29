@@ -1,0 +1,24 @@
+SunriseIsland_ResearcherHouse_MapScripts::
+	.byte 0
+
+SunriseIsland_ResearcherHouse_EventScript_Scientist::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_SUNRISE_BALLS, SunriseIsland_ResearcherHouse_EventScript_ScientistAfter
+	msgbox SunriseIsland_ResearcherHouse_Text_Scientist
+	giveitem ITEM_ULTRA_BALL, 10
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_SUNRISE_BALLS
+	msgbox SunriseIsland_ResearcherHouse_Text_ScientistAfter
+	release
+	end
+
+SunriseIsland_ResearcherHouse_EventScript_ScientistAfter::
+	msgbox SunriseIsland_ResearcherHouse_Text_ScientistAfter
+	release
+	end
+
+SunriseIsland_ResearcherHouse_EventScript_Assistant::
+	msgbox SunriseIsland_ResearcherHouse_Text_Assistant, MSGBOX_NPC
+	end
+

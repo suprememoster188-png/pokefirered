@@ -800,3 +800,14 @@ const struct Tileset gTileset_BilpopoCell =
     .metatileAttributes = gMetatileAttributes_BilpopoCell,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Sunrise =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Sunrise,
+    .palettes = gTilesetPalettes_Sunrise,
+    .metatiles = gMetatiles_Sunrise,
+    .metatileAttributes = gMetatileAttributes_Sunrise,
+    .callback = NULL,
+};

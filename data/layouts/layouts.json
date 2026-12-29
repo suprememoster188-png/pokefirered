@@ -4458,6 +4458,30 @@
       "secondary_tileset": "gTileset_BilpopoCell",
       "border_filepath": "data/layouts/MonteBilpopo_Cell/border.bin",
       "blockdata_filepath": "data/layouts/MonteBilpopo_Cell/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNRISE_ISLAND",
+      "name": "SunriseIsland_Layout",
+      "width": 78,
+      "height": 46,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Sunrise",
+      "border_filepath": "data/layouts/SunriseIsland/border.bin",
+      "blockdata_filepath": "data/layouts/SunriseIsland/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUNRISE_CAVE",
+      "name": "SunriseCave_Layout",
+      "width": 42,
+      "height": 32,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_RockTunnel",
+      "border_filepath": "data/layouts/SunriseCave/border.bin",
+      "blockdata_filepath": "data/layouts/SunriseCave/map.bin"
     }
   ]
 }

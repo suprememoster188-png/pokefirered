@@ -133,3 +133,21 @@ VermilionCity_Text_LooseBinglit::
 	.string "BINGLIT: Vrum, vrum! Ele está\n"
 	.string "pronto para uma corrida.$"
 
+VermilionCity_Text_BoatmanOffer::
+	.string "Ei, CAMPEÃO! Conhece a ilha\n"
+	.string "SUNRISE? Quase ninguém sabe que ela\l"
+	.string "existe!\p"
+	.string "Eu levo você e o seu time no meu\n"
+	.string "barco por ¥5000. Vamos?$"
+
+VermilionCity_Text_BoatmanGo::
+	.string "Todos a bordo! Vamos pegar o pôr do\n"
+	.string "sol no caminho!$"
+
+VermilionCity_Text_BoatmanNo::
+	.string "Sem problema. O barco fica aqui no\n"
+	.string "porto.$"
+
+VermilionCity_Text_BoatmanPoor::
+	.string "Hum... Falta dinheiro. Volte quando\n"
+	.string "tiver ¥5000!$"

@@ -175,6 +175,14 @@
       "y": 15,
       "respawn_map": "MAP_MONTE_BILPOPO_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_BILPOPO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SUNRISE",
+      "map": "MAP_SUNRISE_ISLAND",
+      "x": 22,
+      "y": 24,
+      "respawn_map": "MAP_SUNRISE_ISLAND_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_SUNRISE_NURSE"
     }
   ]
 }

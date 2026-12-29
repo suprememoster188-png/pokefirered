@@ -19,6 +19,7 @@
 // gTileset_CeruleanCity
 #define METATILE_Bilpopo_DoorHouse    0x280
 #define METATILE_Bilpopo_DoorGlass    0x283
+#define METATILE_Sunrise_DoorHouse 0x290
 #define METATILE_CeruleanCity_Door       0x298
 #define METATILE_CeruleanCity_CabinDoor  0x313
 

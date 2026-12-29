@@ -1909,6 +1909,18 @@ static const struct SpriteFrameImage sPicTable_Hooded[] = {
     overworld_frame(gObjectEventPic_Hooded, 2, 4, 8),
 };
 
+static const struct SpriteFrameImage sPicTable_SunriseBoat[] = {
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+    overworld_frame(gObjectEventPic_SunriseBoat, 8, 8, 0),
+};
+
 static const struct SpriteFrameImage sPicTable_Spearow[] = {
     overworld_frame(gObjectEventPic_Spearow, 2, 2, 0),
     overworld_frame(gObjectEventPic_Spearow, 2, 2, 1),

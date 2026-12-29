@@ -23,6 +23,11 @@
       "map": "MAP_ROUTE11",
       "offset": 10,
       "direction": "right"
+    },
+    {
+      "map": "MAP_SUNRISE_ISLAND",
+      "offset": -3,
+      "direction": "left"
     }
   ],
   "object_events": [
@@ -152,6 +157,35 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "VermilionCity_EventScript_LooseBinglit",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_VERMILION_BOATMAN",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "x": 23,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "VermilionCity_EventScript_Boatman",
+      "flag": "FLAG_HIDE_SUNRISE_BOATMAN"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SUNRISE_BOAT",
+      "x": 20,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "FLAG_HIDE_SUNRISE_BOATMAN"
     }
   ],
   "warp_events": [
