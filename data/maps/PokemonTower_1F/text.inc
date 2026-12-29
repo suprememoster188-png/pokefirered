@@ -19,7 +19,7 @@ PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
     .string "I'm awash in tears…$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-    .string "My DORALICE…\n"
+    .string "My DORAKI…\n"
     .string "Why did you die?$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::
