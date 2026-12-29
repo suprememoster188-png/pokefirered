@@ -316,7 +316,7 @@ const u8 DecorDesc_GREEN_POSTER[] = _(
 
 const u8 DecorDesc_RED_POSTER[] = _(
     "A small poster with\n"
-        "a TORCHIC print.");
+        "a XILO print.");
 
 const u8 DecorDesc_BLUE_POSTER[] = _(
     "A small poster with\n"
@@ -413,7 +413,7 @@ const u8 DecorDesc_TREECKO_DOLL[] = _(
         "or a desk.");
 
 const u8 DecorDesc_TORCHIC_DOLL[] = _(
-    "A TORCHIC doll.\n"
+    "A XILO doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 

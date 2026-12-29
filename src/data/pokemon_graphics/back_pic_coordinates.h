@@ -1402,8 +1402,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_TORCHIC] =
     {
-        .size = MON_COORDS_SIZE(48, 56),
-        .y_offset = 5,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_COMBUSKEN] =
     {

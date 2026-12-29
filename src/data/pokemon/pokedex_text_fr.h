@@ -1796,9 +1796,9 @@ const u8 gSceptilePokedexText[] = _(
 const u8 gSceptilePokedexTextUnused[] = _("");
 
 const u8 gTorchicPokedexText[] = _(
-    "It has a flame sac inside its belly that\n"
-    "perpetually burns. It feels warm if it is\n"
-    "hugged.");
+    "Vive em lugares secos, nas montanhas e\n"
+    "perto do fogo. Quando canta, a barriga\n"
+    "dele esquenta como uma brasa.");
 
 const u8 gTorchicPokedexTextUnused[] = _("");
 

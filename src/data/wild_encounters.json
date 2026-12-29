@@ -3704,8 +3704,8 @@
               },
               {
                 "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_SPEAROW"
+                "max_level": 32,
+                "species": "SPECIES_TORCHIC"
               },
               {
                 "min_level": 39,
@@ -6263,9 +6263,9 @@
                 "species": "SPECIES_SPEAROW"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_PSYDUCK"
+                "min_level": 30,
+                "max_level": 32,
+                "species": "SPECIES_TORCHIC"
               },
               {
                 "min_level": 37,
@@ -8510,12 +8510,12 @@
               {
                 "min_level": 10,
                 "max_level": 10,
-                "species": "SPECIES_MANKEY"
+                "species": "SPECIES_TORCHIC"
               },
               {
                 "min_level": 8,
-                "max_level": 8,
-                "species": "SPECIES_EKANS"
+                "max_level": 10,
+                "species": "SPECIES_TORCHIC"
               },
               {
                 "min_level": 12,
@@ -9025,7 +9025,7 @@
               {
                 "min_level": 14,
                 "max_level": 14,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_TORCHIC"
               },
               {
                 "min_level": 13,
@@ -9097,9 +9097,9 @@
                 "species": "SPECIES_VOLTORB"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_EKANS"
+                "min_level": 14,
+                "max_level": 15,
+                "species": "SPECIES_TORCHIC"
               },
               {
                 "min_level": 14,
@@ -25250,7 +25250,7 @@
               {
                 "min_level": 9,
                 "max_level": 11,
-                "species": "SPECIES_PIDGEY"
+                "species": "SPECIES_TORCHIC"
               },
               {
                 "min_level": 9,

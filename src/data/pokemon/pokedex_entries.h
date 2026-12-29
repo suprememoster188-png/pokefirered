@@ -3317,13 +3317,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TORCHIC] =
     {
-        .categoryName = _("CHICK"),
+        .categoryName = _("PINTINHO"),
         .height = 4,
         .weight = 25,
         .description = gTorchicPokedexText,
         .unusedDescription = gTorchicPokedexTextUnused,
-        .pokemonScale = 566,
-        .pokemonOffset = 18,
+        .pokemonScale = 600,
+        .pokemonOffset = 15,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
