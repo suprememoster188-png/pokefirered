@@ -4132,7 +4132,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .baseSpeed = 130,
         .baseSpAttack = 60,
         .baseSpDefense = 75,
-        .types = {TYPE_ROCK, TYPE_FLYING},
+        .types = {TYPE_GROUND, TYPE_FLYING},
         .catchRate = 45,
         .expYield = 202,
         .evYield_HP = 0,
@@ -4150,7 +4150,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_FLYING, EGG_GROUP_FLYING},
         .abilities = {ABILITY_ROCK_HEAD, ABILITY_PRESSURE},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_PURPLE,
+        .bodyColor = BODY_COLOR_BROWN,
         .noFlip = FALSE,
     },
     [SPECIES_SNORLAX] =

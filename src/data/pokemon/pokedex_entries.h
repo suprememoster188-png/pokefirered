@@ -1848,13 +1848,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_AERODACTYL] =
     {
-        .categoryName = _("FOSSIL"),
+        .categoryName = _("FÓSSIL"),
         .height = 18,
-        .weight = 590,
+        .weight = 890,
         .description = gAerodactylPokedexText,
         .unusedDescription = gAerodactylPokedexTextUnused,
-        .pokemonScale = 275,
-        .pokemonOffset = -1,
+        .pokemonScale = 300,
+        .pokemonOffset = 2,
         .trainerScale = 317,
         .trainerOffset = 2,
     },

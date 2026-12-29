@@ -993,9 +993,9 @@ const u8 gKabutopsPokedexText[] = _(
 const u8 gKabutopsPokedexTextUnused[] = _("");
 
 const u8 gAerodactylPokedexText[] = _(
-    "It was regenerated from a dinosaur's\n"
-    "genetic matter that was found in amber.\n"
-    "It flies with high-pitched cries.");
+    "Voltou à vida a partir de um âmbar muito\n"
+    "antigo. Ele cava túneis com as garras e\n"
+    "sai voando do chão para caçar.");
 
 const u8 gAerodactylPokedexTextUnused[] = _("");
 
