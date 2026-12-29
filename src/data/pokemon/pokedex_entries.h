@@ -756,13 +756,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GROWLITHE] =
     {
-        .categoryName = _("PUPPY"),
+        .categoryName = _("COURAÇA"),
         .height = 7,
-        .weight = 190,
+        .weight = 320,
         .description = gGrowlithePokedexText,
         .unusedDescription = gGrowlithePokedexTextUnused,
-        .pokemonScale = 346,
-        .pokemonOffset = 14,
+        .pokemonScale = 440,
+        .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

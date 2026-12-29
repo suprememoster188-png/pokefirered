@@ -405,9 +405,9 @@ const u8 gPrimeapePokedexText[] = _(
 const u8 gPrimeapePokedexTextUnused[] = _("");
 
 const u8 gGrowlithePokedexText[] = _(
-    "Very friendly and faithful to people.\n"
-    "It will try to repel enemies by barking\n"
-    "and biting.");
+    "Dócil e curiosa, só fica brava quando\n"
+    "mexem com os amigos dela. O casco é\n"
+    "quente como pedra de vulcão.");
 
 const u8 gGrowlithePokedexTextUnused[] = _("");
 
