@@ -3837,12 +3837,12 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_EXPLOUD] =
     {
-        .categoryName = _("LOUD NOISE"),
-        .height = 15,
+        .categoryName = _("BODE"),
+        .height = 18,
         .weight = 840,
         .description = gExploudPokedexText,
         .unusedDescription = gExploudPokedexTextUnused,
-        .pokemonScale = 284,
+        .pokemonScale = 280,
         .pokemonOffset = 1,
         .trainerScale = 256,
         .trainerOffset = -2,
@@ -4033,7 +4033,7 @@ const struct PokedexEntry gPokedexEntries[] =
     [NATIONAL_DEX_MANECTRIC] =
     {
         .categoryName = _("MACHINE"),
-        .height = 15,
+        .height = 18,
         .weight = 402,
         .description = gManectricPokedexText,
         .unusedDescription = gManectricPokedexTextUnused,
@@ -4475,7 +4475,7 @@ const struct PokedexEntry gPokedexEntries[] =
     [NATIONAL_DEX_CLAYDOL] =
     {
         .categoryName = _("CLAY DOLL"),
-        .height = 15,
+        .height = 18,
         .weight = 1080,
         .description = gClaydolPokedexText,
         .unusedDescription = gClaydolPokedexTextUnused,
@@ -4501,7 +4501,7 @@ const struct PokedexEntry gPokedexEntries[] =
     [NATIONAL_DEX_CRADILY] =
     {
         .categoryName = _("BARNACLE"),
-        .height = 15,
+        .height = 18,
         .weight = 604,
         .description = gCradilyPokedexText,
         .unusedDescription = gCradilyPokedexTextUnused,
@@ -4527,7 +4527,7 @@ const struct PokedexEntry gPokedexEntries[] =
     [NATIONAL_DEX_ARMALDO] =
     {
         .categoryName = _("PLATE"),
-        .height = 15,
+        .height = 18,
         .weight = 682,
         .description = gArmaldoPokedexText,
         .unusedDescription = gArmaldoPokedexTextUnused,
@@ -4709,7 +4709,7 @@ const struct PokedexEntry gPokedexEntries[] =
     [NATIONAL_DEX_GLALIE] =
     {
         .categoryName = _("FACE"),
-        .height = 15,
+        .height = 18,
         .weight = 2565,
         .description = gGlaliePokedexText,
         .unusedDescription = gGlaliePokedexTextUnused,

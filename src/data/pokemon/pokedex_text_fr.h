@@ -2076,9 +2076,9 @@ const u8 gLoudredPokedexText[] = _(
 const u8 gLoudredPokedexTextUnused[] = _("");
 
 const u8 gExploudPokedexText[] = _(
-    "It emits a variety of sounds from the \n"
-    "holes all over its body. Its loud cries\n"
-    "can be heard from over six miles away.");
+    "Rei das montanhas escuras. Quando os\n"
+    "chifres dourados brilham na noite, até\n"
+    "os mais valentes saem correndo.");
 
 const u8 gExploudPokedexTextUnused[] = _("");
 
