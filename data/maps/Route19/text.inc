@@ -18,7 +18,7 @@ Route19_Text_ReeceDefeat::
     .string "That's chilly!$"
 
 Route19_Text_ReecePostBattle::
-    .string "Watch out for TENTACOOL.\n"
+    .string "Watch out for NANCHIND.\n"
     .string "They sting so painfully.$"
 
 Route19_Text_MatthewIntro::

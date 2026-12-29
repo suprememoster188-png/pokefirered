@@ -2131,7 +2131,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .baseSpeed = 100,
         .baseSpAttack = 80,
         .baseSpDefense = 120,
-        .types = {TYPE_WATER, TYPE_POISON},
+        .types = {TYPE_WATER, TYPE_DARK},
         .catchRate = 60,
         .expYield = 205,
         .evYield_HP = 0,
@@ -2149,7 +2149,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_WATER_3, EGG_GROUP_WATER_3},
         .abilities = {ABILITY_CLEAR_BODY, ABILITY_LIQUID_OOZE},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_BLUE,
+        .bodyColor = BODY_COLOR_PURPLE,
         .noFlip = FALSE,
     },
     [SPECIES_GEODUDE] =

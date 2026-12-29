@@ -938,26 +938,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TENTACOOL] =
     {
-        .categoryName = _("JELLYFISH"),
+        .categoryName = _("ÁGUA-VIVA"),
         .height = 9,
-        .weight = 455,
+        .weight = 255,
         .description = gTentacoolPokedexText,
         .unusedDescription = gTentacoolPokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 0,
+        .pokemonScale = 400,
+        .pokemonOffset = 11,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_TENTACRUEL] =
     {
-        .categoryName = _("JELLYFISH"),
+        .categoryName = _("ABISMO"),
         .height = 16,
-        .weight = 550,
+        .weight = 650,
         .description = gTentacruelPokedexText,
         .unusedDescription = gTentacruelPokedexTextUnused,
-        .pokemonScale = 272,
-        .pokemonOffset = -1,
+        .pokemonScale = 290,
+        .pokemonOffset = 2,
         .trainerScale = 312,
         .trainerOffset = 0,
     },

@@ -503,16 +503,16 @@ const u8 gVictreebelPokedexText[] = _(
 const u8 gVictreebelPokedexTextUnused[] = _("");
 
 const u8 gTentacoolPokedexText[] = _(
-    "Its eyes are as transparent as crystals.\n"
-    "From them, it shoots mysterious\n"
-    "beams of light.");
+    "Boia perto da praia com cara de calma.\n"
+    "As ventosas dos tentáculos grudam na\n"
+    "presa e soltam um veneno que arde muito.");
 
 const u8 gTentacoolPokedexTextUnused[] = _("");
 
 const u8 gTentacruelPokedexText[] = _(
-    "It has 80 tentacles that move about\n"
-    "freely. They can sting, causing poisoning\n"
-    "and sharp, stabbing pain.");
+    "Vive no fundo escuro do mar. Só os olhos\n"
+    "brilham, e quem chega perto da luz é\n"
+    "agarrado pelos oito tentáculos.");
 
 const u8 gTentacruelPokedexTextUnused[] = _("");
 
