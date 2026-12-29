@@ -298,7 +298,7 @@ const struct MonCoords gMonFrontPicCoords[] =
     [SPECIES_ARCANINE] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 2,
+        .y_offset = 0,
     },
     [SPECIES_POLIWAG] =
     {

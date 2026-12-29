@@ -769,13 +769,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ARCANINE] =
     {
-        .categoryName = _("LEGENDARY"),
+        .categoryName = _("COURAÇA"),
         .height = 19,
         .weight = 1550,
         .description = gArcaninePokedexText,
         .unusedDescription = gArcaninePokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = -1,
+        .pokemonScale = 290,
+        .pokemonOffset = 1,
         .trainerScale = 312,
         .trainerOffset = 2,
     },

@@ -412,9 +412,9 @@ const u8 gGrowlithePokedexText[] = _(
 const u8 gGrowlithePokedexTextUnused[] = _("");
 
 const u8 gArcaninePokedexText[] = _(
-    "A POKéMON that is described in Chinese\n"
-    "legends. It is said to race at an\n"
-    "unbelievable speed.");
+    "Os espinhos dele furam até aço. Quando\n"
+    "se irrita, bate o rabo no chão e solta\n"
+    "faíscas para todo lado.");
 
 const u8 gArcaninePokedexTextUnused[] = _("");
 
