@@ -123,3 +123,7 @@ ViridianCity_Text_GymSign::
 ViridianCity_Text_GymDoorsAreLocked::
     .string "VIRIDIAN GYM's doors are locked…$"
 
+ViridianCity_Text_Xilo::
+	.string "XILO: Xi-lô! Ele está ciscando\n"
+	.string "atrás de uma minhoca.$"
+

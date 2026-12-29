@@ -50,5 +50,10 @@ MonteBilpopo_House3_Text_Bucket::
 	.string "para baixar a febre.$"
 
 MonteBilpopo_House3_Text_Marks::
-	.string "Riscos na parede. Embaixo está\n"
-	.string "escrito: “Episódios que faltam”.$"
+	.string "É o painel que abre a grade. Alguém\n"
+	.string "escreveu embaixo: “Não desligar a\l"
+	.string "TV!”.$"
+
+MonteBilpopo_House3_Text_Rocks::
+	.string "Pedras cheias de marcas de soco.\n"
+	.string "É assim que o KIA treina.$"

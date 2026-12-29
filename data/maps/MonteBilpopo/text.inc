@@ -164,3 +164,22 @@ MonteBilpopo_Text_Hiker::
 	.string "Subi da ROTA 3 até aqui a pé! Dizem\n"
 	.string "que este poço não tem fundo...$"
 
+MonteBilpopo_Text_Zafo1::
+	.string "ZAFO está pastando na grama do\n"
+	.string "monte. Nhac, nhac...$"
+
+MonteBilpopo_Text_Zafo2::
+	.string "ZAFO: Zaaafo! Ele achou uma moita\n"
+	.string "gostosa e não quer dividir!$"
+
+MonteBilpopo_Text_Zingalero::
+	.string "ZINGALERO: Ziiinga! Ele está\n"
+	.string "tocando uma música só dele!$"
+
+MonteBilpopo_Text_SittingHiker::
+	.string "Ah, que vida boa! Eu sento aqui\n"
+	.string "todo dia para ouvir o ZINGALERO\l"
+	.string "tocar.\p"
+	.string "Ele não é meu, não. Ele é livre! Eu\n"
+	.string "só trago o lanche.$"
+

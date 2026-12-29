@@ -116,6 +116,24 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_George;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Galaxy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ivete;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hooded;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseZafo;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseZingalero;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseHoppiel;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseNectol;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseVeneco;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LoosePreeah;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseXilo;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseAgarix;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseDoraki;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseEcheveira;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseKhepri;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseCaudrake;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseFendril;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SittingLass;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SittingFisher;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SittingHiker;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SittingCamper;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SittingBeauty;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Snorlax;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Spearow;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cubone;
@@ -322,5 +340,23 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_GEORGE] = &gObjectEventGraphicsInfo_George,
     [OBJ_EVENT_GFX_GALAXY] = &gObjectEventGraphicsInfo_Galaxy,
     [OBJ_EVENT_GFX_IVETE] = &gObjectEventGraphicsInfo_Ivete,
+    [OBJ_EVENT_GFX_LOOSE_ZAFO] = &gObjectEventGraphicsInfo_LooseZafo,
+    [OBJ_EVENT_GFX_LOOSE_ZINGALERO] = &gObjectEventGraphicsInfo_LooseZingalero,
+    [OBJ_EVENT_GFX_LOOSE_HOPPIEL] = &gObjectEventGraphicsInfo_LooseHoppiel,
+    [OBJ_EVENT_GFX_LOOSE_NECTOL] = &gObjectEventGraphicsInfo_LooseNectol,
+    [OBJ_EVENT_GFX_LOOSE_VENECO] = &gObjectEventGraphicsInfo_LooseVeneco,
+    [OBJ_EVENT_GFX_LOOSE_PREEAH] = &gObjectEventGraphicsInfo_LoosePreeah,
+    [OBJ_EVENT_GFX_LOOSE_XILO] = &gObjectEventGraphicsInfo_LooseXilo,
+    [OBJ_EVENT_GFX_LOOSE_AGARIX] = &gObjectEventGraphicsInfo_LooseAgarix,
+    [OBJ_EVENT_GFX_LOOSE_DORAKI] = &gObjectEventGraphicsInfo_LooseDoraki,
+    [OBJ_EVENT_GFX_LOOSE_ECHEVEIRA] = &gObjectEventGraphicsInfo_LooseEcheveira,
+    [OBJ_EVENT_GFX_LOOSE_KHEPRI] = &gObjectEventGraphicsInfo_LooseKhepri,
+    [OBJ_EVENT_GFX_LOOSE_CAUDRAKE] = &gObjectEventGraphicsInfo_LooseCaudrake,
+    [OBJ_EVENT_GFX_LOOSE_FENDRIL] = &gObjectEventGraphicsInfo_LooseFendril,
+    [OBJ_EVENT_GFX_SITTING_LASS] = &gObjectEventGraphicsInfo_SittingLass,
+    [OBJ_EVENT_GFX_SITTING_FISHER] = &gObjectEventGraphicsInfo_SittingFisher,
+    [OBJ_EVENT_GFX_SITTING_HIKER] = &gObjectEventGraphicsInfo_SittingHiker,
+    [OBJ_EVENT_GFX_SITTING_CAMPER] = &gObjectEventGraphicsInfo_SittingCamper,
+    [OBJ_EVENT_GFX_SITTING_BEAUTY] = &gObjectEventGraphicsInfo_SittingBeauty,
     [OBJ_EVENT_GFX_CABIN_VOLCARDILO] = &gObjectEventGraphicsInfo_CabinVolcardilo,
 };

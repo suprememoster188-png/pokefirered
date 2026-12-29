@@ -137,3 +137,14 @@ FuchsiaCity_EventScript_OmanyteSign::
 	hidemonpic
 	releaseall
 	end
+
+FuchsiaCity_EventScript_Khepri::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PINSIR, CRY_MODE_NORMAL
+	msgbox FuchsiaCity_Text_Khepri
+	waitmoncry
+	release
+	end
+

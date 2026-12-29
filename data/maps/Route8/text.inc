@@ -160,3 +160,15 @@ Route8_Text_JarenDefeat::
 Route8_Text_JarenPostBattle::
     .string "Don't think you're all special and\n"
     .string "all just because of this.$"
+
+Route8_Text_Doraki::
+	.string "DORAKI: Rrraki! O rabo dele está\n"
+	.string "bem quentinho.$"
+
+Route8_Text_SittingCamper::
+	.string "Eu estou acampando aqui. Quem\n"
+	.string "precisa de fogueira quando tem um\l"
+	.string "DORAKI?\p"
+	.string "Senta aí um pouco! A estrada não\n"
+	.string "vai fugir.$"
+

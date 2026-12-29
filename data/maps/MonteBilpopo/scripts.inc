@@ -436,3 +436,37 @@ MonteBilpopo_Movement_RivalLeaves::
 	walk_right
 	step_end
 
+MonteBilpopo_EventScript_Zafo1::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WHISMUR, CRY_MODE_NORMAL
+	msgbox MonteBilpopo_Text_Zafo1
+	waitmoncry
+	release
+	end
+
+MonteBilpopo_EventScript_Zafo2::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WHISMUR, CRY_MODE_NORMAL
+	msgbox MonteBilpopo_Text_Zafo2
+	waitmoncry
+	release
+	end
+
+MonteBilpopo_EventScript_Zingalero::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TYPHLOSION, CRY_MODE_NORMAL
+	msgbox MonteBilpopo_Text_Zingalero
+	waitmoncry
+	release
+	end
+
+MonteBilpopo_EventScript_SittingHiker::
+	msgbox MonteBilpopo_Text_SittingHiker, MSGBOX_NPC
+	end
+

@@ -101,3 +101,18 @@ CeladonCity_EventScript_PrizeExchangeSign::
 CeladonCity_EventScript_GameCornerSign::
 	msgbox CeladonCity_Text_GameCornerSign, MSGBOX_SIGN
 	end
+
+CeladonCity_EventScript_Echeveira::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_DIGLETT, CRY_MODE_NORMAL
+	msgbox CeladonCity_Text_Echeveira
+	waitmoncry
+	release
+	end
+
+CeladonCity_EventScript_SittingBeauty::
+	msgbox CeladonCity_Text_SittingBeauty, MSGBOX_NPC
+	end
+

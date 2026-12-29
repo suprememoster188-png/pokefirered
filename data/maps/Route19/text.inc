@@ -152,3 +152,14 @@ Route19_Text_LucNotEnoughMons::
     .string "LUC: I don't want to if I can't\n"
     .string "battle you with my big sis.\p"
     .string "Don't you have two POKéMON?$"
+
+Route19_Text_Caudrake::
+	.string "CAUDRAKE está descansando na areia.\n"
+	.string "Ele bate a cauda bem devagar.$"
+
+Route19_Text_SittingFisher::
+	.string "Eu joguei a isca e veio um dragão!\n"
+	.string "Nós dois ficamos assustados.\p"
+	.string "Agora a gente só senta aqui e olha\n"
+	.string "o mar.$"
+

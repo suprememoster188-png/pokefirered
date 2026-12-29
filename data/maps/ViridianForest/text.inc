@@ -103,3 +103,11 @@ ViridianForest_Text_LeavingViridianForest::
     .string "LEAVING VIRIDIAN FOREST\n"
     .string "PEWTER CITY AHEAD$"
 
+ViridianForest_Text_Agarix1::
+	.string "AGARIX está paradinho, fingindo que\n"
+	.string "é um cogumelo comum...$"
+
+ViridianForest_Text_Agarix2::
+	.string "AGARIX: Aga! Ele leva um susto e\n"
+	.string "solta uma fumacinha de esporos.$"
+

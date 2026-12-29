@@ -60,3 +60,13 @@ CogilysRoute_EventScript_Camper::
 	msgbox CogilysRoute_Text_Camper, MSGBOX_NPC
 	end
 
+CogilysRoute_EventScript_Veneco::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_GRIMER, CRY_MODE_NORMAL
+	msgbox CogilysRoute_Text_Veneco
+	waitmoncry
+	release
+	end
+

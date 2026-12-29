@@ -62,3 +62,24 @@ ViridianForest_EventScript_Charlie::
 	trainerbattle_single TRAINER_BUG_CATCHER_CHARLIE, ViridianForest_Text_CharlieIntro, ViridianForest_Text_CharlieDefeat
 	msgbox ViridianForest_Text_CharliePostBattle, MSGBOX_AUTOCLOSE
 	end
+
+ViridianForest_EventScript_Agarix1::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PARAS, CRY_MODE_NORMAL
+	msgbox ViridianForest_Text_Agarix1
+	waitmoncry
+	release
+	end
+
+ViridianForest_EventScript_Agarix2::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PARAS, CRY_MODE_NORMAL
+	msgbox ViridianForest_Text_Agarix2
+	waitmoncry
+	release
+	end
+

@@ -112,3 +112,13 @@ CeladonCity_Text_SomeoneStoleSilphScope::
     .string "But I lost sight of him!\n"
     .string "Where'd he go?$"
 
+CeladonCity_Text_Echeveira::
+	.string "ECHEVEIRA está pegando sol pertinho\n"
+	.string "da fonte.$"
+
+CeladonCity_Text_SittingBeauty::
+	.string "Eu pensei que era uma plantinha da\n"
+	.string "praça. Aí ela abriu os olhos!\p"
+	.string "Agora eu venho aqui todo dia\n"
+	.string "conversar com ela.$"
+

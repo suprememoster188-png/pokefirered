@@ -235,3 +235,14 @@ ViridianCity_EventScript_DoTutorialBattle::
 	giveitem ITEM_TEACHY_TV
 	msgbox ViridianCity_Text_WatchThatToLearnBasics
 	return
+
+ViridianCity_EventScript_Xilo::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TORCHIC, CRY_MODE_NORMAL
+	msgbox ViridianCity_Text_Xilo
+	waitmoncry
+	release
+	end
+

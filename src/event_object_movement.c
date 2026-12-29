@@ -474,6 +474,18 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_GEORGE                      0x1132
 #define OBJ_EVENT_PAL_TAG_GALAXY                      0x1133
 #define OBJ_EVENT_PAL_TAG_IVETE                       0x1134
+// Pokémon that live around the maps
+#define OBJ_EVENT_PAL_TAG_LOOSE_MEADOW                0x1135
+#define OBJ_EVENT_PAL_TAG_LOOSE_PLAZA                 0x1136
+#define OBJ_EVENT_PAL_TAG_LOOSE_VENECO                0x1137
+#define OBJ_EVENT_PAL_TAG_LOOSE_PREEAH                0x1138
+#define OBJ_EVENT_PAL_TAG_LOOSE_XILO                  0x1139
+#define OBJ_EVENT_PAL_TAG_LOOSE_AGARIX                0x113A
+#define OBJ_EVENT_PAL_TAG_LOOSE_DORAKI                0x113B
+#define OBJ_EVENT_PAL_TAG_LOOSE_ECHEVEIRA             0x113C
+#define OBJ_EVENT_PAL_TAG_LOOSE_KHEPRI                0x113D
+#define OBJ_EVENT_PAL_TAG_LOOSE_CAUDRAKE              0x113E
+#define OBJ_EVENT_PAL_TAG_LOOSE_FENDRIL               0x113F
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -485,10 +497,11 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #include "data/object_events/object_event_graphics_info.h"
 #include "data/object_events/player_outfit_graphics.h"
 
-// Kia, George, Galaxy and Ivete have palettes of their own. They borrow the slots of the reflections.
+// Kia, George, Galaxy, Ivete and the Pokémon that live around the maps have palettes of their own.
+// The four people borrow the slots of the reflections. The Pokémon use the two special slots.
 static bool8 HasGuestPalette(const struct ObjectEventGraphicsInfo *graphicsInfo)
 {
-    return graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_KIA && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_IVETE;
+    return graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_KIA && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_LOOSE_FENDRIL;
 }
 
 static const struct SpritePalette sObjectEventSpritePalettes[] = {
@@ -515,6 +528,17 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_George,                  OBJ_EVENT_PAL_TAG_GEORGE},
     {gObjectEventPal_Galaxy,                  OBJ_EVENT_PAL_TAG_GALAXY},
     {gObjectEventPal_Ivete,                   OBJ_EVENT_PAL_TAG_IVETE},
+    {gObjectEventPal_LooseMeadow,             OBJ_EVENT_PAL_TAG_LOOSE_MEADOW},
+    {gObjectEventPal_LoosePlaza,              OBJ_EVENT_PAL_TAG_LOOSE_PLAZA},
+    {gObjectEventPal_LooseVeneco,             OBJ_EVENT_PAL_TAG_LOOSE_VENECO},
+    {gObjectEventPal_LoosePreeah,             OBJ_EVENT_PAL_TAG_LOOSE_PREEAH},
+    {gObjectEventPal_LooseXilo,               OBJ_EVENT_PAL_TAG_LOOSE_XILO},
+    {gObjectEventPal_LooseAgarix,             OBJ_EVENT_PAL_TAG_LOOSE_AGARIX},
+    {gObjectEventPal_LooseDoraki,             OBJ_EVENT_PAL_TAG_LOOSE_DORAKI},
+    {gObjectEventPal_LooseEcheveira,          OBJ_EVENT_PAL_TAG_LOOSE_ECHEVEIRA},
+    {gObjectEventPal_LooseKhepri,             OBJ_EVENT_PAL_TAG_LOOSE_KHEPRI},
+    {gObjectEventPal_LooseCaudrake,           OBJ_EVENT_PAL_TAG_LOOSE_CAUDRAKE},
+    {gObjectEventPal_LooseFendril,            OBJ_EVENT_PAL_TAG_LOOSE_FENDRIL},
     {},
 };
 
@@ -1582,8 +1606,6 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
         LoadPlayerObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
     else if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
         LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
- else if (HasGuestPalette(graphicsInfo))
-     PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
     else if (HasGuestPalette(graphicsInfo))
         PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
 

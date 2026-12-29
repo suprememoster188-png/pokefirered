@@ -25,3 +25,8 @@ CogilysRoute_Text_Camper::
 	.string "Dessa vez eu passo da terceira\l"
 	.string "batalha!$"
 
+CogilysRoute_Text_Veneco::
+	.string "VENECO está tomando sol no meio das\n"
+	.string "flores. Melhor não pisar no rabo\l"
+	.string "dele!$"
+

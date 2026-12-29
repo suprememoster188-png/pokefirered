@@ -350,3 +350,14 @@ CinnabarIsland_EventScript_GymSign::
 	msgbox CinnabarIsland_Text_GymSign
 	releaseall
 	end
+
+CinnabarIsland_EventScript_Fendril::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MUK, CRY_MODE_NORMAL
+	msgbox CinnabarIsland_Text_Fendril
+	waitmoncry
+	release
+	end
+

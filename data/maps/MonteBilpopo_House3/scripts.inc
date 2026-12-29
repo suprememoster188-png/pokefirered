@@ -69,3 +69,7 @@ MonteBilpopo_House3_EventScript_Marks::
 	msgbox MonteBilpopo_House3_Text_Marks, MSGBOX_SIGN
 	end
 
+MonteBilpopo_House3_EventScript_Rocks::
+	msgbox MonteBilpopo_House3_Text_Rocks, MSGBOX_SIGN
+	end
+

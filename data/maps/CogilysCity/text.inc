@@ -80,3 +80,16 @@ CogilysCity_Text_Snorlax::
 CogilysCity_Text_Psyduck::
 	.string "PSYDUCK: Psy...? Ai!$"
 
+CogilysCity_Text_Hoppiel::
+	.string "HOPPIEL: Hopi! Ele balança as\n"
+	.string "orelhas e dá um pulinho.$"
+
+CogilysCity_Text_Nectol::
+	.string "NECTOL está cheirando as flores do\n"
+	.string "canteiro.$"
+
+CogilysCity_Text_SittingLass::
+	.string "Eu sentei para descansar e esse\n"
+	.string "HOPPIEL veio me fazer companhia.\p"
+	.string "Será que ele quer o meu sanduíche?$"
+

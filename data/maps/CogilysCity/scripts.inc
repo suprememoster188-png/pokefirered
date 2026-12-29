@@ -115,3 +115,27 @@ CogilysCity_EventScript_Psyduck::
 	release
 	end
 
+CogilysCity_EventScript_Hoppiel::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_FARFETCHD, CRY_MODE_NORMAL
+	msgbox CogilysCity_Text_Hoppiel
+	waitmoncry
+	release
+	end
+
+CogilysCity_EventScript_Nectol::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_VENONAT, CRY_MODE_NORMAL
+	msgbox CogilysCity_Text_Nectol
+	waitmoncry
+	release
+	end
+
+CogilysCity_EventScript_SittingLass::
+	msgbox CogilysCity_Text_SittingLass, MSGBOX_NPC
+	end
+

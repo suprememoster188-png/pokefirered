@@ -110,3 +110,7 @@ FuchsiaCity_Text_MyFatherIsGymLeader::
     .string "I'm training to use POISON POKéMON\n"
     .string "as well as my father.$"
 
+FuchsiaCity_Text_Khepri::
+	.string "KHEPRI: Kheeep! Ele fugiu da SAFARI\n"
+	.string "ZONE e está adorando o passeio.$"
+

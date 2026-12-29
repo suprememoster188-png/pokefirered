@@ -447,3 +447,18 @@ PalletTown_EventScript_SignLadyStartShowSign::
 	call PalletTown_EventScript_SignLadyShowSign
 	release
 	end
+
+PalletTown_EventScript_Preeah::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_RATTATA, CRY_MODE_NORMAL
+	msgbox PalletTown_Text_Preeah
+	waitmoncry
+	release
+	end
+
+PalletTown_EventScript_SittingBoy::
+	msgbox PalletTown_Text_SittingBoy, MSGBOX_NPC
+	end
+

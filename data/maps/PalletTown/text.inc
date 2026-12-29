@@ -65,3 +65,13 @@ PalletTown_Text_OakYouEnjoyingTraveling::
     .string "Good for you, good for you.\n"
     .string "Hohoho.$"
 
+PalletTown_Text_Preeah::
+	.string "PREEAH: Pri, pri! Ele está roendo\n"
+	.string "uma semente.$"
+
+PalletTown_Text_SittingBoy::
+	.string "Esse PREEAH mora no jardim. Ele\n"
+	.string "aparece toda tarde!\p"
+	.string "Quando eu crescer, eu vou ser\n"
+	.string "treinador igual a você.$"
+

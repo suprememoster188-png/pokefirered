@@ -73,3 +73,7 @@ CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "VERMILION PORT.\p"
     .string "All right, thanks for your company!$"
 
+CinnabarIsland_Text_Fendril::
+	.string "FENDRIL: GRRRAUR! ...Ele só estava\n"
+	.string "bocejando.$"
+
