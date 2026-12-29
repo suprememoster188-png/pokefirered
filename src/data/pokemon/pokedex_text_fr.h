@@ -454,9 +454,9 @@ const u8 gKadabraPokedexText[] = _(
 const u8 gKadabraPokedexTextUnused[] = _("");
 
 const u8 gAlakazamPokedexText[] = _(
-    "It does not like physical attacks very \n"
-    "much. Instead, it freely uses extra-\n"
-    "sensory powers to defeat foes.");
+    "Vive de olhos fechados, meditando na\n"
+    "beira dos lagos. Dizem que a lua cheia\n"
+    "faz todas as flores dele se abrirem.");
 
 const u8 gAlakazamPokedexTextUnused[] = _("");
 

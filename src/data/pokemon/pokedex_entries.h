@@ -847,13 +847,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ALAKAZAM] =
     {
-        .categoryName = _("PSI"),
-        .height = 15,
-        .weight = 480,
+        .categoryName = _("LÓTUS"),
+        .height = 17,
+        .weight = 520,
         .description = gAlakazamPokedexText,
         .unusedDescription = gAlakazamPokedexTextUnused,
-        .pokemonScale = 272,
-        .pokemonOffset = -1,
+        .pokemonScale = 268,
+        .pokemonOffset = 0,
         .trainerScale = 271,
         .trainerOffset = -1,
     },
