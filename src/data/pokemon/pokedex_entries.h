@@ -3330,13 +3330,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_COMBUSKEN] =
     {
-        .categoryName = _("YOUNG FOWL"),
+        .categoryName = _("FRANGO"),
         .height = 9,
         .weight = 195,
         .description = gCombuskenPokedexText,
         .unusedDescription = gCombuskenPokedexTextUnused,
-        .pokemonScale = 343,
-        .pokemonOffset = 5,
+        .pokemonScale = 400,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

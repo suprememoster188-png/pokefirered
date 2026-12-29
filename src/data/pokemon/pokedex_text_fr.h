@@ -1803,9 +1803,9 @@ const u8 gTorchicPokedexText[] = _(
 const u8 gTorchicPokedexTextUnused[] = _("");
 
 const u8 gCombuskenPokedexText[] = _(
-    "It boosts its concentration by emitting\n"
-    "harsh cries. Its kicks have outstanding\n"
-    "destructive power.");
+    "Anda sempre com um palito em chamas no\n"
+    "bico. Marrento, ele canta alto para\n"
+    "mostrar quem manda no terreiro.");
 
 const u8 gCombuskenPokedexTextUnused[] = _("");
 
