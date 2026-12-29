@@ -1081,13 +1081,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FARFETCHD] =
     {
-        .categoryName = _("WILD DUCK"),
+        .categoryName = _("ANJINHO"),
         .height = 8,
-        .weight = 150,
+        .weight = 60,
         .description = gFarfetchdPokedexText,
         .unusedDescription = gFarfetchdPokedexTextUnused,
-        .pokemonScale = 317,
-        .pokemonOffset = -2,
+        .pokemonScale = 340,
+        .pokemonOffset = 7,
         .trainerScale = 256,
         .trainerOffset = -3,
     },

@@ -2439,7 +2439,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_FLYING, EGG_GROUP_FIELD},
         .abilities = {ABILITY_KEEN_EYE, ABILITY_INNER_FOCUS},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_BROWN,
+        .bodyColor = BODY_COLOR_YELLOW,
         .noFlip = FALSE,
     },
     [SPECIES_DODUO] =

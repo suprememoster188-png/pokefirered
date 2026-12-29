@@ -580,9 +580,9 @@ const u8 gMagnetonPokedexText[] = _(
 const u8 gMagnetonPokedexTextUnused[] = _("");
 
 const u8 gFarfetchdPokedexText[] = _(
-    "It always walks about with a plant stalk\n"
-    "clamped in its beak. The stalk is used for\n"
-    "building its nest.");
+    "Voa sem fazer barulho com suas quatro\n"
+    "asas. À noite, o seu pelo brilha e guia\n"
+    "os viajantes perdidos até em casa.");
 
 const u8 gFarfetchdPokedexTextUnused[] = _("");
 
