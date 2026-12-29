@@ -312,8 +312,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_POLIWRATH] =
     {
-        .size = MON_COORDS_SIZE(64, 48),
-        .y_offset = 10,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_ABRA] =
     {

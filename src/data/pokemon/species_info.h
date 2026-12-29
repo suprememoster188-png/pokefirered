@@ -1831,7 +1831,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .abilities = {ABILITY_WATER_ABSORB, ABILITY_DAMP},
         .safariZoneFleeRate = 0,
         .bodyColor = BODY_COLOR_BLUE,
-        .noFlip = TRUE,
+        .noFlip = FALSE,
     },
     [SPECIES_ABRA] =
     {

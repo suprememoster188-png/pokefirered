@@ -555,3 +555,6 @@ $(OBJEVENTGFXDIR)/pokemon/loose_cawby.4bpp: %.4bpp: %.png
 
 $(OBJEVENTGFXDIR)/pokemon/loose_bugmite.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
+
+$(OBJEVENTGFXDIR)/pokemon/loose_cranileon.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4

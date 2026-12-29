@@ -808,13 +808,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_POLIWRATH] =
     {
-        .categoryName = _("TADPOLE"),
-        .height = 13,
-        .weight = 540,
+        .categoryName = _("MERGULHO"),
+        .height = 18,
+        .weight = 1240,
         .description = gPoliwrathPokedexText,
         .unusedDescription = gPoliwrathPokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 5,
+        .pokemonScale = 265,
+        .pokemonOffset = 1,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

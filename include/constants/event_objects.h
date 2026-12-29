@@ -215,7 +215,8 @@
 #define OBJ_EVENT_GFX_LOOSE_CAWBY 206
 #define OBJ_EVENT_GFX_SUNRISE_BOAT 207
 #define OBJ_EVENT_GFX_LOOSE_BUGMITE 208
-#define NUM_OBJ_EVENT_GFX     209
+#define OBJ_EVENT_GFX_LOOSE_CRANILEON 209
+#define NUM_OBJ_EVENT_GFX     210
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

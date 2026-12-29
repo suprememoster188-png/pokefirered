@@ -20,12 +20,12 @@ CeladonCity_Text_BlewItAllAtSlots::
     .string "COINS for prizes!$"
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
-    .string "This is my trusted pal, POLIWRATH.\p"
+    .string "This is my trusted pal, CRANILEON.\p"
     .string "It evolved from a BARBAFOL when\n"
     .string "I used a WATER STONE.$"
 
 CeladonCity_Text_Poliwrath::
-    .string "POLIWRATH: Ribi ribit!$"
+    .string "CRANILEON: Crani! Leon!$"
 
 CeladonCity_Text_GetLostOrIllPunchYou::
     .string "What are you staring at?\n"

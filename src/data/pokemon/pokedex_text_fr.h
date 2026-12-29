@@ -433,9 +433,9 @@ const u8 gPoliwhirlPokedexText[] = _(
 const u8 gPoliwhirlPokedexTextUnused[] = _("");
 
 const u8 gPoliwrathPokedexText[] = _(
-    "An adept swimmer, it knows the front\n"
-    "crawl, butterfly, and more. It is faster\n"
-    "than the best human swimmers.");
+    "Usa um crânio antigo como armadura. O\n"
+    "rabo cheio de espinhos vira um escudo\n"
+    "quando ele se enrola para lutar.");
 
 const u8 gPoliwrathPokedexTextUnused[] = _("");
 
