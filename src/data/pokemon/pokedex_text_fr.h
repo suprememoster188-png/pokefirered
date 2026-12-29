@@ -342,9 +342,9 @@ const u8 gVenonatPokedexText[] = _(
 const u8 gVenonatPokedexTextUnused[] = _("");
 
 const u8 gVenomothPokedexText[] = _(
-    "The wings are covered with dustlike\n"
-    "scales. Every time it flaps its wings, it\n"
-    "looses highly toxic dust.");
+    "O zumbido das suas asas se ouve de\n"
+    "longe. Protege as flores da mata e\n"
+    "ataca com garras cheias de veneno.");
 
 const u8 gVenomothPokedexTextUnused[] = _("");
 

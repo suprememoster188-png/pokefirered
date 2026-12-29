@@ -639,13 +639,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VENOMOTH] =
     {
-        .categoryName = _("POISON MOTH"),
-        .height = 15,
-        .weight = 125,
+        .categoryName = _("MANGANGÁ"),
+        .height = 16,
+        .weight = 420,
         .description = gVenomothPokedexText,
         .unusedDescription = gVenomothPokedexTextUnused,
         .pokemonScale = 256,
-        .pokemonOffset = 3,
+        .pokemonOffset = 0,
         .trainerScale = 293,
         .trainerOffset = 1,
     },
