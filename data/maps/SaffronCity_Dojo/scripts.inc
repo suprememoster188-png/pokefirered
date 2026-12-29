@@ -148,3 +148,14 @@ SaffronCity_Dojo_EventScript_DefeatedMasterKoichi::
 	setvar VAR_MAP_SCENE_SAFFRON_CITY_DOJO, 1
 	release
 	end
+
+SaffronCity_Dojo_EventScript_LooseJouikage::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MANKEY, CRY_MODE_NORMAL
+	msgbox SaffronCity_Dojo_Text_LooseJouikage
+	waitmoncry
+	release
+	end
+

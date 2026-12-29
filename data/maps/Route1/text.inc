@@ -26,3 +26,7 @@ Route1_Text_RouteSign::
     .string "ROUTE 1\n"
     .string "PALLET TOWN - VIRIDIAN CITY$"
 
+Route1_Text_LooseMashikd::
+	.string "MASHIKD: Piu! Ele está treinando\n"
+	.string "para voar igual aos mais velhos.$"
+

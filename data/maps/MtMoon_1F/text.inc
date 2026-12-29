@@ -90,3 +90,8 @@ MtMoon_1F_Text_BrockHelpsExcavateFossils::
     .string "under MT. MOON.\p"
     .string "Sometimes, BROCK of PEWTER GYM\n"
     .string "lends me a hand.$"
+
+MtMoon_1F_Text_LooseVelox::
+	.string "VELOX: Vrooo! O som sai pela crista\n"
+	.string "dele e ecoa na caverna.$"
+

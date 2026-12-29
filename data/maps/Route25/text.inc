@@ -117,3 +117,8 @@ Route25_Text_AreYouHereAlone::
     .string "If you're out at CERULEAN's cape…\n"
     .string "Well, it should be as a couple.$"
 
+Route25_Text_LooseTaluco::
+	.string "TALUCO: Quá! Ele quer entrar na\n"
+	.string "água, mas está com medo de apagar o\l"
+	.string "foguinho.$"
+

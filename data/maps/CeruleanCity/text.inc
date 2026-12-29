@@ -180,3 +180,7 @@ CeruleanCity_Text_GymSign::
     .string "LEADER: MISTY\l"
     .string "The Tomboyish Mermaid!$"
 
+CeruleanCity_Text_LooseUcamud::
+	.string "UÇAMUD: Uça, uça! Ele estala as\n"
+	.string "garras para dar oi.$"
+

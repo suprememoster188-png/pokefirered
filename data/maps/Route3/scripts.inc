@@ -12,3 +12,14 @@ Route3_EventScript_RouteSign::
 Route3_EventScript_BilpopoSign::
 	msgbox Route3_Text_BilpopoSign, MSGBOX_SIGN
 	end
+
+Route3_EventScript_LooseOrvalhiny::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_BULBASAUR, CRY_MODE_NORMAL
+	msgbox Route3_Text_LooseOrvalhiny
+	waitmoncry
+	release
+	end
+

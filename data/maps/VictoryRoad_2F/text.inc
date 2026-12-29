@@ -56,3 +56,7 @@ VictoryRoad_2F_Text_GregoryPostBattle::
 VictoryRoad_2F_Text_Gyaoo::
     .string "ギヤーオ！$"
 
+VictoryRoad_2F_Text_LooseLizareen::
+	.string "LIZAREEN está de olho em você. Ela\n"
+	.string "mostra a língua e pisca.$"
+

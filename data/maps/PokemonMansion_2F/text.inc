@@ -31,3 +31,7 @@ PokemonMansion_1F_Text_ChristenedDiscoveredMonMew::
     .string "We christened the newly discovered\l"
     .string "POKéMON, MEW.$"
 
+PokemonMansion_2F_Text_LooseQuibottle::
+	.string "QUIBOTTLE balança e faz barulho de\n"
+	.string "vidro. Tem alguma coisa dentro!$"
+

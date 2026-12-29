@@ -184,3 +184,14 @@ IndigoPlateau_Exterior_Movement_OakLeave::
 IndigoPlateau_Exterior_Movement_OakExitBuilding::
 	walk_down
 	step_end
+
+IndigoPlateau_Exterior_EventScript_LooseBernebth::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_TAUROS, CRY_MODE_NORMAL
+	msgbox IndigoPlateau_Exterior_Text_LooseBernebth
+	waitmoncry
+	release
+	end
+

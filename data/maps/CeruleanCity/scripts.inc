@@ -356,3 +356,14 @@ CeruleanCity_EventScript_GymSign::
 	msgbox CeruleanCity_Text_GymSign
 	releaseall
 	end
+
+CeruleanCity_EventScript_LooseUcamud::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SQUIRTLE, CRY_MODE_NORMAL
+	msgbox CeruleanCity_Text_LooseUcamud
+	waitmoncry
+	release
+	end
+

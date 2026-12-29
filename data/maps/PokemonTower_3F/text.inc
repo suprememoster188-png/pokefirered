@@ -34,3 +34,7 @@ PokemonTower_3F_Text_PatriciaPostBattle::
     .string "The others above…\n"
     .string "They must have been possessed.$"
 
+PokemonTower_3F_Text_LooseBax::
+	.string "BAX: Baaax! Ele tentou te\n"
+	.string "assustar... e se assustou também.$"
+

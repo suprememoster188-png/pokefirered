@@ -150,3 +150,7 @@ CeladonCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+CeladonCity_Gym_Text_LooseFloribi::
+	.string "FLORIBI: Bibibi! Ela veio provar as\n"
+	.string "flores do ginásio.$"
+

@@ -77,3 +77,8 @@ Route4_Text_PeopleLikeAndRespectBrock::
     .string "People like and respect him.\p"
     .string "I want to become a GYM LEADER\n"
     .string "like him.$"
+
+Route4_Text_LooseThurthrom::
+	.string "THURTHROM: Tru, tru! Ele está\n"
+	.string "arrumando a capa de folhas.$"
+

@@ -44,3 +44,14 @@ MtMoon_1F_EventScript_Robby::
 	trainerbattle_single TRAINER_BUG_CATCHER_ROBBY, MtMoon_1F_Text_RobbyIntro, MtMoon_1F_Text_RobbyDefeat
 	msgbox MtMoon_1F_Text_RobbyPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+MtMoon_1F_EventScript_LooseVelox::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_ONIX, CRY_MODE_NORMAL
+	msgbox MtMoon_1F_Text_LooseVelox
+	waitmoncry
+	release
+	end
+

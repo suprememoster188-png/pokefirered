@@ -80,3 +80,8 @@ CeladonCity_DepartmentStore_Roof_Text_NoMoreRoomForStuff::
 CeladonCity_DepartmentStore_Roof_Text_NotThirsty::
     .string "Not thirsty!$"
 
+CeladonCity_DepartmentStore_Roof_Text_LooseACloud::
+	.string "A CLOUD está flutuando no terraço.\n"
+	.string "Parece uma nuvem que perdeu o\l"
+	.string "caminho.$"
+

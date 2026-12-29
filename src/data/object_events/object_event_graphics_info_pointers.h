@@ -116,6 +116,32 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_George;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Galaxy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ivete;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hooded;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseOrvalhiny;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseTaluco;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseUcamud;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseGrecash;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseCoro;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseMashikd;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseSeedent;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseFloribi;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseACloud;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseKenedy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseXungus;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseJouikage;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LoosePeaa01;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseSri1;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseEseelk;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseDewbok;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseBax;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseVelox;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseDenkamari;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseThurthrom;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseQuibottle;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseLizareen;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseCoving;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseBernebth;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseBinglit;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseKarvinet;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseZafo;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseZingalero;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseHoppiel;
@@ -340,6 +366,32 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_GEORGE] = &gObjectEventGraphicsInfo_George,
     [OBJ_EVENT_GFX_GALAXY] = &gObjectEventGraphicsInfo_Galaxy,
     [OBJ_EVENT_GFX_IVETE] = &gObjectEventGraphicsInfo_Ivete,
+    [OBJ_EVENT_GFX_LOOSE_ORVALHINY] = &gObjectEventGraphicsInfo_LooseOrvalhiny,
+    [OBJ_EVENT_GFX_LOOSE_TALUCO] = &gObjectEventGraphicsInfo_LooseTaluco,
+    [OBJ_EVENT_GFX_LOOSE_UCAMUD] = &gObjectEventGraphicsInfo_LooseUcamud,
+    [OBJ_EVENT_GFX_LOOSE_GRECASH] = &gObjectEventGraphicsInfo_LooseGrecash,
+    [OBJ_EVENT_GFX_LOOSE_CORO] = &gObjectEventGraphicsInfo_LooseCoro,
+    [OBJ_EVENT_GFX_LOOSE_MASHIKD] = &gObjectEventGraphicsInfo_LooseMashikd,
+    [OBJ_EVENT_GFX_LOOSE_SEEDENT] = &gObjectEventGraphicsInfo_LooseSeedent,
+    [OBJ_EVENT_GFX_LOOSE_FLORIBI] = &gObjectEventGraphicsInfo_LooseFloribi,
+    [OBJ_EVENT_GFX_LOOSE_A_CLOUD] = &gObjectEventGraphicsInfo_LooseACloud,
+    [OBJ_EVENT_GFX_LOOSE_KENEDY] = &gObjectEventGraphicsInfo_LooseKenedy,
+    [OBJ_EVENT_GFX_LOOSE_XUNGUS] = &gObjectEventGraphicsInfo_LooseXungus,
+    [OBJ_EVENT_GFX_LOOSE_JOUIKAGE] = &gObjectEventGraphicsInfo_LooseJouikage,
+    [OBJ_EVENT_GFX_LOOSE_PEAA01] = &gObjectEventGraphicsInfo_LoosePeaa01,
+    [OBJ_EVENT_GFX_LOOSE_SRI1] = &gObjectEventGraphicsInfo_LooseSri1,
+    [OBJ_EVENT_GFX_LOOSE_ESEELK] = &gObjectEventGraphicsInfo_LooseEseelk,
+    [OBJ_EVENT_GFX_LOOSE_DEWBOK] = &gObjectEventGraphicsInfo_LooseDewbok,
+    [OBJ_EVENT_GFX_LOOSE_BAX] = &gObjectEventGraphicsInfo_LooseBax,
+    [OBJ_EVENT_GFX_LOOSE_VELOX] = &gObjectEventGraphicsInfo_LooseVelox,
+    [OBJ_EVENT_GFX_LOOSE_DENKAMARI] = &gObjectEventGraphicsInfo_LooseDenkamari,
+    [OBJ_EVENT_GFX_LOOSE_THURTHROM] = &gObjectEventGraphicsInfo_LooseThurthrom,
+    [OBJ_EVENT_GFX_LOOSE_QUIBOTTLE] = &gObjectEventGraphicsInfo_LooseQuibottle,
+    [OBJ_EVENT_GFX_LOOSE_LIZAREEN] = &gObjectEventGraphicsInfo_LooseLizareen,
+    [OBJ_EVENT_GFX_LOOSE_COVING] = &gObjectEventGraphicsInfo_LooseCoving,
+    [OBJ_EVENT_GFX_LOOSE_BERNEBTH] = &gObjectEventGraphicsInfo_LooseBernebth,
+    [OBJ_EVENT_GFX_LOOSE_BINGLIT] = &gObjectEventGraphicsInfo_LooseBinglit,
+    [OBJ_EVENT_GFX_LOOSE_KARVINET] = &gObjectEventGraphicsInfo_LooseKarvinet,
     [OBJ_EVENT_GFX_LOOSE_ZAFO] = &gObjectEventGraphicsInfo_LooseZafo,
     [OBJ_EVENT_GFX_LOOSE_ZINGALERO] = &gObjectEventGraphicsInfo_LooseZingalero,
     [OBJ_EVENT_GFX_LOOSE_HOPPIEL] = &gObjectEventGraphicsInfo_LooseHoppiel,

@@ -98,3 +98,8 @@ CogilysCity_Tower_Lobby_Text_Eliminated::
 	.string "Que pena, você foi eliminado. Mas o\n"
 	.string "dinheiro das vitórias é seu! Treine\l"
 	.string "e tente de novo.$"
+
+CogilysCity_Tower_Lobby_Text_LooseKenedy::
+	.string "KENEDY: Kekeke! Ele adora ver as\n"
+	.string "lutas da TORRE.$"
+

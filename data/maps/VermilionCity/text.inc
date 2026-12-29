@@ -129,3 +129,7 @@ VermilionCity_Text_Route2AideHasPackageForYou::
     .string "If you're in the ROUTE 2 area,\n"
     .string "please look for him.$"
 
+VermilionCity_Text_LooseBinglit::
+	.string "BINGLIT: Vrum, vrum! Ele está\n"
+	.string "pronto para uma corrida.$"
+

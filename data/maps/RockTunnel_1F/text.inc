@@ -81,3 +81,7 @@ RockTunnel_1F_Text_RouteSign::
     .string "ROCK TUNNEL\n"
     .string "CERULEAN CITY - LAVENDER TOWN$"
 
+RockTunnel_1F_Text_LooseDenkamari::
+	.string "DENKAMARI está batendo as asas.\n"
+	.string "Saem umas faíscas!$"
+

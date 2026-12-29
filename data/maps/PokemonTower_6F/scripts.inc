@@ -46,3 +46,14 @@ PokemonTower_6F_EventScript_Jennifer::
 	trainerbattle_single TRAINER_CHANNELER_JENNIFER, PokemonTower_6F_Text_JenniferIntro, PokemonTower_6F_Text_JenniferDefeat
 	msgbox PokemonTower_6F_Text_JenniferPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+PokemonTower_6F_EventScript_LooseKarvinet::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SMOOCHUM, CRY_MODE_NORMAL
+	msgbox PokemonTower_6F_Text_LooseKarvinet
+	waitmoncry
+	release
+	end
+

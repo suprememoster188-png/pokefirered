@@ -52,3 +52,7 @@ PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon::
     .string "A meteorite that fell on MT. MOON.\n"
     .string "It is thought to be a MOON STONE.$"
 
+PewterCity_Museum_2F_Text_LoosePeaa01::
+	.string "PEAA01: Bip... bip... Ele acha que\n"
+	.string "é uma peça do museu.$"
+

@@ -8,3 +8,14 @@ Route25_EventScript_SeaCottageSign::
 Route25_EventScript_Man::
 	msgbox Route25_Text_AreYouHereAlone, MSGBOX_NPC
 	end
+
+Route25_EventScript_LooseTaluco::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_CHARMANDER, CRY_MODE_NORMAL
+	msgbox Route25_Text_LooseTaluco
+	waitmoncry
+	release
+	end
+

@@ -281,3 +281,14 @@ CeladonCity_DepartmentStore_Roof_EventScript_ExitVendingMachine::
 	hidemoneybox
 	releaseall
 	end
+
+CeladonCity_DepartmentStore_Roof_EventScript_LooseACloud::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
+	msgbox CeladonCity_DepartmentStore_Roof_Text_LooseACloud
+	waitmoncry
+	release
+	end
+

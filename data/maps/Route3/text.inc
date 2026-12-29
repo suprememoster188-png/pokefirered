@@ -105,3 +105,8 @@ Route3_Text_RouteSign::
 Route3_Text_BilpopoSign::
 	.string "SUBIDA PARA O MONTE BILPOPO\n"
 	.string "Siga em frente!$"
+
+Route3_Text_LooseOrvalhiny::
+	.string "ORVALHINY está escutando o vento\n"
+	.string "com aquelas orelhonas.$"
+

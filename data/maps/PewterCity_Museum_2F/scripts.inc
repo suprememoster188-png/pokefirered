@@ -28,3 +28,14 @@ PewterCity_Museum_2F_EventScript_SpaceShuttle::
 PewterCity_Museum_2F_EventScript_MoonStone::
 	msgbox PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon, MSGBOX_SIGN
 	end
+
+PewterCity_Museum_2F_EventScript_LoosePeaa01::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MAGNEMITE, CRY_MODE_NORMAL
+	msgbox PewterCity_Museum_2F_Text_LoosePeaa01
+	waitmoncry
+	release
+	end
+

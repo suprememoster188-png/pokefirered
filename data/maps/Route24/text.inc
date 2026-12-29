@@ -98,3 +98,8 @@ Route24_Text_CaleDefeat::
 
 Route24_Text_CalePostBattle::
     .string "I did my best. I have no regrets!$"
+
+Route24_Text_LooseCoro::
+	.string "CORÓ: Coró, coró! Ele rola no chão\n"
+	.string "e fica de barriga para cima.$"
+

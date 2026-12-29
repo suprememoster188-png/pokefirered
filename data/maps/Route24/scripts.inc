@@ -95,3 +95,14 @@ Route24_Movement_RocketWalkBackToPos::
 Route24_Movement_WalkDown::
 	walk_down
 	step_end
+
+Route24_EventScript_LooseCoro::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_WEEDLE, CRY_MODE_NORMAL
+	msgbox Route24_Text_LooseCoro
+	waitmoncry
+	release
+	end
+

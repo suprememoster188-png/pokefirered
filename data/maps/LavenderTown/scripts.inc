@@ -45,3 +45,14 @@ LavenderTown_EventScript_VolunteerHouseSign::
 LavenderTown_EventScript_PokemonTowerSign::
 	msgbox LavenderTown_Text_PokemonTowerSign, MSGBOX_SIGN
 	end
+
+LavenderTown_EventScript_LooseCoving::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_JYNX, CRY_MODE_NORMAL
+	msgbox LavenderTown_Text_LooseCoving
+	waitmoncry
+	release
+	end
+

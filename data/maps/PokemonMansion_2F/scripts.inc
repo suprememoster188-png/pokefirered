@@ -28,3 +28,14 @@ PokemonMansion_2F_EventScript_Arnie::
 	trainerbattle_single TRAINER_BURGLAR_ARNIE, PokemonMansion_1F_Text_ArnieIntro, PokemonMansion_1F_Text_ArnieDefeat
 	msgbox PokemonMansion_1F_Text_ArniePostBattle, MSGBOX_AUTOCLOSE
 	end
+
+PokemonMansion_2F_EventScript_LooseQuibottle::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_KOFFING, CRY_MODE_NORMAL
+	msgbox PokemonMansion_2F_Text_LooseQuibottle
+	waitmoncry
+	release
+	end
+

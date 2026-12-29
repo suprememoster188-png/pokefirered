@@ -264,3 +264,14 @@ VermilionCity_EventScript_GymSign::
 VermilionCity_EventScript_HarborSign::
 	msgbox VermilionCity_Text_VermilionHarbor, MSGBOX_SIGN
 	end
+
+VermilionCity_EventScript_LooseBinglit::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_ELECTABUZZ, CRY_MODE_NORMAL
+	msgbox VermilionCity_Text_LooseBinglit
+	waitmoncry
+	release
+	end
+

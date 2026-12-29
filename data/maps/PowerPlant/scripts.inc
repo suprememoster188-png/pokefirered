@@ -119,3 +119,14 @@ PowerPlant_EventScript_FoughtElectrode2::
 	setflag FLAG_FOUGHT_POWER_PLANT_ELECTRODE_2
 	goto EventScript_RemoveStaticMon
 	end
+
+PowerPlant_EventScript_LooseSri1::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MAGNETON, CRY_MODE_NORMAL
+	msgbox PowerPlant_Text_LooseSri1
+	waitmoncry
+	release
+	end
+

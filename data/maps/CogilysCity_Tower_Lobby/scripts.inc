@@ -146,3 +146,13 @@ CogilysCity_Tower_Lobby_EventScript_Hiker::
 	msgbox CogilysCity_Tower_Lobby_Text_Hiker, MSGBOX_NPC
 	end
 
+CogilysCity_Tower_Lobby_EventScript_LooseKenedy::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_RAICHU, CRY_MODE_NORMAL
+	msgbox CogilysCity_Tower_Lobby_Text_LooseKenedy
+	waitmoncry
+	release
+	end
+

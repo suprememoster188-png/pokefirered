@@ -38,3 +38,7 @@ LavenderTown_Text_PokemonTowerSign::
     .string "POKéMON TOWER\n"
     .string "Becalm the Spirits of POKéMON$"
 
+LavenderTown_Text_LooseCoving::
+	.string "COVING: Crááá! Ele te olha como se\n"
+	.string "soubesse o seu futuro.$"
+

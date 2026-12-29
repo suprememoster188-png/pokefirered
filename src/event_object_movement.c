@@ -486,6 +486,32 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_LOOSE_KHEPRI                0x113D
 #define OBJ_EVENT_PAL_TAG_LOOSE_CAUDRAKE              0x113E
 #define OBJ_EVENT_PAL_TAG_LOOSE_FENDRIL               0x113F
+#define OBJ_EVENT_PAL_TAG_LOOSE_ORVALHINY             0x1140
+#define OBJ_EVENT_PAL_TAG_LOOSE_TALUCO                0x1141
+#define OBJ_EVENT_PAL_TAG_LOOSE_UCAMUD                0x1142
+#define OBJ_EVENT_PAL_TAG_LOOSE_GRECASH               0x1143
+#define OBJ_EVENT_PAL_TAG_LOOSE_CORO                  0x1144
+#define OBJ_EVENT_PAL_TAG_LOOSE_MASHIKD               0x1145
+#define OBJ_EVENT_PAL_TAG_LOOSE_SEEDENT               0x1146
+#define OBJ_EVENT_PAL_TAG_LOOSE_FLORIBI               0x1147
+#define OBJ_EVENT_PAL_TAG_LOOSE_A_CLOUD               0x1148
+#define OBJ_EVENT_PAL_TAG_LOOSE_KENEDY                0x1149
+#define OBJ_EVENT_PAL_TAG_LOOSE_XUNGUS                0x114A
+#define OBJ_EVENT_PAL_TAG_LOOSE_JOUIKAGE              0x114B
+#define OBJ_EVENT_PAL_TAG_LOOSE_PEAA01                0x114C
+#define OBJ_EVENT_PAL_TAG_LOOSE_SRI1                  0x114D
+#define OBJ_EVENT_PAL_TAG_LOOSE_ESEELK                0x114E
+#define OBJ_EVENT_PAL_TAG_LOOSE_DEWBOK                0x114F
+#define OBJ_EVENT_PAL_TAG_LOOSE_BAX                   0x1150
+#define OBJ_EVENT_PAL_TAG_LOOSE_VELOX                 0x1151
+#define OBJ_EVENT_PAL_TAG_LOOSE_DENKAMARI             0x1152
+#define OBJ_EVENT_PAL_TAG_LOOSE_THURTHROM             0x1153
+#define OBJ_EVENT_PAL_TAG_LOOSE_QUIBOTTLE             0x1154
+#define OBJ_EVENT_PAL_TAG_LOOSE_LIZAREEN              0x1155
+#define OBJ_EVENT_PAL_TAG_LOOSE_COVING                0x1156
+#define OBJ_EVENT_PAL_TAG_LOOSE_BERNEBTH              0x1157
+#define OBJ_EVENT_PAL_TAG_LOOSE_BINGLIT               0x1158
+#define OBJ_EVENT_PAL_TAG_LOOSE_KARVINET              0x1159
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -501,7 +527,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 // The four people borrow the slots of the reflections. The Pokémon use the two special slots.
 static bool8 HasGuestPalette(const struct ObjectEventGraphicsInfo *graphicsInfo)
 {
-    return graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_KIA && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_LOOSE_FENDRIL;
+    return graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_KIA && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_LOOSE_KARVINET;
 }
 
 static const struct SpritePalette sObjectEventSpritePalettes[] = {
@@ -539,6 +565,32 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_LooseKhepri,             OBJ_EVENT_PAL_TAG_LOOSE_KHEPRI},
     {gObjectEventPal_LooseCaudrake,           OBJ_EVENT_PAL_TAG_LOOSE_CAUDRAKE},
     {gObjectEventPal_LooseFendril,            OBJ_EVENT_PAL_TAG_LOOSE_FENDRIL},
+    {gObjectEventPal_LooseOrvalhiny,          OBJ_EVENT_PAL_TAG_LOOSE_ORVALHINY},
+    {gObjectEventPal_LooseTaluco,             OBJ_EVENT_PAL_TAG_LOOSE_TALUCO},
+    {gObjectEventPal_LooseUcamud,             OBJ_EVENT_PAL_TAG_LOOSE_UCAMUD},
+    {gObjectEventPal_LooseGrecash,            OBJ_EVENT_PAL_TAG_LOOSE_GRECASH},
+    {gObjectEventPal_LooseCoro,               OBJ_EVENT_PAL_TAG_LOOSE_CORO},
+    {gObjectEventPal_LooseMashikd,            OBJ_EVENT_PAL_TAG_LOOSE_MASHIKD},
+    {gObjectEventPal_LooseSeedent,            OBJ_EVENT_PAL_TAG_LOOSE_SEEDENT},
+    {gObjectEventPal_LooseFloribi,            OBJ_EVENT_PAL_TAG_LOOSE_FLORIBI},
+    {gObjectEventPal_LooseACloud,             OBJ_EVENT_PAL_TAG_LOOSE_A_CLOUD},
+    {gObjectEventPal_LooseKenedy,             OBJ_EVENT_PAL_TAG_LOOSE_KENEDY},
+    {gObjectEventPal_LooseXungus,             OBJ_EVENT_PAL_TAG_LOOSE_XUNGUS},
+    {gObjectEventPal_LooseJouikage,           OBJ_EVENT_PAL_TAG_LOOSE_JOUIKAGE},
+    {gObjectEventPal_LoosePeaa01,             OBJ_EVENT_PAL_TAG_LOOSE_PEAA01},
+    {gObjectEventPal_LooseSri1,               OBJ_EVENT_PAL_TAG_LOOSE_SRI1},
+    {gObjectEventPal_LooseEseelk,             OBJ_EVENT_PAL_TAG_LOOSE_ESEELK},
+    {gObjectEventPal_LooseDewbok,             OBJ_EVENT_PAL_TAG_LOOSE_DEWBOK},
+    {gObjectEventPal_LooseBax,                OBJ_EVENT_PAL_TAG_LOOSE_BAX},
+    {gObjectEventPal_LooseVelox,              OBJ_EVENT_PAL_TAG_LOOSE_VELOX},
+    {gObjectEventPal_LooseDenkamari,          OBJ_EVENT_PAL_TAG_LOOSE_DENKAMARI},
+    {gObjectEventPal_LooseThurthrom,          OBJ_EVENT_PAL_TAG_LOOSE_THURTHROM},
+    {gObjectEventPal_LooseQuibottle,          OBJ_EVENT_PAL_TAG_LOOSE_QUIBOTTLE},
+    {gObjectEventPal_LooseLizareen,           OBJ_EVENT_PAL_TAG_LOOSE_LIZAREEN},
+    {gObjectEventPal_LooseCoving,             OBJ_EVENT_PAL_TAG_LOOSE_COVING},
+    {gObjectEventPal_LooseBernebth,           OBJ_EVENT_PAL_TAG_LOOSE_BERNEBTH},
+    {gObjectEventPal_LooseBinglit,            OBJ_EVENT_PAL_TAG_LOOSE_BINGLIT},
+    {gObjectEventPal_LooseKarvinet,           OBJ_EVENT_PAL_TAG_LOOSE_KARVINET},
     {},
 };
 

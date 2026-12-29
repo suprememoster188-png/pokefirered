@@ -15,3 +15,14 @@ Route4_EventScript_MtMoonSign::
 Route4_EventScript_RouteSign::
 	msgbox Route4_Text_RouteSign, MSGBOX_SIGN
 	end
+
+Route4_EventScript_LooseThurthrom::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_EXEGGCUTE, CRY_MODE_NORMAL
+	msgbox Route4_Text_LooseThurthrom
+	waitmoncry
+	release
+	end
+

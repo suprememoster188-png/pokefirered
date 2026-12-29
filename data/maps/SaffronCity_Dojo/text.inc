@@ -100,3 +100,7 @@ SaffronCity_Dojo_Text_GoesAroundComesAround::
 SaffronCity_Dojo_Text_FightingDojo::
     .string "FIGHTING DOJO$"
 
+SaffronCity_Dojo_Text_LooseJouikage::
+	.string "JOUIKAGE: Uh-uh-ah! Ele está\n"
+	.string "copiando os golpes dos lutadores.$"
+

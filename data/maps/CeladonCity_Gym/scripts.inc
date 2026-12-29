@@ -82,3 +82,14 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox CeladonCity_Gym_Text_GymStatuePlayerWon
 	releaseall
 	end
+
+CeladonCity_Gym_EventScript_LooseFloribi::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_SPEAROW, CRY_MODE_NORMAL
+	msgbox CeladonCity_Gym_Text_LooseFloribi
+	waitmoncry
+	release
+	end
+
