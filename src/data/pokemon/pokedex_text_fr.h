@@ -615,9 +615,9 @@ const u8 gDewgongPokedexText[] = _(
 const u8 gDewgongPokedexTextUnused[] = _("");
 
 const u8 gGrimerPokedexText[] = _(
-    "Sludge exposed to X rays from the moon\n"
-    "transformed into GRIMER. It loves feeding\n"
-    "on filthy things.");
+    "O veneno roxo escorre pelo seu corpo o\n"
+    "tempo todo. Uma lambida dele já deixa\n"
+    "a pele dormente por horas.");
 
 const u8 gGrimerPokedexTextUnused[] = _("");
 

@@ -25,7 +25,8 @@ const u16 gMonIconPalettes[][16] = {
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_1.gbapal"),
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_2.gbapal"),
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_3.gbapal"), // Colors of the new Pokémon
-    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_4.gbapal") // Dark fur, crimson and gold
+    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_4.gbapal"), // Dark fur, crimson and gold
+    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_5.gbapal") // Steel blue, purple slime, pink and green
 };
 
 const u8 *const gMonIconTable[] = {
@@ -560,7 +561,7 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_DODRIO]      = 2,
     [SPECIES_SEEL]        = 0,
     [SPECIES_DEWGONG]     = 0,
-    [SPECIES_GRIMER]      = 2,
+    [SPECIES_GRIMER]      = 5,
     [SPECIES_MUK]         = 2,
     [SPECIES_SHELLDER]    = 2,
     [SPECIES_CLOYSTER]    = 2,
@@ -920,7 +921,6 @@ const struct SpritePalette gMonIconPaletteTable[] = {
     { gMonIconPalettes[2], POKE_ICON_BASE_PAL_TAG + 2 },
     { gMonIconPalettes[3], POKE_ICON_BASE_PAL_TAG + 3 },
     { gMonIconPalettes[4], POKE_ICON_BASE_PAL_TAG + 4 },
-    // The last one points outside the array, but is never used.
     { gMonIconPalettes[5], POKE_ICON_BASE_PAL_TAG + 5 }
 };
 

@@ -1146,13 +1146,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GRIMER] =
     {
-        .categoryName = _("SLUDGE"),
-        .height = 9,
-        .weight = 300,
+        .categoryName = _("LAGARTO"),
+        .height = 7,
+        .weight = 125,
         .description = gGrimerPokedexText,
         .unusedDescription = gGrimerPokedexTextUnused,
-        .pokemonScale = 258,
-        .pokemonOffset = 8,
+        .pokemonScale = 420,
+        .pokemonOffset = 9,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
