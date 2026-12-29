@@ -1041,8 +1041,8 @@
               },
               {
                 "min_level": 44,
-                "max_level": 44,
-                "species": "SPECIES_MAROWAK"
+                "max_level": 46,
+                "species": "SPECIES_EXPLOUD"
               },
               {
                 "min_level": 44,
@@ -1109,9 +1109,9 @@
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 46,
+                "min_level": 44,
                 "max_level": 46,
-                "species": "SPECIES_MAROWAK"
+                "species": "SPECIES_EXPLOUD"
               },
               {
                 "min_level": 46,
@@ -1179,8 +1179,8 @@
               },
               {
                 "min_level": 44,
-                "max_level": 44,
-                "species": "SPECIES_MAROWAK"
+                "max_level": 46,
+                "species": "SPECIES_EXPLOUD"
               },
               {
                 "min_level": 44,
@@ -1385,9 +1385,9 @@
                 "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GROWLITHE"
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_ARCANINE"
               },
               {
                 "min_level": 26,
@@ -1454,9 +1454,9 @@
                 "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GROWLITHE"
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_ARCANINE"
               },
               {
                 "min_level": 26,
@@ -2601,9 +2601,9 @@
                 "species": "SPECIES_MANKEY"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_MACHOP"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_LOUDRED"
               },
               {
                 "min_level": 16,
@@ -2665,9 +2665,9 @@
                 "species": "SPECIES_MACHOP"
               },
               {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_MANKEY"
+                "min_level": 20,
+                "max_level": 21,
+                "species": "SPECIES_LOUDRED"
               },
               {
                 "min_level": 13,
@@ -3679,8 +3679,8 @@
               },
               {
                 "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_SPEAROW"
+                "max_level": 34,
+                "species": "SPECIES_COMBUSKEN"
               },
               {
                 "min_level": 35,
@@ -3709,8 +3709,8 @@
               },
               {
                 "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_RAPIDASH"
+                "max_level": 41,
+                "species": "SPECIES_TYPHLOSION"
               },
               {
                 "min_level": 30,
@@ -6258,9 +6258,9 @@
                 "species": "SPECIES_MEOWTH"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_SPEAROW"
+                "min_level": 31,
+                "max_level": 33,
+                "species": "SPECIES_COMBUSKEN"
               },
               {
                 "min_level": 30,
