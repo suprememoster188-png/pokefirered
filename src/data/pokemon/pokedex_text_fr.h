@@ -741,9 +741,9 @@ const u8 gMarowakPokedexText[] = _(
 const u8 gMarowakPokedexTextUnused[] = _("");
 
 const u8 gHitmonleePokedexText[] = _(
-    "The legs freely contract and stretch.\n"
-    "The stretchy legs allow it to hit a\n"
-    "distant foe with a rising kick.");
+    "Um coelho que treina dia e noite. Usa as\n"
+    "orelhas pra sentir o golpe chegando e\n"
+    "responde com um chute que quebra pedra.");
 
 const u8 gHitmonleePokedexTextUnused[] = _("");
 

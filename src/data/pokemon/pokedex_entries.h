@@ -1380,12 +1380,12 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HITMONLEE] =
     {
-        .categoryName = _("KICKING"),
+        .categoryName = _("GUERREIRO"),
         .height = 15,
         .weight = 498,
         .description = gHitmonleePokedexText,
         .unusedDescription = gHitmonleePokedexTextUnused,
-        .pokemonScale = 256,
+        .pokemonScale = 275,
         .pokemonOffset = 0,
         .trainerScale = 273,
         .trainerOffset = -2,

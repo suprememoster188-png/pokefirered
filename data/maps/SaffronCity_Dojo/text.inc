@@ -73,8 +73,8 @@ SaffronCity_Dojo_Text_HitoshiPostBattle::
     .string "train here.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
-    .string "You want the hard-kicking\n"
-    .string "HITMONLEE?$"
+    .string "You want the warrior rabbit\n"
+    .string "BURROWBIT?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
     .string "{PLAYER} received the {STR_VAR_1}\n"
