@@ -2043,13 +2043,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TYPHLOSION] =
     {
-        .categoryName = _("VOLCANO"),
+        .categoryName = _("MÚSICO"),
         .height = 17,
-        .weight = 795,
+        .weight = 520,
         .description = gTyphlosionPokedexText,
         .unusedDescription = gTyphlosionPokedexTextUnused,
-        .pokemonScale = 284,
-        .pokemonOffset = -1,
+        .pokemonScale = 290,
+        .pokemonOffset = 1,
         .trainerScale = 287,
         .trainerOffset = 0,
     },

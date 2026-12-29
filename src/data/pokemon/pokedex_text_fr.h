@@ -1103,9 +1103,9 @@ const u8 gQuilavaPokedexText[] = _(
 const u8 gQuilavaPokedexTextUnused[] = _("");
 
 const u8 gTyphlosionPokedexText[] = _(
-    "It has a secret, devastating move. It\n"
-    "rubs its blazing fur together to cause\n"
-    "huge explosions.");
+    "Toca o próprio rabo como se fosse um\n"
+    "instrumento. As notas em chamas mexem\n"
+    "com a mente de quem escuta.");
 
 const u8 gTyphlosionPokedexTextUnused[] = _("");
 

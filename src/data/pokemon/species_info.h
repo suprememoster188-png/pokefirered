@@ -4567,7 +4567,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .baseSpeed = 100,
         .baseSpAttack = 109,
         .baseSpDefense = 85,
-        .types = {TYPE_FIRE, TYPE_FIRE},
+        .types = {TYPE_FIRE, TYPE_PSYCHIC},
         .catchRate = 45,
         .expYield = 209,
         .evYield_HP = 0,
@@ -4585,7 +4585,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_FIELD, EGG_GROUP_FIELD},
         .abilities = {ABILITY_BLAZE, ABILITY_NONE},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_YELLOW,
+        .bodyColor = BODY_COLOR_RED,
         .noFlip = FALSE,
     },
     [SPECIES_TOTODILE] =
