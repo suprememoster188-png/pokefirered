@@ -426,9 +426,9 @@ const u8 gPoliwagPokedexText[] = _(
 const u8 gPoliwagPokedexTextUnused[] = _("");
 
 const u8 gPoliwhirlPokedexText[] = _(
-    "Its two legs are well developed.\n"
-    "Even though it can live on the ground,\n"
-    "it prefers living in water.");
+    "A barba dele é feita de espuma do mar.\n"
+    "Quando fica bravo, gira o corpo e usa\n"
+    "os espinhos da concha como serra.");
 
 const u8 gPoliwhirlPokedexTextUnused[] = _("");
 
@@ -447,9 +447,9 @@ const u8 gAbraPokedexText[] = _(
 const u8 gAbraPokedexTextUnused[] = _("");
 
 const u8 gKadabraPokedexText[] = _(
-    "It happened one morning - a boy with\n"
-    "extrasensory powers awoke in bed\n"
-    "transformed into KADABRA.");
+    "Fecha as pétalas para meditar o dia\n"
+    "todo. À noite, a flor brilha e mostra o\n"
+    "caminho para quem se perdeu.");
 
 const u8 gKadabraPokedexTextUnused[] = _("");
 

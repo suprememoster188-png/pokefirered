@@ -21,7 +21,7 @@ CeladonCity_Text_BlewItAllAtSlots::
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
     .string "This is my trusted pal, POLIWRATH.\p"
-    .string "It evolved from a POLIWHIRL when\n"
+    .string "It evolved from a BARBAFOL when\n"
     .string "I used a WATER STONE.$"
 
 CeladonCity_Text_Poliwrath::

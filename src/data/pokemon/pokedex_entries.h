@@ -795,13 +795,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_POLIWHIRL] =
     {
-        .categoryName = _("TADPOLE"),
-        .height = 10,
-        .weight = 200,
+        .categoryName = _("MERGULHO"),
+        .height = 12,
+        .weight = 480,
         .description = gPoliwhirlPokedexText,
         .unusedDescription = gPoliwhirlPokedexTextUnused,
-        .pokemonScale = 288,
-        .pokemonOffset = 10,
+        .pokemonScale = 310,
+        .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
@@ -834,13 +834,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KADABRA] =
     {
-        .categoryName = _("PSI"),
-        .height = 13,
-        .weight = 565,
+        .categoryName = _("LÓTUS"),
+        .height = 9,
+        .weight = 210,
         .description = gKadabraPokedexText,
         .unusedDescription = gKadabraPokedexTextUnused,
-        .pokemonScale = 272,
-        .pokemonOffset = 2,
+        .pokemonScale = 360,
+        .pokemonOffset = 9,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
