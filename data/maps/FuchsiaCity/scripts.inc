@@ -13,7 +13,7 @@ FuchsiaCity_EventScript_SetOmanyteGfx::
 	return
 
 FuchsiaCity_EventScript_SetKabutoGfx::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_KABUTO
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LOOSE_BUGMITE
 	return
 
 FuchsiaCity_EventScript_LittleBoy::

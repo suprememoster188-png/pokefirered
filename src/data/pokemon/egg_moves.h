@@ -464,8 +464,8 @@ const u16 gEggMoves[] = {
               MOVE_SPIKES),
 
     egg_moves(KABUTO,
-              MOVE_BUBBLE_BEAM,
-              MOVE_AURORA_BEAM,
+              MOVE_SCREECH,
+              MOVE_SIGNAL_BEAM,
               MOVE_RAPID_SPIN,
               MOVE_DIG,
               MOVE_FLAIL,

@@ -82,6 +82,6 @@ PewterCity_Museum_1F_Text_AerodactylFossil::
     .string "A primitive and rare POKéMON.$"
 
 PewterCity_Museum_1F_Text_KabutopsFossil::
-    .string "KABUTOPS Fossil\n"
+    .string "ARTHROLUGG Fossil\n"
     .string "A primitive and rare POKéMON.$"
 

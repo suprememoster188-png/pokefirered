@@ -72,7 +72,7 @@ FuchsiaCity_Text_OmanyteSign::
     .string "regenerated from a fossil.$"
 
 FuchsiaCity_Text_KabutoSign::
-    .string "Name: KABUTO\n"
+    .string "Name: BUGMITE\n"
     .string "An extremely rare POKéMON that was\l"
     .string "regenerated from a fossil.$"
 

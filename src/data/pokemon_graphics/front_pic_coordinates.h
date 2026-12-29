@@ -702,13 +702,13 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_KABUTO] =
     {
-        .size = MON_COORDS_SIZE(40, 32),
-        .y_offset = 20,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_KABUTOPS] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 3,
+        .y_offset = 1,
     },
     [SPECIES_AERODACTYL] =
     {

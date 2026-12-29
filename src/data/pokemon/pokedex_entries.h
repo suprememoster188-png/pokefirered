@@ -1822,26 +1822,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KABUTO] =
     {
-        .categoryName = _("SHELLFISH"),
+        .categoryName = _("ÁCARO"),
         .height = 5,
         .weight = 115,
         .description = gKabutoPokedexText,
         .unusedDescription = gKabutoPokedexTextUnused,
-        .pokemonScale = 438,
-        .pokemonOffset = 21,
+        .pokemonScale = 440,
+        .pokemonOffset = 13,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_KABUTOPS] =
     {
-        .categoryName = _("SHELLFISH"),
-        .height = 13,
-        .weight = 405,
+        .categoryName = _("CARAPAÇA"),
+        .height = 16,
+        .weight = 980,
         .description = gKabutopsPokedexText,
         .unusedDescription = gKabutopsPokedexTextUnused,
-        .pokemonScale = 271,
-        .pokemonOffset = 1,
+        .pokemonScale = 290,
+        .pokemonOffset = 2,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

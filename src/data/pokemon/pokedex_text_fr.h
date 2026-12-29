@@ -979,16 +979,16 @@ const u8 gOmastarPokedexText[] = _(
 const u8 gOmastarPokedexTextUnused[] = _("");
 
 const u8 gKabutoPokedexText[] = _(
-    "This POKéMON was regenerated from the\n"
-    "fossil of an ancient creature. It protects\n"
-    "itself with a hard shell.");
+    "Voltou à vida a partir de um fóssil.\n"
+    "Quando se assusta, levanta a crista\n"
+    "vermelha para parecer bem maior.");
 
 const u8 gKabutoPokedexTextUnused[] = _("");
 
 const u8 gKabutopsPokedexText[] = _(
-    "It swims freely through water. It catches\n"
-    "prey with its scythe-like arms and drains\n"
-    "the victim's fluids.");
+    "Cava túneis enormes com as duas garras.\n"
+    "A sua carapaça é tão dura que nem uma\n"
+    "avalanche consegue machucar.");
 
 const u8 gKabutopsPokedexTextUnused[] = _("");
 
