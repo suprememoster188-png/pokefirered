@@ -1653,7 +1653,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PINSIR] =
     {
-        .categoryName = _("STAG BEETLE"),
+        .categoryName = _("BESOURO"),
         .height = 15,
         .weight = 550,
         .description = gPinsirPokedexText,

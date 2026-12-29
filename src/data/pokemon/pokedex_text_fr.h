@@ -888,9 +888,9 @@ const u8 gMagmarPokedexText[] = _(
 const u8 gMagmarPokedexTextUnused[] = _("");
 
 const u8 gPinsirPokedexText[] = _(
-    "Its two long pincer horns are powerful.\n"
-    "Once they grip an enemy, they won't\n"
-    "release until the foe is torn.");
+    "Seu chifre enorme corta pedra como se\n"
+    "fosse papel. Dizem que ele empurra o\n"
+    "sol pelo céu toda manhã.");
 
 const u8 gPinsirPokedexTextUnused[] = _("");
 

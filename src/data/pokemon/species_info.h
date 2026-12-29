@@ -3713,9 +3713,9 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .friendship = 70,
         .growthRate = GROWTH_SLOW,
         .eggGroups = {EGG_GROUP_BUG, EGG_GROUP_BUG},
-        .abilities = {ABILITY_HYPER_CUTTER, ABILITY_NONE},
+        .abilities = {ABILITY_HYPER_CUTTER, ABILITY_SWARM},
         .safariZoneFleeRate = 125,
-        .bodyColor = BODY_COLOR_BROWN,
+        .bodyColor = BODY_COLOR_BLUE,
         .noFlip = FALSE,
     },
     [SPECIES_TAUROS] =
