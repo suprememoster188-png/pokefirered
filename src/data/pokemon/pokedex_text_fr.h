@@ -622,9 +622,9 @@ const u8 gGrimerPokedexText[] = _(
 const u8 gGrimerPokedexTextUnused[] = _("");
 
 const u8 gMukPokedexText[] = _(
-    "It is usually undetectable because it\n"
-    "blends in with the ground. Touching it can\n"
-    "cause terrible poisoning.");
+    "Seu veneno ficou tão forte que os ossos\n"
+    "cresceram por fora como uma armadura.\n"
+    "O golpe da cauda derruba uma árvore.");
 
 const u8 gMukPokedexTextUnused[] = _("");
 

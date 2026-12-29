@@ -26,7 +26,7 @@ const u16 gMonIconPalettes[][16] = {
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_2.gbapal"),
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_3.gbapal"), // Colors of the new Pokémon
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_4.gbapal"), // Dark fur, crimson and gold
-    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_5.gbapal") // Steel blue, purple slime, pink and green
+    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_5.gbapal") // Steel blue, purple slime, pink and bone
 };
 
 const u8 *const gMonIconTable[] = {
@@ -562,7 +562,7 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_SEEL]        = 0,
     [SPECIES_DEWGONG]     = 0,
     [SPECIES_GRIMER]      = 5,
-    [SPECIES_MUK]         = 2,
+    [SPECIES_MUK]         = 5,
     [SPECIES_SHELLDER]    = 2,
     [SPECIES_CLOYSTER]    = 2,
     [SPECIES_GASTLY]      = 1,

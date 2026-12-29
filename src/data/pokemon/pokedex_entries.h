@@ -1159,15 +1159,15 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MUK] =
     {
-        .categoryName = _("SLUDGE"),
-        .height = 12,
-        .weight = 300,
+        .categoryName = _("LAGARTO"),
+        .height = 19,
+        .weight = 980,
         .description = gMukPokedexText,
         .unusedDescription = gMukPokedexTextUnused,
-        .pokemonScale = 288,
-        .pokemonOffset = 7,
-        .trainerScale = 288,
-        .trainerOffset = -1,
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 302,
+        .trainerOffset = 3,
     },
 
     [NATIONAL_DEX_SHELLDER] =
