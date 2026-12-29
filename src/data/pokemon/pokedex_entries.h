@@ -4552,13 +4552,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MILOTIC] =
     {
-        .categoryName = _("TENDER"),
+        .categoryName = _("SERPENTE"),
         .height = 62,
         .weight = 1620,
         .description = gMiloticPokedexText,
         .unusedDescription = gMiloticPokedexTextUnused,
-        .pokemonScale = 282,
-        .pokemonOffset = -1,
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
         .trainerScale = 382,
         .trainerOffset = 7,
     },

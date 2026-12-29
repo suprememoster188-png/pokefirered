@@ -8855,7 +8855,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .baseSpeed = 81,
         .baseSpAttack = 100,
         .baseSpDefense = 125,
-        .types = {TYPE_WATER, TYPE_WATER},
+        .types = {TYPE_WATER, TYPE_DRAGON},
         .catchRate = 60,
         .expYield = 213,
         .evYield_HP = 0,
@@ -8873,7 +8873,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_WATER_1, EGG_GROUP_DRAGON},
         .abilities = {ABILITY_MARVEL_SCALE, ABILITY_NONE},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_PINK,
+        .bodyColor = BODY_COLOR_BLUE,
         .noFlip = FALSE,
     },
     [SPECIES_CARVANHA] =

@@ -2461,9 +2461,9 @@ const u8 gFeebasPokedexText[] = _(
 const u8 gFeebasPokedexTextUnused[] = _("");
 
 const u8 gMiloticPokedexText[] = _(
-    "MILOTIC is breathtakingly beautiful.\n"
-    "Those that see it are said to forget their\n"
-    "combative spirits.");
+    "Quando mergulha, o seu corpo enorme\n"
+    "levanta ondas gigantes. Os marinheiros\n"
+    "dizem que ela é a dona do mar.");
 
 const u8 gMiloticPokedexTextUnused[] = _("");
 
