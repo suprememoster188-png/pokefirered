@@ -2062,9 +2062,9 @@ const u8 gShedinjaPokedexText[] = _(
 const u8 gShedinjaPokedexTextUnused[] = _("");
 
 const u8 gWhismurPokedexText[] = _(
-    "It usually murmurs, but starts crying\n"
-    "loudly if it senses danger. It stops when\n"
-    "its ear covers are shut.");
+    "Pula de pedra em pedra sem medo de\n"
+    "cair. Dá cabeçada em tudo que vê, só\n"
+    "para testar a força do chifre.");
 
 const u8 gWhismurPokedexTextUnused[] = _("");
 

@@ -3811,13 +3811,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WHISMUR] =
     {
-        .categoryName = _("WHISPER"),
+        .categoryName = _("CABRITO"),
         .height = 6,
         .weight = 163,
         .description = gWhismurPokedexText,
         .unusedDescription = gWhismurPokedexTextUnused,
-        .pokemonScale = 373,
-        .pokemonOffset = 16,
+        .pokemonScale = 560,
+        .pokemonOffset = 14,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
