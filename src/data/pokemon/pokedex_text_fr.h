@@ -2069,9 +2069,9 @@ const u8 gWhismurPokedexText[] = _(
 const u8 gWhismurPokedexTextUnused[] = _("");
 
 const u8 gLoudredPokedexText[] = _(
-    "When it stamps its feet and bellows, it\n"
-    "generates ultrasonic waves that can blow\n"
-    "apart a house.");
+    "Aprendeu a andar em pé para usar as\n"
+    "garras. Sai só de noite e encara o\n"
+    "inimigo sem piscar o olho.");
 
 const u8 gLoudredPokedexTextUnused[] = _("");
 

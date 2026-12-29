@@ -3824,13 +3824,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LOUDRED] =
     {
-        .categoryName = _("BIG VOICE"),
+        .categoryName = _("BODE"),
         .height = 10,
         .weight = 405,
         .description = gLoudredPokedexText,
         .unusedDescription = gLoudredPokedexTextUnused,
-        .pokemonScale = 356,
-        .pokemonOffset = 8,
+        .pokemonScale = 360,
+        .pokemonOffset = 6,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

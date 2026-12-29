@@ -10073,7 +10073,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .baseSpeed = 48,
         .baseSpAttack = 71,
         .baseSpDefense = 43,
-        .types = {TYPE_NORMAL, TYPE_NORMAL},
+        .types = {TYPE_DARK, TYPE_DARK},
         .catchRate = 120,
         .expYield = 126,
         .evYield_HP = 2,
@@ -10091,7 +10091,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggGroups = {EGG_GROUP_MONSTER, EGG_GROUP_FIELD},
         .abilities = {ABILITY_SOUNDPROOF, ABILITY_NONE},
         .safariZoneFleeRate = 0,
-        .bodyColor = BODY_COLOR_BLUE,
+        .bodyColor = BODY_COLOR_GREEN,
         .noFlip = FALSE,
     },
     [SPECIES_EXPLOUD] =

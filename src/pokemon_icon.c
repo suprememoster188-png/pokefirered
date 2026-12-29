@@ -23,7 +23,8 @@ static void DestroyMonIconInternal(struct Sprite *sprite);
 const u16 gMonIconPalettes[][16] = {
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_0.gbapal"),
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_1.gbapal"),
-    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_2.gbapal")
+    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_2.gbapal"),
+    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_3.gbapal") // Colors of the new Pokémon
 };
 
 const u8 *const gMonIconTable[] = {
@@ -840,8 +841,8 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_GULPIN]      = 1,
     [SPECIES_SWALOT]      = 2,
     [SPECIES_TROPIUS]     = 1,
-    [SPECIES_WHISMUR]     = 0,
-    [SPECIES_LOUDRED]     = 2,
+    [SPECIES_WHISMUR]     = 3,
+    [SPECIES_LOUDRED]     = 3,
     [SPECIES_EXPLOUD]     = 2,
     [SPECIES_CLAMPERL]    = 0,
     [SPECIES_HUNTAIL]     = 0,
@@ -916,7 +917,7 @@ const struct SpritePalette gMonIconPaletteTable[] = {
     { gMonIconPalettes[0], POKE_ICON_BASE_PAL_TAG + 0 },
     { gMonIconPalettes[1], POKE_ICON_BASE_PAL_TAG + 1 },
     { gMonIconPalettes[2], POKE_ICON_BASE_PAL_TAG + 2 },
-    // The following three point outside the gMonIconPalettes array
+    // The following two point outside the gMonIconPalettes array
     // and are therefore invalid. Fortunately, they are never used.
     { gMonIconPalettes[3], POKE_ICON_BASE_PAL_TAG + 3 },
     { gMonIconPalettes[4], POKE_ICON_BASE_PAL_TAG + 4 },
