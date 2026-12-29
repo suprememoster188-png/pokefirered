@@ -25,7 +25,7 @@ const u16 gMonIconPalettes[][16] = {
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_1.gbapal"),
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_2.gbapal"),
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_3.gbapal"), // Colors of the new Pokémon
-    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_4.gbapal"), // Dark fur, crimson, gold and vivid purple
+    INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_4.gbapal"), // Dark fur, crimson, gold, vivid purple and cyan
     INCBIN_U16("graphics/pokemon/icon_palettes/icon_palette_5.gbapal") // Steel blue, teal, purple slime, bone and orange
 };
 
@@ -801,7 +801,7 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_LUVDISC]     = 0,
     [SPECIES_CORPHISH]    = 0,
     [SPECIES_CRAWDAUNT]   = 0,
-    [SPECIES_FEEBAS]      = 2,
+    [SPECIES_FEEBAS]      = 4,
     [SPECIES_MILOTIC]     = 0,
     [SPECIES_CARVANHA]    = 0,
     [SPECIES_SHARPEDO]    = 0,

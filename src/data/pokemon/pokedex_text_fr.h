@@ -2454,9 +2454,9 @@ const u8 gArmaldoPokedexText[] = _(
 const u8 gArmaldoPokedexTextUnused[] = _("");
 
 const u8 gFeebasPokedexText[] = _(
-    "Ridiculed for its shabby appearance,\n"
-    "it is ignored by researchers. It lives in\n"
-    "ponds choked with weeds.");
+    "Filhote de dragão que nasceu na água.\n"
+    "Nada como uma baleia e salta das ondas\n"
+    "batendo as asas para tentar voar.");
 
 const u8 gFeebasPokedexTextUnused[] = _("");
 

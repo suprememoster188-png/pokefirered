@@ -1555,7 +1555,7 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 25,
@@ -1593,9 +1593,9 @@
                 "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 5,
-                "max_level": 15,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 10,
+                "max_level": 20,
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 5,
@@ -1709,7 +1709,7 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 25,
@@ -1747,9 +1747,9 @@
                 "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 5,
-                "max_level": 15,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 10,
+                "max_level": 20,
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 5,
@@ -1863,7 +1863,7 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 25,
@@ -1901,9 +1901,9 @@
                 "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 5,
-                "max_level": 15,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 10,
+                "max_level": 20,
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 5,
@@ -2017,7 +2017,7 @@
               {
                 "min_level": 20,
                 "max_level": 25,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 25,
@@ -2055,9 +2055,9 @@
                 "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 5,
-                "max_level": 15,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 10,
+                "max_level": 20,
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 5,

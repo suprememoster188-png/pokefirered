@@ -1642,8 +1642,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_FEEBAS] =
     {
-        .size = MON_COORDS_SIZE(32, 48),
-        .y_offset = 13,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_MILOTIC] =
     {

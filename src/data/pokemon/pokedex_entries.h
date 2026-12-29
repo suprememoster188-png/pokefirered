@@ -4539,13 +4539,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FEEBAS] =
     {
-        .categoryName = _("FISH"),
-        .height = 6,
-        .weight = 74,
+        .categoryName = _("BALEIA"),
+        .height = 9,
+        .weight = 180,
         .description = gFeebasPokedexText,
         .unusedDescription = gFeebasPokedexTextUnused,
-        .pokemonScale = 423,
-        .pokemonOffset = 3,
+        .pokemonScale = 380,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
