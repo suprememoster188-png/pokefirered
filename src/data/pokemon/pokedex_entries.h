@@ -782,13 +782,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_POLIWAG] =
     {
-        .categoryName = _("TADPOLE"),
+        .categoryName = _("MERGULHO"),
         .height = 6,
         .weight = 124,
         .description = gPoliwagPokedexText,
         .unusedDescription = gPoliwagPokedexTextUnused,
-        .pokemonScale = 353,
-        .pokemonOffset = 17,
+        .pokemonScale = 400,
+        .pokemonOffset = 11,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
@@ -821,13 +821,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ABRA] =
     {
-        .categoryName = _("PSI"),
-        .height = 9,
-        .weight = 195,
+        .categoryName = _("LÓTUS"),
+        .height = 5,
+        .weight = 95,
         .description = gAbraPokedexText,
         .unusedDescription = gAbraPokedexTextUnused,
-        .pokemonScale = 374,
-        .pokemonOffset = 14,
+        .pokemonScale = 440,
+        .pokemonOffset = 13,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

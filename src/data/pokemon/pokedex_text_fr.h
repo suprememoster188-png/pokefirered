@@ -419,9 +419,9 @@ const u8 gArcaninePokedexText[] = _(
 const u8 gArcaninePokedexTextUnused[] = _("");
 
 const u8 gPoliwagPokedexText[] = _(
-    "Its slick black skin is thin and damp.\n"
-    "A part of its internal organs can be seen\n"
-    "through the skin as a spiral pattern.");
+    "A bolha na cabeça guarda água fresca e\n"
+    "deixa ele passear fora do rio. A concha\n"
+    "com espinhos protege as suas costas.");
 
 const u8 gPoliwagPokedexTextUnused[] = _("");
 
@@ -440,9 +440,9 @@ const u8 gPoliwrathPokedexText[] = _(
 const u8 gPoliwrathPokedexTextUnused[] = _("");
 
 const u8 gAbraPokedexText[] = _(
-    "It sleeps for 18 hours a day. It uses a\n"
-    "variety of extrasensory powers even\n"
-    "while asleep.");
+    "A flor de lótus se abre quando ele está\n"
+    "feliz. O perfume acalma quem está perto\n"
+    "e deixa ele ler os pensamentos.");
 
 const u8 gAbraPokedexTextUnused[] = _("");
 

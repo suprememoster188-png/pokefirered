@@ -292,7 +292,7 @@ OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
     .string "BILL is a POKéMANIAC, so he loves\n"
     .string "every kind.\p"
     .string "Apparently, the first one he caught\n"
-    .string "was an ABRA.$"
+    .string "was a HOPPIP.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsHometownInGoldenrod::
     .string "By the way, {PLAYER}, you're from\n"

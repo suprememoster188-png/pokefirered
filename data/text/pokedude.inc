@@ -54,7 +54,7 @@ Pokedude_Text_GrassEffectiveAgainstWater::
 	.string "Uh-oh, this is not good!\p"
 	.string "The ABSORB attack you just saw\n"
 	.string "is a GRASS-type move.\p"
-	.string "POLIWAG is a WATER-type POKéMON.\p"
+	.string "ESCAFOL is a WATER-type POKéMON.\p"
 	.string "So, ABSORB becomes super\n"
 	.string "effective, doubling the damage.$"
 

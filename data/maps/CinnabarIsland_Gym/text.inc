@@ -167,7 +167,7 @@ CinnabarIsland_Gym_Text_QuizQuestion2::
     .string "LEAGUE BADGES?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion3::
-    .string "POLIWAG evolves three times?$"
+    .string "ESCAFOL evolves three times?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion4::
     .string "Are electric moves effective\n"
