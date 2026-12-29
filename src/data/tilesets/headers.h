@@ -789,3 +789,14 @@ const struct Tileset gTileset_BilpopoGeneral =
     .metatileAttributes = gMetatileAttributes_BilpopoGeneral,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_BilpopoCell =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_BilpopoCell,
+    .palettes = gTilesetPalettes_BilpopoCell,
+    .metatiles = gMetatiles_BilpopoCell,
+    .metatileAttributes = gMetatileAttributes_BilpopoCell,
+    .callback = NULL,
+};

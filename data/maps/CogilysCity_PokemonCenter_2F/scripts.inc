@@ -273,3 +273,66 @@ CogilysCity_PokemonCenter_2F_EventScript_Boy::
 	msgbox CogilysCity_PokemonCenter_2F_Text_Boy, MSGBOX_NPC
 	end
 
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy::
+	lock
+	faceplayer
+	goto_if_set FLAG_TEMP_2, CogilysCity_PokemonCenter_2F_EventScript_GalaxyMore
+	setflag FLAG_TEMP_2
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_GalaxyMore::
+	random 8
+	switch VAR_RESULT
+	case 0, CogilysCity_PokemonCenter_2F_EventScript_Galaxy1
+	case 1, CogilysCity_PokemonCenter_2F_EventScript_Galaxy2
+	case 2, CogilysCity_PokemonCenter_2F_EventScript_Galaxy3
+	case 3, CogilysCity_PokemonCenter_2F_EventScript_Galaxy4
+	case 4, CogilysCity_PokemonCenter_2F_EventScript_Galaxy5
+	case 5, CogilysCity_PokemonCenter_2F_EventScript_Galaxy6
+	case 6, CogilysCity_PokemonCenter_2F_EventScript_Galaxy7
+	case 7, CogilysCity_PokemonCenter_2F_EventScript_Galaxy8
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy1::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy1
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy2::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy2
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy3::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy3
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy4::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy4
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy5::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy5
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy6::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy6
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy7::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy7
+	release
+	end
+
+CogilysCity_PokemonCenter_2F_EventScript_Galaxy8::
+	msgbox CogilysCity_PokemonCenter_2F_Text_Galaxy8
+	release
+	end
+

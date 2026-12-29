@@ -51,12 +51,12 @@ CogilysCity_Tower_Lobby_EventScript_ChooseMode::
 	special Cogilys_BeginTournament
 	setvar VAR_COGILYS_TOURNAMENT, 1
 	goto_if_eq VAR_COGILYS_MODE, 2, CogilysCity_Tower_Lobby_EventScript_WarpWithPartner
-	warp MAP_COGILYS_CITY_TOWER_ARENA, 6, 10
+	warp MAP_COGILYS_CITY_TOWER_ARENA, 2, 3
 	waitstate
 	end
 
 CogilysCity_Tower_Lobby_EventScript_WarpWithPartner::
-	warp MAP_COGILYS_CITY_TOWER_ARENA, 5, 10
+	warp MAP_COGILYS_CITY_TOWER_ARENA, 2, 3
 	waitstate
 	end
 

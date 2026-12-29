@@ -10860,3 +10860,95 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
         .species = SPECIES_MUK,
     },
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Kia[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_ELECTABUZZ,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_HITMONCHAN,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_SMOOCHUM,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_PRIMEAPE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_George[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_TAUROS,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_PRIMEAPE,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_PINSIR,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Galaxy[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_STARMIE,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_EXPLOUD,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_GENGAR,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_LUNATONE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_Ivete[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_KANGASKHAN,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_BLASTOISE,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_STEELIX,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_MANECTRIC,
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_RHYDON,
+    },
+};

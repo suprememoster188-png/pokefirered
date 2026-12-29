@@ -54,3 +54,25 @@ CogilysCity_Tower_Arena_Text_TournamentWon::
 CogilysCity_Tower_Arena_Text_Lost::
 	.string "JUIZ: Fim de jogo! {PLAYER} está\n"
 	.string "fora do torneio.$"
+
+CogilysCity_Tower_Arena_Text_Begin::
+	.string "JUIZ: Os dois lados em posição? Que\n"
+	.string "comece a batalha!$"
+
+CogilysCity_Tower_Arena_Text_Taunt5::
+	.string "KIA: Eu vou trazer a paz... nem que\n"
+	.string "seja lutando!$"
+
+CogilysCity_Tower_Arena_Text_Taunt6::
+	.string "GEORGE: Que alegria te ver aqui!\n"
+	.string "Vamos lutar com tudo, sem segurar\l"
+	.string "nada!$"
+
+CogilysCity_Tower_Arena_Text_Taunt7::
+	.string "GALAXY: Os astros se alinharam para\n"
+	.string "esta batalha. Vamos brilhar juntos!$"
+
+CogilysCity_Tower_Arena_Text_Taunt8::
+	.string "IVETE: Meu estoque está cheio,\n"
+	.string "criança. Se cuida.$"
+

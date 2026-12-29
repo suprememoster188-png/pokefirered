@@ -4446,6 +4446,18 @@
       "secondary_tileset": "gTileset_Bilpopo",
       "border_filepath": "data/layouts/MonteBilpopo/border.bin",
       "blockdata_filepath": "data/layouts/MonteBilpopo/map.bin"
+    },
+    {
+      "id": "LAYOUT_MONTE_BILPOPO_CELL",
+      "name": "MonteBilpopo_Cell_Layout",
+      "width": 11,
+      "height": 9,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BilpopoCell",
+      "border_filepath": "data/layouts/MonteBilpopo_Cell/border.bin",
+      "blockdata_filepath": "data/layouts/MonteBilpopo_Cell/map.bin"
     }
   ]
 }

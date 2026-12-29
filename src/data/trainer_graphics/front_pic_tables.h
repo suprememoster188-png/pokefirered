@@ -149,6 +149,10 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 1},
     {.size = 8, .y_offset = 1},
     {.size = 8, .y_offset = 1},
+    {.size = 8, .y_offset = 1},
+    {.size = 8, .y_offset = 1},
+    {.size = 8, .y_offset = 1},
+    {.size = 8, .y_offset = 1},
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -302,6 +306,10 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(LADY, gTrainerFrontPic_Lady, 0x800),
     TRAINER_SPRITE(PAINTER, gTrainerFrontPic_Painter, 0x800),
     TRAINER_SPRITE(HOODED, gTrainerFrontPic_Hooded, 0x800),
+    TRAINER_SPRITE(KIA, gTrainerFrontPic_Kia, 0x800),
+    TRAINER_SPRITE(GEORGE, gTrainerFrontPic_George, 0x800),
+    TRAINER_SPRITE(GALAXY, gTrainerFrontPic_Galaxy, 0x800),
+    TRAINER_SPRITE(IVETE, gTrainerFrontPic_Ivete, 0x800),
 };
 
 const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
@@ -455,4 +463,8 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(LADY, gTrainerPalette_Lady),
     TRAINER_PAL(PAINTER, gTrainerPalette_Painter),
     TRAINER_PAL(HOODED, gTrainerPalette_Hooded),
+    TRAINER_PAL(KIA, gTrainerPalette_Kia),
+    TRAINER_PAL(GEORGE, gTrainerPalette_George),
+    TRAINER_PAL(GALAXY, gTrainerPalette_Galaxy),
+    TRAINER_PAL(IVETE, gTrainerPalette_Ivete),
 };

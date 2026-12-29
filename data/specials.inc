@@ -457,6 +457,7 @@ gSpecials::
 	def_special Cogilys_CheckEntry
 	def_special Cogilys_BeginTournament
 	def_special Cogilys_NextOpponent
+	def_special Cogilys_PickTaunt
 	def_special Cogilys_StartBattle
 	def_special Cogilys_FinishBattle
 	def_special Cogilys_GivePrize

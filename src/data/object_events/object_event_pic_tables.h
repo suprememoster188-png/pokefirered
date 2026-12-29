@@ -1297,6 +1297,54 @@ static const struct SpriteFrameImage sPicTable_CabinVolcardilo[] = {
     overworld_frame(gObjectEventPic_CabinVolcardilo, 4, 4, 1),
 };
 
+static const struct SpriteFrameImage sPicTable_Kia[] = {
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Kia, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_George[] = {
+    overworld_frame(gObjectEventPic_George, 4, 4, 0),
+    overworld_frame(gObjectEventPic_George, 4, 4, 1),
+    overworld_frame(gObjectEventPic_George, 4, 4, 2),
+    overworld_frame(gObjectEventPic_George, 4, 4, 3),
+    overworld_frame(gObjectEventPic_George, 4, 4, 4),
+    overworld_frame(gObjectEventPic_George, 4, 4, 5),
+    overworld_frame(gObjectEventPic_George, 4, 4, 6),
+    overworld_frame(gObjectEventPic_George, 4, 4, 7),
+    overworld_frame(gObjectEventPic_George, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Galaxy[] = {
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Galaxy, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Ivete[] = {
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 0),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 1),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 2),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 3),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 4),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 5),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 6),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 7),
+    overworld_frame(gObjectEventPic_Ivete, 4, 4, 8),
+};
+
 static const struct SpriteFrameImage sPicTable_Hooded[] = {
     overworld_frame(gObjectEventPic_Hooded, 2, 4, 0),
     overworld_frame(gObjectEventPic_Hooded, 2, 4, 1),

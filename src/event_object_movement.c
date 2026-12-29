@@ -470,6 +470,10 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_RS_GROUDON_REFLECTION       0x111A
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_HOODED                      0x1130
+#define OBJ_EVENT_PAL_TAG_KIA                         0x1131
+#define OBJ_EVENT_PAL_TAG_GEORGE                      0x1132
+#define OBJ_EVENT_PAL_TAG_GALAXY                      0x1133
+#define OBJ_EVENT_PAL_TAG_IVETE                       0x1134
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -480,6 +484,12 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #include "data/object_events/object_event_subsprites.h"
 #include "data/object_events/object_event_graphics_info.h"
 #include "data/object_events/player_outfit_graphics.h"
+
+// Kia, George, Galaxy and Ivete have palettes of their own. They borrow the slots of the reflections.
+static bool8 HasGuestPalette(const struct ObjectEventGraphicsInfo *graphicsInfo)
+{
+    return graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_KIA && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_IVETE;
+}
 
 static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_NpcBlue,                 OBJ_EVENT_PAL_TAG_NPC_BLUE},
@@ -501,6 +511,10 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SSAnne,                  OBJ_EVENT_PAL_TAG_SS_ANNE},
     {gObjectEventPal_Seagallop,               OBJ_EVENT_PAL_TAG_SEAGALLOP},
     {gObjectEventPal_Hooded,                  OBJ_EVENT_PAL_TAG_HOODED},
+    {gObjectEventPal_Kia,                     OBJ_EVENT_PAL_TAG_KIA},
+    {gObjectEventPal_George,                  OBJ_EVENT_PAL_TAG_GEORGE},
+    {gObjectEventPal_Galaxy,                  OBJ_EVENT_PAL_TAG_GALAXY},
+    {gObjectEventPal_Ivete,                   OBJ_EVENT_PAL_TAG_IVETE},
     {},
 };
 
@@ -1568,6 +1582,10 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
         LoadPlayerObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
     else if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
         LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+ else if (HasGuestPalette(graphicsInfo))
+     PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+    else if (HasGuestPalette(graphicsInfo))
+        PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
 
 
     if (objectEvent->movementType == MOVEMENT_TYPE_INVISIBLE)
@@ -1747,6 +1765,8 @@ u8 CreateVirtualObject(u8 graphicsId, u8 virtualObjId, s16 x, s16 y, u8 elevatio
         sprite->sVirtualObjElev = elevation;
         if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
             LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+        else if (HasGuestPalette(graphicsInfo))
+            PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
 
         if (subspriteTables != NULL)
         {
@@ -1782,6 +1802,8 @@ u8 CreateFameCheckerObject(u8 graphicsId, u8 localId, s16 x, s16 y)
         sprite->data[0] = localId;
         if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
             LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+        else if (HasGuestPalette(graphicsInfo))
+            PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
 
         if (subspriteTables != NULL)
         {
@@ -1903,6 +1925,8 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
 
     if (graphicsInfo->paletteSlot >= PALSLOT_NPC_SPECIAL)
         LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+    else if (HasGuestPalette(graphicsInfo))
+        PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
 
     *(u16 *)&spriteTemplate.paletteTag = TAG_NONE;
     spriteId = CreateSprite(&spriteTemplate, 0, 0, 0);
@@ -1970,6 +1994,8 @@ void ObjectEventSetGraphicsId(struct ObjectEvent *objectEvent, u8 graphicsId)
 
     if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
         LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+    else if (HasGuestPalette(graphicsInfo))
+        PatchObjectPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
     
     var = sprite->images->size / TILE_SIZE_4BPP;
     if (!sprite->usingSheet)

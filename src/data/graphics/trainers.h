@@ -445,6 +445,18 @@ const u32 gTrainerPalette_Painter[] = INCBIN_U32("graphics/trainers/palettes/pai
 const u32 gTrainerFrontPic_Hooded[] = INCBIN_U32("graphics/trainers/front_pics/hooded_front_pic.4bpp.lz");
 const u32 gTrainerPalette_Hooded[] = INCBIN_U32("graphics/trainers/palettes/hooded.gbapal.lz");
 
+const u32 gTrainerFrontPic_Kia[] = INCBIN_U32("graphics/trainers/front_pics/kia_front_pic.4bpp.lz");
+const u32 gTrainerPalette_Kia[] = INCBIN_U32("graphics/trainers/palettes/kia.gbapal.lz");
+
+const u32 gTrainerFrontPic_George[] = INCBIN_U32("graphics/trainers/front_pics/george_front_pic.4bpp.lz");
+const u32 gTrainerPalette_George[] = INCBIN_U32("graphics/trainers/palettes/george.gbapal.lz");
+
+const u32 gTrainerFrontPic_Galaxy[] = INCBIN_U32("graphics/trainers/front_pics/galaxy_front_pic.4bpp.lz");
+const u32 gTrainerPalette_Galaxy[] = INCBIN_U32("graphics/trainers/palettes/galaxy.gbapal.lz");
+
+const u32 gTrainerFrontPic_Ivete[] = INCBIN_U32("graphics/trainers/front_pics/ivete_front_pic.4bpp.lz");
+const u32 gTrainerPalette_Ivete[] = INCBIN_U32("graphics/trainers/palettes/ivete.gbapal.lz");
+
 const u8 gTrainerBackPic_Red[] = INCBIN_U8("graphics/trainers/back_pics/red_back_pic.4bpp");
 const u8 gTrainerBackPic_Leaf[] = INCBIN_U8("graphics/trainers/back_pics/leaf_back_pic.4bpp");
 const u8 gTrainerBackPic_Pokedude[] = INCBIN_U8("graphics/trainers/back_pics/pokedude_back_pic.4bpp");

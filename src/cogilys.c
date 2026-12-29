@@ -102,6 +102,51 @@ static const struct TourneyTrainer sTrainers[] =
     {TRAINER_GENTLEMAN_THOMAS,      OBJ_EVENT_GFX_GENTLEMAN},
     {TRAINER_CHANNELER_HOPE,        OBJ_EVENT_GFX_CHANNELER},
     {TRAINER_CRUSH_GIRL_SHARON,     OBJ_EVENT_GFX_CRUSH_GIRL},
+    // Guests: they come up more often than their number and bring teams of their own
+#define FIRST_GUEST (NUM_LEADERS + 19)
+    {TRAINER_KIA,                   OBJ_EVENT_GFX_KIA},
+    {TRAINER_GEORGE,                OBJ_EVENT_GFX_GEORGE},
+    {TRAINER_GALAXY,                OBJ_EVENT_GFX_GALAXY},
+    {TRAINER_IVETE,                 OBJ_EVENT_GFX_IVETE},
+};
+
+#define NUM_GUESTS 4
+#define MAX_GUEST_TYPES 4
+
+struct Guest
+{
+    u8 firstRound;                 // Doesn't show up before this round
+    u8 numTypes;                   // 0: always the team in trainer_parties.h
+    u8 types[MAX_GUEST_TYPES];     // Otherwise a random Pokémon of each type
+    const u8 *lose1;
+    const u8 *lose2;
+    const u8 *win1;
+    const u8 *win2;
+};
+
+static const u8 sText_KiaLose1[] = _("KIA: A paz... ela existe mesmo?\p");
+static const u8 sText_KiaLose2[] = _("Preciso voltar para a minha série.");
+static const u8 sText_KiaWin1[] = _("KIA: Viu só? Eu trouxe a paz!\p");
+static const u8 sText_KiaWin2[] = _("Agora silêncio, vai começar o\nepisódio novo!");
+static const u8 sText_GeorgeLose1[] = _("GEORGE: Uau! Que força a sua!\p");
+static const u8 sText_GeorgeLose2[] = _("Vou treinar o dobro. Valeu pela\nluta, parceiro!");
+static const u8 sText_GeorgeWin1[] = _("GEORGE: Boa luta! Você tem garra!\p");
+static const u8 sText_GeorgeWin2[] = _("Continue treinando e volte!");
+static const u8 sText_GalaxyLose1[] = _("GALAXY: Você brilhou como uma\nsupernova!\p");
+static const u8 sText_GalaxyLose2[] = _("Adorei! Até a próxima órbita!");
+static const u8 sText_GalaxyWin1[] = _("GALAXY: As estrelas estavam do meu\nlado hoje!\p");
+static const u8 sText_GalaxyWin2[] = _("Não fica triste, tá?");
+static const u8 sText_IveteLose1[] = _("IVETE: Hah! Nada mal, criança.\p");
+static const u8 sText_IveteLose2[] = _("Vou precisar de um estoque maior.");
+static const u8 sText_IveteWin1[] = _("IVETE: Eu avisei. Eu vim preparada.\p");
+static const u8 sText_IveteWin2[] = _("Volta quando estiver também.");
+
+static const struct Guest sGuests[NUM_GUESTS] =
+{
+    {2, 0, {}, sText_KiaLose1, sText_KiaLose2, sText_KiaWin1, sText_KiaWin2},
+    {1, 3, {TYPE_NORMAL, TYPE_FIGHTING, TYPE_BUG}, sText_GeorgeLose1, sText_GeorgeLose2, sText_GeorgeWin1, sText_GeorgeWin2},
+    {2, 4, {TYPE_WATER, TYPE_DARK, TYPE_GHOST, TYPE_PSYCHIC}, sText_GalaxyLose1, sText_GalaxyLose2, sText_GalaxyWin1, sText_GalaxyWin2},
+    {4, 0, {}, sText_IveteLose1, sText_IveteLose2, sText_IveteWin1, sText_IveteWin2}, // Five Pokémon, so not in the first rounds
 };
 
 static const u16 sLegendaries[] =
@@ -241,13 +286,60 @@ static u16 GetTrainerPartySpecies(u16 trainerId, u8 slot)
     }
 }
 
-// Leaders bring their own Pokémon, everybody else a random team.
+static const struct Guest *GetGuest(u8 trainer)
+{
+    return trainer >= FIRST_GUEST ? &sGuests[trainer - FIRST_GUEST] : NULL;
+}
+
+// Guests always bring the whole team, whatever the round.
+static u8 GetGuestTeamSize(u8 trainer)
+{
+    const struct Guest *guest = GetGuest(trainer);
+
+    if (guest == NULL)
+        return 0;
+    return guest->numTypes != 0 ? guest->numTypes : gTrainers[sTrainers[trainer].trainerId].partySize;
+}
+
+static bool8 IsSpeciesOfType(u16 species, u8 type)
+{
+    return gSpeciesInfo[species].types[0] == type || gSpeciesInfo[species].types[1] == type;
+}
+
+static u16 GetGuestSpecies(u8 trainer, u8 slot, u8 level)
+{
+    u32 tries;
+    u16 species;
+    u8 type;
+    const struct Guest *guest = GetGuest(trainer);
+
+    slot %= GetGuestTeamSize(trainer);
+    if (guest->numTypes == 0)
+        return GetTrainerPartySpecies(sTrainers[trainer].trainerId, slot);
+
+    type = guest->types[slot];
+    for (tries = 0; tries < 1500; tries++)
+    {
+        species = GetRandomSpeciesForLevel(level);
+        if (IsSpeciesOfType(species, type))
+            return species;
+    }
+    do
+    {
+        species = GetRandomSpecies();
+    } while (!IsSpeciesOfType(species, type));
+    return species;
+}
+
+// Leaders bring their own Pokémon, guests the types they like and everybody else a random team.
 static void CreateTourneyMon(struct Pokemon *mon, u8 trainer, u8 slot, u8 level, u8 otIdType)
 {
     u16 species;
     u16 trainerId = sTrainers[trainer].trainerId;
 
-    if (trainer < NUM_LEADERS && slot < gTrainers[trainerId].partySize)
+    if (GetGuest(trainer) != NULL)
+        species = GetGuestSpecies(trainer, slot, level);
+    else if (trainer < NUM_LEADERS && slot < gTrainers[trainerId].partySize)
         species = GetTrainerPartySpecies(trainerId, gTrainers[trainerId].partySize - 1 - slot);
     else
         species = GetRandomSpeciesForLevel(level);
@@ -522,12 +614,16 @@ static void BuildParties(void)
     switch (sCogilys.mode)
     {
     case MODE_SINGLE:
-        count = min(usable, 1 + (sCogilys.round + 1) / 2);
+        count = GetGuestTeamSize(sCogilys.opponentA);
+        if (count == 0)
+            count = min(usable, 1 + (sCogilys.round + 1) / 2);
         for (i = 0; i < count; i++)
             CreateTourneyMon(&gEnemyParty[i], sCogilys.opponentA, i, ClampLevel(level - 4 + sCogilys.round), OT_ID_RANDOM_NO_SHINY);
         break;
     case MODE_DOUBLE:
-        count = (sCogilys.round > 2 && usable >= 4) ? 4 : 2;
+        count = GetGuestTeamSize(sCogilys.opponentA);
+        if (count == 0)
+            count = (sCogilys.round > 2 && usable >= 4) ? 4 : 2;
         for (i = 0; i < count; i++)
             CreateTourneyMon(&gEnemyParty[i], sCogilys.opponentA, i, ClampLevel(level - 4 + sCogilys.round), OT_ID_RANDOM_NO_SHINY);
         break;
@@ -573,11 +669,27 @@ static void BuildParties(void)
 
 static u8 PickTrainer(void)
 {
+    u32 i;
     u8 id;
+    u8 start = Random() % NUM_GUESTS;
+
+    // One draw in four is for a guest, if there is one left. The round is 0 when the partner is drawn.
+    if (Random() % 4 == 0)
+    {
+        for (i = 0; i < NUM_GUESTS; i++)
+        {
+            id = FIRST_GUEST + (start + i) % NUM_GUESTS;
+            if (!(sCogilys.used & (1u << id)) && (sCogilys.round == 0 || sCogilys.round >= GetGuest(id)->firstRound))
+            {
+                sCogilys.used |= 1u << id;
+                return id;
+            }
+        }
+    }
 
     do
     {
-        id = Random() % ARRAY_COUNT(sTrainers);
+        id = Random() % FIRST_GUEST;
     } while (sCogilys.used & (1u << id));
     sCogilys.used |= 1u << id;
     return id;
@@ -639,6 +751,17 @@ void Cogilys_NextOpponent(void)
     Cogilys_CopyOpponentName(gStringVar1);
     ConvertIntToDecimalStringN(gStringVar3, sCogilys.round, STR_CONV_MODE_LEFT_ALIGN, 1);
     gSpecialVar_Result = sCogilys.round;
+}
+
+// VAR_RESULT: 0-3 = any of the usual lines, 4 and up = the line of a guest
+void Cogilys_PickTaunt(void)
+{
+    if (GetGuest(sCogilys.opponentA) != NULL)
+        gSpecialVar_Result = 4 + sCogilys.opponentA - FIRST_GUEST;
+    else if (sCogilys.mode == MODE_PARTNER && GetGuest(sCogilys.opponentB) != NULL)
+        gSpecialVar_Result = 4 + sCogilys.opponentB - FIRST_GUEST;
+    else
+        gSpecialVar_Result = Random() % 4;
 }
 
 static void CB2_EndCogilysBattle(void)
@@ -1040,6 +1163,14 @@ const u8 *Cogilys_GetEndText(bool8 opponentWon, u8 opponentIdx)
 {
     if (sCogilys.story)
         return opponentWon ? sText_HoodWin : sText_HoodLose;
+    if (!sCogilys.friendFoe && GetGuest(sCogilys.opponentA) != NULL)
+    {
+        const struct Guest *guest = GetGuest(sCogilys.opponentA);
+
+        if (opponentWon)
+            return opponentIdx == 0 ? guest->win1 : guest->win2;
+        return opponentIdx == 0 ? guest->lose1 : guest->lose2;
+    }
     if (opponentWon)
         return opponentIdx == 0 ? sText_Win1 : sText_Win2;
     return opponentIdx == 0 ? sText_Lose1 : sText_Lose2;

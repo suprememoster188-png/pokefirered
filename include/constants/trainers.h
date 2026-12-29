@@ -167,6 +167,10 @@
 #define TRAINER_PIC_LADY                  146
 #define TRAINER_PIC_PAINTER               147
 #define TRAINER_PIC_HOODED                148
+#define TRAINER_PIC_KIA                   149
+#define TRAINER_PIC_GEORGE                150
+#define TRAINER_PIC_GALAXY                151
+#define TRAINER_PIC_IVETE                 152
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

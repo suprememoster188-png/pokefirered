@@ -124,3 +124,67 @@ CogilysCity_PokemonCenter_2F_Text_OfflineInfo::
 	.string "o time do seu amigo controlado pelo\l"
 	.string "jogo. É só trocar os códigos do\l"
 	.string "time.$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy::
+	.string "GALAXY: Oi, viajante! Que bom que\n"
+	.string "você veio. Eu sou a GALAXY.\p"
+	.string "Eu uso estes computadores para\n"
+	.string "estudar o espaço... e os POKéMON\l"
+	.string "que vivem nele!\p"
+	.string "Fala comigo de novo que eu te conto\n"
+	.string "uma curiosidade!$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy1::
+	.string "GALAXY: Quando você olha para uma\n"
+	.string "estrela, está vendo o passado!\p"
+	.string "A luz dela viajou muitos e muitos\n"
+	.string "anos até chegar nos seus olhos.$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy2::
+	.string "GALAXY: Conhece as Três Marias?\n"
+	.string "Elas são o cinturão de uma\l"
+	.string "constelação chamada ÓRION!\p"
+	.string "Procure por elas no céu da noite.$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy3::
+	.string "GALAXY: Dizem que a MOON STONE veio\n"
+	.string "do espaço, dentro de um meteorito!\p"
+	.string "Por isso é mais fácil achar uma\n"
+	.string "perto do MT. MOON.$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy4::
+	.string "GALAXY: Contam que os CLEFAIRY\n"
+	.string "chegaram da lua.\p"
+	.string "Em noite de lua cheia, eles se\n"
+	.string "juntam para dançar no MT. MOON. Que\l"
+	.string "fofura!$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy5::
+	.string "GALAXY: DEOXYS era um vírus que\n"
+	.string "veio num meteorito.\p"
+	.string "Um raio laser mudou o DNA dele, e\n"
+	.string "ele virou um POKéMON! O espaço é\l"
+	.string "incrível, né?$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy6::
+	.string "GALAXY: LUNATONE foi encontrado\n"
+	.string "onde caiu um meteorito. Ele fica\l"
+	.string "mais forte na lua cheia!\p"
+	.string "E o SOLROCK tira a força do sol. Os\n"
+	.string "dois vieram do espaço!$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy7::
+	.string "GALAXY: À noite, o centro do STARYU\n"
+	.string "fica piscando no mesmo ritmo das\l"
+	.string "estrelas.\p"
+	.string "Será que ele está conversando com\n"
+	.string "alguém lá em cima?$"
+
+CogilysCity_PokemonCenter_2F_Text_Galaxy8::
+	.string "GALAXY: Estrela cadente não é\n"
+	.string "estrela, sabia? É uma pedrinha do\l"
+	.string "espaço queimando no céu.\p"
+	.string "Mas pode fazer o pedido mesmo\n"
+	.string "assim! Eu sempre peço para conhecer\l"
+	.string "o JIRACHI.$"
+

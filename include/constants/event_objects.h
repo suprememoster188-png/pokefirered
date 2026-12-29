@@ -161,7 +161,11 @@
 #define OBJ_EVENT_GFX_CABIN_VOLCARDILO 155
 
 #define OBJ_EVENT_GFX_HOODED 156
-#define NUM_OBJ_EVENT_GFX     157
+#define OBJ_EVENT_GFX_KIA 157
+#define OBJ_EVENT_GFX_GEORGE 158
+#define OBJ_EVENT_GFX_GALAXY 159
+#define OBJ_EVENT_GFX_IVETE 160
+#define NUM_OBJ_EVENT_GFX     161
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

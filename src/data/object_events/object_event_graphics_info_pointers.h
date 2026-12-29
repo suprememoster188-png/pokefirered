@@ -111,6 +111,10 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinShigirai;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinCerverosteel;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinOrdocomm;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CabinVolcardilo;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Kia;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_George;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Galaxy;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ivete;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hooded;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Snorlax;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Spearow;
@@ -314,5 +318,9 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CABIN_CERVEROSTEEL] = &gObjectEventGraphicsInfo_CabinCerverosteel,
     [OBJ_EVENT_GFX_CABIN_ORDOCOMM] = &gObjectEventGraphicsInfo_CabinOrdocomm,
     [OBJ_EVENT_GFX_HOODED] = &gObjectEventGraphicsInfo_Hooded,
+    [OBJ_EVENT_GFX_KIA] = &gObjectEventGraphicsInfo_Kia,
+    [OBJ_EVENT_GFX_GEORGE] = &gObjectEventGraphicsInfo_George,
+    [OBJ_EVENT_GFX_GALAXY] = &gObjectEventGraphicsInfo_Galaxy,
+    [OBJ_EVENT_GFX_IVETE] = &gObjectEventGraphicsInfo_Ivete,
     [OBJ_EVENT_GFX_CABIN_VOLCARDILO] = &gObjectEventGraphicsInfo_CabinVolcardilo,
 };

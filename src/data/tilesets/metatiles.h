@@ -210,3 +210,5 @@ const u16 gMetatiles_Bilpopo[] = INCBIN_U16("data/tilesets/secondary/bilpopo/met
 const u32 gMetatileAttributes_Bilpopo[] = INCBIN_U32("data/tilesets/secondary/bilpopo/metatile_attributes.bin");
 const u16 gMetatiles_BilpopoGeneral[] = INCBIN_U16("data/tilesets/primary/bilpopo_general/metatiles.bin");
 const u32 gMetatileAttributes_BilpopoGeneral[] = INCBIN_U32("data/tilesets/primary/bilpopo_general/metatile_attributes.bin");
+const u16 gMetatiles_BilpopoCell[] = INCBIN_U16("data/tilesets/secondary/bilpopo_cell/metatiles.bin");
+const u32 gMetatileAttributes_BilpopoCell[] = INCBIN_U32("data/tilesets/secondary/bilpopo_cell/metatile_attributes.bin");
