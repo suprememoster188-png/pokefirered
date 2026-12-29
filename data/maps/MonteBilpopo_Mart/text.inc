@@ -4,7 +4,7 @@ MonteBilpopo_Mart_Text_Ivete::
 	.string "loja.\p"
 	.string "Eu vim comprar um estoque de armas.\n"
 	.string "Se acontecer alguma coisa, igual\l"
-	.string "aconteceu da outra vez com o KIA,\l"
+	.string "aconteceu da outra vez com o KIAN,\l"
 	.string "eu já estou preparada.$"
 
 MonteBilpopo_Mart_Text_Ivete1::
@@ -14,7 +14,7 @@ MonteBilpopo_Mart_Text_Ivete1::
 	.string "vez, só para garantir.$"
 
 MonteBilpopo_Mart_Text_Ivete2::
-	.string "IVETE: O KIA? Está numa casa ali\n"
+	.string "IVETE: O KIAN? Está numa casa ali\n"
 	.string "embaixo, perto da saída da vila.\p"
 	.string "Se você for lá, não assusta ele. O\n"
 	.string "coitado está com febre.$"

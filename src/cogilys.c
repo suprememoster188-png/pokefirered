@@ -124,9 +124,9 @@ struct Guest
     const u8 *win2;
 };
 
-static const u8 sText_KiaLose1[] = _("KIA: A paz... ela existe mesmo?\p");
+static const u8 sText_KiaLose1[] = _("KIAN: A paz... ela existe mesmo?\p");
 static const u8 sText_KiaLose2[] = _("Preciso voltar para a minha série.");
-static const u8 sText_KiaWin1[] = _("KIA: Viu só? Eu trouxe a paz!\p");
+static const u8 sText_KiaWin1[] = _("KIAN: Viu só? Eu trouxe a paz!\p");
 static const u8 sText_KiaWin2[] = _("Agora silêncio, vai começar o\nepisódio novo!");
 static const u8 sText_GeorgeLose1[] = _("GEORGE: Uau! Que força a sua!\p");
 static const u8 sText_GeorgeLose2[] = _("Vou treinar o dobro. Valeu pela\nluta, parceiro!");

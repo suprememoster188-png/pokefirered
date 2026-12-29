@@ -1,9 +1,9 @@
 MonteBilpopo_House3_Text_KiaWatching::
-	.string "KIA: ... ... ...\p"
-	.string "KIA: Não... não abre essa porta...$"
+	.string "KIAN: ... ... ...\p"
+	.string "KIAN: Não... não abre essa porta...$"
 
 MonteBilpopo_House3_Text_KiaPeace::
-	.string "KIA: Você! Eles querem que eu me\n"
+	.string "KIAN: Você! Eles querem que eu me\n"
 	.string "solte daqui...\p"
 	.string "Quando eu sair, eu vou trazer a\n"
 	.string "paz! A paz para todo mundo! As\l"
@@ -12,13 +12,13 @@ MonteBilpopo_House3_Text_KiaPeace::
 	.string "ligado! Só eu consigo ver!$"
 
 MonteBilpopo_House3_Text_KiaAgain::
-	.string "KIA: Você de novo? Eu já falei: a\n"
+	.string "KIAN: Você de novo? Eu já falei: a\n"
 	.string "paz está chegando!\p"
 	.string "Ela só está... esperando o próximo\n"
 	.string "episódio.$"
 
 MonteBilpopo_House3_Text_KiaEpisode::
-	.string "KIA: Shhh! Vai começar...$"
+	.string "KIAN: Shhh! Vai começar...$"
 
 MonteBilpopo_House3_Text_Guard::
 	.string "GUARDA: Shhh... Não liga para ele.\n"
@@ -56,4 +56,4 @@ MonteBilpopo_House3_Text_Marks::
 
 MonteBilpopo_House3_Text_Rocks::
 	.string "Pedras cheias de marcas de soco.\n"
-	.string "É assim que o KIA treina.$"
+	.string "É assim que o KIAN treina.$"

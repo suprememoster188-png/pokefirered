@@ -60,8 +60,8 @@ CogilysCity_Tower_Arena_Text_Begin::
 	.string "comece a batalha!$"
 
 CogilysCity_Tower_Arena_Text_Taunt5::
-	.string "KIA: Eu vou trazer a paz... nem que\n"
-	.string "seja lutando!$"
+	.string "KIAN: Eu vou trazer a paz... nem\n"
+	.string "que seja lutando!$"
 
 CogilysCity_Tower_Arena_Text_Taunt6::
 	.string "GEORGE: Que alegria te ver aqui!\n"
