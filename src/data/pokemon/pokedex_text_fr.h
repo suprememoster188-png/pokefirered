@@ -335,9 +335,9 @@ const u8 gParasectPokedexText[] = _(
 const u8 gParasectPokedexTextUnused[] = _("");
 
 const u8 gVenonatPokedexText[] = _(
-    "Its eyes act as radar, enabling it to be\n"
-    "active in darkness. The eyes can also\n"
-    "shoot powerful beams.");
+    "Suas asas parecem folhas, e ele usa\n"
+    "isso para se esconder entre as flores.\n"
+    "Os espinhos do pelo soltam veneno.");
 
 const u8 gVenonatPokedexTextUnused[] = _("");
 

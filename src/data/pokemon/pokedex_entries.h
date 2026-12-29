@@ -626,13 +626,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VENONAT] =
     {
-        .categoryName = _("INSECT"),
-        .height = 10,
-        .weight = 300,
+        .categoryName = _("ABELHA"),
+        .height = 6,
+        .weight = 85,
         .description = gVenonatPokedexText,
         .unusedDescription = gVenonatPokedexTextUnused,
-        .pokemonScale = 360,
-        .pokemonOffset = 14,
+        .pokemonScale = 440,
+        .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
