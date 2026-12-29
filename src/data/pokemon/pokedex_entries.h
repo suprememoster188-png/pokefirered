@@ -4357,13 +4357,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ZANGOOSE] =
     {
-        .categoryName = _("CAT FERRET"),
-        .height = 13,
-        .weight = 403,
+        .categoryName = _("BANDIDO"),
+        .height = 15,
+        .weight = 620,
         .description = gZangoosePokedexText,
         .unusedDescription = gZangoosePokedexTextUnused,
-        .pokemonScale = 256,
-        .pokemonOffset = 2,
+        .pokemonScale = 300,
+        .pokemonOffset = 3,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

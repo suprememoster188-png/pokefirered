@@ -2356,9 +2356,9 @@ const u8 gAltariaPokedexText[] = _(
 const u8 gAltariaPokedexTextUnused[] = _("");
 
 const u8 gZangoosePokedexText[] = _(
-    "If it comes across a SEVIPER, its fur\n"
-    "bristles and it assumes its battle pose.\n"
-    "Its sharp claws are its best weapon.");
+    "Anda com ladrões e motoqueiros porque\n"
+    "adora uma briga. O seu bastão é duro\n"
+    "como pedra e ele nunca larga dele.");
 
 const u8 gZangoosePokedexTextUnused[] = _("");
 

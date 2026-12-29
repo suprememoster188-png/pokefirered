@@ -1904,7 +1904,7 @@ const struct MonCoords gMonBackPicCoords[] =
     {
         .size = MON_COORDS_SIZE(64, 64),
         .y_offset = 1,
-    },
+     },
     [SPECIES_RELICANTH] =
     {
         .size = MON_COORDS_SIZE(64, 48),
