@@ -1,5 +1,5 @@
 CeladonCity_Condominiums_1F_Text_Meowth::
-    .string "MEOWTH: Meow!$"
+    .string "CAWBY: Caw!$"
 
 CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
     .string "You shouldn't spend all your money\n"
@@ -13,7 +13,7 @@ CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
     .string "My dear POKéMON keep me company.\n"
-    .string "MEOWTH even brings money home!$"
+    .string "CAWBY even brings money home!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
     .string "Oh, hello, dearie.\n"

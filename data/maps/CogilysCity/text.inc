@@ -48,7 +48,7 @@ CogilysCity_Text_Cooltrainer::
 	.string "outra, mas perder uma já elimina!$"
 
 CogilysCity_Text_Boy::
-	.string "Corre, MEOWTH! Quem chegar por\n"
+	.string "Corre, CAWBY! Quem chegar por\n"
 	.string "último é um MAGIKARP!$"
 
 CogilysCity_Text_Beauty::
@@ -72,7 +72,7 @@ CogilysCity_Text_Machop::
 	.string "MACHOP: Gua! Gwogogo!$"
 
 CogilysCity_Text_Meowth::
-	.string "MEOWTH: Miau?$"
+	.string "CAWBY: Có?$"
 
 CogilysCity_Text_Snorlax::
 	.string "SNORLAX: Zzz... Zzz...$"

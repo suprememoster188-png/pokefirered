@@ -116,6 +116,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_George;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Galaxy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ivete;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Hooded;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseCawby;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseUruma;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseOrvalhiny;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LooseTaluco;
@@ -367,6 +368,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_GEORGE] = &gObjectEventGraphicsInfo_George,
     [OBJ_EVENT_GFX_GALAXY] = &gObjectEventGraphicsInfo_Galaxy,
     [OBJ_EVENT_GFX_IVETE] = &gObjectEventGraphicsInfo_Ivete,
+    [OBJ_EVENT_GFX_LOOSE_CAWBY] = &gObjectEventGraphicsInfo_LooseCawby,
     [OBJ_EVENT_GFX_LOOSE_URUMA] = &gObjectEventGraphicsInfo_LooseUruma,
     [OBJ_EVENT_GFX_LOOSE_ORVALHINY] = &gObjectEventGraphicsInfo_LooseOrvalhiny,
     [OBJ_EVENT_GFX_LOOSE_TALUCO] = &gObjectEventGraphicsInfo_LooseTaluco,

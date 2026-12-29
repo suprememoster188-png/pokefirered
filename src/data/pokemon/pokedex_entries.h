@@ -678,26 +678,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MEOWTH] =
     {
-        .categoryName = _("SCRATCH CAT"),
-        .height = 4,
-        .weight = 42,
+        .categoryName = _("FILHOTE"),
+        .height = 6,
+        .weight = 75,
         .description = gMeowthPokedexText,
         .unusedDescription = gMeowthPokedexTextUnused,
         .pokemonScale = 480,
-        .pokemonOffset = 17,
+        .pokemonOffset = 15,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_PERSIAN] =
     {
-        .categoryName = _("CLASSY CAT"),
-        .height = 10,
-        .weight = 320,
+        .categoryName = _("QUIMERA"),
+        .height = 16,
+        .weight = 980,
         .description = gPersianPokedexText,
         .unusedDescription = gPersianPokedexTextUnused,
-        .pokemonScale = 320,
-        .pokemonOffset = 10,
+        .pokemonScale = 345,
+        .pokemonOffset = 7,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

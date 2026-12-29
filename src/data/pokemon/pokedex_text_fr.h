@@ -363,16 +363,16 @@ const u8 gDugtrioPokedexText[] = _(
 const u8 gDugtrioPokedexTextUnused[] = _("");
 
 const u8 gMeowthPokedexText[] = _(
-    "All it does is sleep during the daytime.\n"
-    "At night, it patrols its territory with its\n"
-    "eyes aglow.");
+    "Parece um passarinho, mas não é. As asas\n"
+    "são curtas e ele não voa. Prefere correr\n"
+    "atrás de coisas que brilham.");
 
 const u8 gMeowthPokedexTextUnused[] = _("");
 
 const u8 gPersianPokedexText[] = _(
-    "Has a vicious temperament. Beware if it\n"
-    "raises its tail straight up. It is a signal\n"
-    "that it is about to pounce and bite.");
+    "Tem cabeça de ave e corpo de fera.\n"
+    "Não voa: corre apoiada nos braços\n"
+    "e derruba árvores com um só golpe.");
 
 const u8 gPersianPokedexTextUnused[] = _("");
 

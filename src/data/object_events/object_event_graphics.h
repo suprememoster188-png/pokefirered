@@ -327,3 +327,5 @@ const u16 gObjectEventPal_LooseKarvinet[] = INCBIN_U16("graphics/object_events/p
 const u16 gObjectEventPic_LooseKarvinet[] = INCBIN_U16("graphics/object_events/pics/pokemon/loose_karvinet.4bpp");
 const u16 gObjectEventPal_LooseUruma[] = INCBIN_U16("graphics/object_events/palettes/loose_uruma.gbapal");
 const u16 gObjectEventPic_LooseUruma[] = INCBIN_U16("graphics/object_events/pics/pokemon/loose_uruma.4bpp");
+const u16 gObjectEventPal_LooseCawby[] = INCBIN_U16("graphics/object_events/palettes/loose_cawby.gbapal");
+const u16 gObjectEventPic_LooseCawby[] = INCBIN_U16("graphics/object_events/pics/pokemon/loose_cawby.4bpp");

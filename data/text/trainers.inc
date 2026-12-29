@@ -98,8 +98,8 @@ Route8_Text_LeslieRematchIntro::
 	.string "POKéMON are fun, too.$"
 
 Route8_Text_AndreaRematchIntro::
-	.string "MEOWTH and PERSIAN are so cute,\n"
-	.string "meow, meow, meow!$"
+	.string "CAWBY and WESKARAL are so cute,\n"
+	.string "caw, caw, caw!$"
 
 Route8_Text_MeganRematchIntro::
 	.string "We may look silly standing here\n"

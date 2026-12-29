@@ -56,11 +56,11 @@ Route8_Text_LesliePostBattle::
     .string "gates at SAFFRON.$"
 
 Route8_Text_AndreaIntro::
-    .string "MEOWTH is so cute, meow, meow,\n"
-    .string "meow!$"
+    .string "CAWBY is so cute, caw, caw,\n"
+    .string "caw!$"
 
 Route8_Text_AndreaDefeat::
-    .string "Meeeeyow!$"
+    .string "Caaaaw!$"
 
 Route8_Text_AndreaPostBattle::
     .string "I think MASHIKD and PREEAH are\n"
