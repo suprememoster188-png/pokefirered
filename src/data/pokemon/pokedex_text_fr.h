@@ -517,23 +517,23 @@ const u8 gTentacruelPokedexText[] = _(
 const u8 gTentacruelPokedexTextUnused[] = _("");
 
 const u8 gGeodudePokedexText[] = _(
-    "Its round form makes it easy to pick up.\n"
-    "Some people have used them to hurl\n"
-    "at each other in a snowball fight.");
+    "Passa o dia fingindo ser um seixo. A\n"
+    "bola da cauda é a primeira pedra que\n"
+    "ele comeu na vida.");
 
 const u8 gGeodudePokedexTextUnused[] = _("");
 
 const u8 gGravelerPokedexText[] = _(
-    "Be careful while hiking on mountain trails.\n"
-    "GRAVELER may come rolling down the path\n"
-    "without slowing.");
+    "O casco cresce com o barro que ele\n"
+    "come e seca no sol. Vive brigando com\n"
+    "os irmãos para testar a cauda.");
 
 const u8 gGravelerPokedexTextUnused[] = _("");
 
 const u8 gGolemPokedexText[] = _(
-    "It is enclosed in a hard shell that is as\n"
-    "rugged as slabs of rock. It sheds skin\n"
-    "once a year to grow larger.");
+    "Seu casco é feito de argila tão dura\n"
+    "que nem dinamite quebra. Um golpe da\n"
+    "cauda dele derruba uma parede.");
 
 const u8 gGolemPokedexTextUnused[] = _("");
 

@@ -964,25 +964,25 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GEODUDE] =
     {
-        .categoryName = _("ROCK"),
-        .height = 4,
-        .weight = 200,
+        .categoryName = _("SEIXO"),
+        .height = 5,
+        .weight = 180,
         .description = gGeodudePokedexText,
         .unusedDescription = gGeodudePokedexTextUnused,
-        .pokemonScale = 330,
-        .pokemonOffset = 17,
+        .pokemonScale = 400,
+        .pokemonOffset = 16,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_GRAVELER] =
     {
-        .categoryName = _("ROCK"),
-        .height = 10,
-        .weight = 1050,
+        .categoryName = _("BARRO"),
+        .height = 11,
+        .weight = 900,
         .description = gGravelerPokedexText,
         .unusedDescription = gGravelerPokedexTextUnused,
-        .pokemonScale = 272,
+        .pokemonScale = 300,
         .pokemonOffset = 8,
         .trainerScale = 305,
         .trainerOffset = 1,
@@ -990,13 +990,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GOLEM] =
     {
-        .categoryName = _("MEGATON"),
-        .height = 14,
-        .weight = 3000,
+        .categoryName = _("ARGILA"),
+        .height = 19,
+        .weight = 2800,
         .description = gGolemPokedexText,
         .unusedDescription = gGolemPokedexTextUnused,
-        .pokemonScale = 266,
-        .pokemonOffset = 3,
+        .pokemonScale = 262,
+        .pokemonOffset = 2,
         .trainerScale = 298,
         .trainerOffset = 1,
     },

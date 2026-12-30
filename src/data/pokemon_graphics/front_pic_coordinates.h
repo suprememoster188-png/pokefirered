@@ -372,18 +372,18 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_GEODUDE] =
     {
-        .size = MON_COORDS_SIZE(56, 32),
-        .y_offset = 18,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_GRAVELER] =
     {
-        .size = MON_COORDS_SIZE(64, 48),
-        .y_offset = 11,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_GOLEM] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 7,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_PONYTA] =
     {
