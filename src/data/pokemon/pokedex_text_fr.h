@@ -1000,9 +1000,9 @@ const u8 gAerodactylPokedexText[] = _(
 const u8 gAerodactylPokedexTextUnused[] = _("");
 
 const u8 gSnorlaxPokedexText[] = _(
-    "It is not satisfied unless it eats over 880\n"
-    "pounds of food every day. When it is done\n"
-    "eating, it goes promptly to sleep.");
+    "Passa o dia atrás de mel. De barriga\n"
+    "cheia, deita com o pote em cima dela e\n"
+    "dorme, mesmo no meio da estrada.");
 
 const u8 gSnorlaxPokedexTextUnused[] = _("");
 

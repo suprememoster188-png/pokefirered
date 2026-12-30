@@ -717,8 +717,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SNORLAX] =
     {
-        .size = MON_COORDS_SIZE(64, 48),
-        .y_offset = 11,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_ARTICUNO] =
     {

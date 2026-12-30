@@ -1861,13 +1861,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SNORLAX] =
     {
-        .categoryName = _("SLEEPING"),
-        .height = 21,
-        .weight = 4600,
+        .categoryName = _("MELADO"),
+        .height = 22,
+        .weight = 3800,
         .description = gSnorlaxPokedexText,
         .unusedDescription = gSnorlaxPokedexTextUnused,
-        .pokemonScale = 275,
-        .pokemonOffset = 1,
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
         .trainerScale = 408,
         .trainerOffset = 7,
     },

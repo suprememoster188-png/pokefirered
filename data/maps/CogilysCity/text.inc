@@ -57,7 +57,7 @@ CogilysCity_Text_Beauty::
 	.string "guarda o seu time em um código!$"
 
 CogilysCity_Text_FatMan::
-	.string "O SNORLAX dormiu no jardim de\n"
+	.string "O MELURSO dormiu no jardim de\n"
 	.string "novo... Ninguém tem coragem de\l"
 	.string "acordar.$"
 
@@ -75,7 +75,7 @@ CogilysCity_Text_Meowth::
 	.string "CAWBY: Có?$"
 
 CogilysCity_Text_Snorlax::
-	.string "SNORLAX: Zzz... Zzz...$"
+	.string "MELURSO: Zzz... Zzz...$"
 
 CogilysCity_Text_Psyduck::
 	.string "PSYDUCK: Psy...? Ai!$"
