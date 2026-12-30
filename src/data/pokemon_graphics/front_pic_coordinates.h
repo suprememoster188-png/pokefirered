@@ -1592,13 +1592,13 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_BALTOY] =
     {
-        .size = MON_COORDS_SIZE(40, 40),
-        .y_offset = 16,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_CLAYDOL] =
     {
-        .size = MON_COORDS_SIZE(56, 64),
-        .y_offset = 6,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 1,
     },
     [SPECIES_NOSEPASS] =
     {

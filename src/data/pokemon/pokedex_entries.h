@@ -4461,26 +4461,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BALTOY] =
     {
-        .categoryName = _("CLAY DOLL"),
-        .height = 5,
-        .weight = 215,
+        .categoryName = _("ROCHA"),
+        .height = 12,
+        .weight = 1450,
         .description = gBaltoyPokedexText,
         .unusedDescription = gBaltoyPokedexTextUnused,
-        .pokemonScale = 384,
-        .pokemonOffset = 18,
+        .pokemonScale = 310,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -3,
     },
 
     [NATIONAL_DEX_CLAYDOL] =
     {
-        .categoryName = _("CLAY DOLL"),
-        .height = 18,
-        .weight = 1080,
+        .categoryName = _("PLANETA"),
+        .height = 24,
+        .weight = 4800,
         .description = gClaydolPokedexText,
         .unusedDescription = gClaydolPokedexTextUnused,
         .pokemonScale = 256,
-        .pokemonOffset = 3,
+        .pokemonOffset = 0,
         .trainerScale = 280,
         .trainerOffset = 0,
     },

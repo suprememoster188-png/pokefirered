@@ -2412,16 +2412,16 @@ const u8 gCrawdauntPokedexText[] = _(
 const u8 gCrawdauntPokedexTextUnused[] = _("");
 
 const u8 gBaltoyPokedexText[] = _(
-    "It was discovered in ancient ruins.\n"
-    "While moving, it constantly spins. It\n"
-    "stands on one foot even when asleep.");
+    "Caiu do céu dentro de uma rocha. Tem\n"
+    "uma montanha nas costas e um anel frio\n"
+    "que gira sem parar em volta do corpo.");
 
 const u8 gBaltoyPokedexTextUnused[] = _("");
 
 const u8 gClaydolPokedexText[] = _(
-    "It appears to have been born from clay\n"
-    "dolls made by ancient people. It uses\n"
-    "telekinesis to float and move.");
+    "Um pequeno planeta vivo. As luas presas\n"
+    "no anel vigiam tudo em volta. Ele flutua\n"
+    "no escuro das cavernas mais fundas.");
 
 const u8 gClaydolPokedexTextUnused[] = _("");
 
