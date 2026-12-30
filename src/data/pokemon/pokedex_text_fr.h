@@ -188,16 +188,16 @@ const u8 gRaichuPokedexText[] = _(
 const u8 gRaichuPokedexTextUnused[] = _("");
 
 const u8 gSandshrewPokedexText[] = _(
-    "It burrows and lives underground.\n"
-    "If threatened, it curls itself up into a\n"
-    "ball for protection.");
+    "Nasceu sob a lua cheia e leva uma\n"
+    "lua nas costas. A estrela da cauda\n"
+    "brilha quando ele está feliz.");
 
 const u8 gSandshrewPokedexTextUnused[] = _("");
 
 const u8 gSandslashPokedexText[] = _(
-    "It is adept at attacking with the spines\n"
-    "on its back and its sharp claws while\n"
-    "quickly scurrying about.");
+    "Cada cratera do casco é a marca de\n"
+    "uma batalha. Nas noites sem lua, é o\n"
+    "casco dele que clareia o deserto.");
 
 const u8 gSandslashPokedexTextUnused[] = _("");
 

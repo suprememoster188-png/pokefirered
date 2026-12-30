@@ -353,26 +353,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SANDSHREW] =
     {
-        .categoryName = _("MOUSE"),
+        .categoryName = _("LUA"),
         .height = 6,
-        .weight = 120,
+        .weight = 350,
         .description = gSandshrewPokedexText,
         .unusedDescription = gSandshrewPokedexTextUnused,
         .pokemonScale = 370,
-        .pokemonOffset = 15,
+        .pokemonOffset = 14,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_SANDSLASH] =
     {
-        .categoryName = _("MOUSE"),
-        .height = 10,
-        .weight = 295,
+        .categoryName = _("LUNAR"),
+        .height = 18,
+        .weight = 2600,
         .description = gSandslashPokedexText,
         .unusedDescription = gSandslashPokedexTextUnused,
-        .pokemonScale = 341,
-        .pokemonOffset = 10,
+        .pokemonScale = 262,
+        .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

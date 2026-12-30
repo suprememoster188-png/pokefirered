@@ -137,13 +137,13 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_SANDSHREW] =
     {
-        .size = MON_COORDS_SIZE(40, 48),
-        .y_offset = 11,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_SANDSLASH] =
     {
-        .size = MON_COORDS_SIZE(56, 56),
-        .y_offset = 6,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_NIDORAN_F] =
     {
