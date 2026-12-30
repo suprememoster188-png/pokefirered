@@ -641,6 +641,8 @@ static void Task_EvolutionScene(u8 taskId)
     if (!IsNationalPokedexEnabled()
         && gTasks[taskId].tState == EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_KIRLIA // Conchelle and Batoncha
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_GARDEVOIR
         && gTasks[taskId].tPostEvoSpecies != SPECIES_GROVYLE // Mokutopusu and Jukanopusu
         && gTasks[taskId].tPostEvoSpecies != SPECIES_SCEPTILE
         && gTasks[taskId].tPostEvoSpecies != SPECIES_MANECTRIC // SRI2, Katanask, Angel King, Ferrolox, Karvinet, Xumora and the evolutions of Xilo and Zafo are always allowed
@@ -1113,6 +1115,8 @@ static void Task_TradeEvolutionScene(u8 taskId)
     if (!IsNationalPokedexEnabled()
         && gTasks[taskId].tState == T_EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_KIRLIA // Conchelle and Batoncha
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_GARDEVOIR
         && gTasks[taskId].tPostEvoSpecies != SPECIES_GROVYLE // Mokutopusu and Jukanopusu
         && gTasks[taskId].tPostEvoSpecies != SPECIES_SCEPTILE
         && gTasks[taskId].tPostEvoSpecies != SPECIES_MANECTRIC // SRI2, Katanask, Angel King, Ferrolox, Karvinet, Xumora and the evolutions of Xilo and Zafo are always allowed

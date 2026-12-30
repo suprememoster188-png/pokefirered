@@ -1971,23 +1971,23 @@ const u8 gPelipperPokedexText[] = _(
 const u8 gPelipperPokedexTextUnused[] = _("");
 
 const u8 gRaltsPokedexText[] = _(
-    "It is highly attuned to the emotions of\n"
-    "people and POKéMON. It hides if it senses\n"
-    "hostility.");
+    "Um coral bebê que mora numa concha. As\n"
+    "bolhas dele cheiram a doce e deixam os\n"
+    "lábios de quem encosta cor de rosa.");
 
 const u8 gRaltsPokedexTextUnused[] = _("");
 
 const u8 gKirliaPokedexText[] = _(
-    "The cheerful spirit of its TRAINER gives\n"
-    "it energy for its psychokinetic power.\n"
-    "It spins and dances when happy.");
+    "Esconde um dos olhos atrás do leque de\n"
+    "concha. Dança girando as fitas quando\n"
+    "escuta música e barulho de moedas.");
 
 const u8 gKirliaPokedexTextUnused[] = _("");
 
 const u8 gGardevoirPokedexText[] = _(
-    "It has the power to predict the future.\n"
-    "Its power peaks when it is protecting its\n"
-    "TRAINER.");
+    "O batom da cabeça nunca acaba. Dizem\n"
+    "que quem ganha um beijo dele tem sorte\n"
+    "nos jogos pelo resto do dia.");
 
 const u8 gGardevoirPokedexTextUnused[] = _("");
 

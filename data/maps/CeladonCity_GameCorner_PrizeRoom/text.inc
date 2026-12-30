@@ -1,6 +1,8 @@
 CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon::
-    .string "I sure do fancy that PORYGON!\n"
-    .string "But, it's hard to win at slots!$"
+    .string "Já viu o CORALIM? É um bebê coral\n"
+    .string "que mora numa concha rosa!\p"
+    .string "Ele não aparece em mato nem no mar.\n"
+    .string "Só dá pra ganhar aqui no cassino!$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday::
     .string "Gahaha! I raked it in today!\n"

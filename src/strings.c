@@ -487,6 +487,7 @@ const u8 gText_Lemonade[] = _("LIMONADA");
 const u8 gText_Coins_2[] = _("COINS");
 const u8 gText_Bicycle_Price[] = _("BICICLETA{CLEAR_TO 0x49}{FONT_SMALL}¥1,000,000");
 const u8 gText_NoThanks[] = _("NO THANKS");
+const u8 gText_Coralim_3000Coins[] = _("CORALIM{CLEAR_TO 0x4B}{FONT_SMALL} 3,000 COINS");
 const u8 gText_Abra_180Coins[] = _("HOPPIP{CLEAR_TO 0x55}{FONT_SMALL} 180 COINS");
 const u8 gText_Clefairy_500Coins[] = _("CLEFAIRY{CLEAR_TO 0x55}{FONT_SMALL} 500 COINS");
 const u8 gText_Dratini_2800Coins[] = _("DRATINI{CLEAR_TO 0x4B}{FONT_SMALL} 2,800 COINS");

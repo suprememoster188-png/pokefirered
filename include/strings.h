@@ -765,6 +765,7 @@ extern const u8 gText_SodaPop[];
 extern const u8 gText_Lemonade[];
 extern const u8 gText_Bicycle_Price[];
 extern const u8 gText_NoThanks[];
+extern const u8 gText_Coralim_3000Coins[];
 extern const u8 gText_Abra_180Coins[];
 extern const u8 gText_Clefairy_500Coins[];
 extern const u8 gText_Dratini_2800Coins[];

@@ -1962,18 +1962,18 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_RALTS] =
     {
-        .size = MON_COORDS_SIZE(24, 40),
-        .y_offset = 15,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_KIRLIA] =
     {
-        .size = MON_COORDS_SIZE(32, 56),
-        .y_offset = 6,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_GARDEVOIR] =
     {
-        .size = MON_COORDS_SIZE(56, 64),
-        .y_offset = 1,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_BAGON] =
     {

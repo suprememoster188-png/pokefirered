@@ -412,7 +412,7 @@ static const u16 sSafariMons[] =
 static const u16 sStrongMons[] =
 {
     SPECIES_DRATINI, SPECIES_LARVITAR, SPECIES_BAGON, SPECIES_BELDUM, SPECIES_GASTLY, SPECIES_ABRA, SPECIES_MAGIKARP,
-    SPECIES_ARON, SPECIES_RALTS,
+    SPECIES_ARON,
 };
 
 static const u16 sStrongMonsLate[] = // Joins the list above from level 30 on
