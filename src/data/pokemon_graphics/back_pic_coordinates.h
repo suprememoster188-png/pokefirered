@@ -1387,18 +1387,18 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_TREECKO] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 6,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_GROVYLE] =
     {
-        .size = MON_COORDS_SIZE(64, 48),
-        .y_offset = 8,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 4,
     },
     [SPECIES_SCEPTILE] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 1,
+        .y_offset = 5,
     },
     [SPECIES_TORCHIC] =
     {

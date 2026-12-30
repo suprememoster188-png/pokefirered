@@ -1493,9 +1493,9 @@
                 "species": "SPECIES_NIDORAN_M"
               },
               {
-                "min_level": 24,
+                "min_level": 22,
                 "max_level": 24,
-                "species": "SPECIES_EXEGGCUTE"
+                "species": "SPECIES_TREECKO"
               },
               {
                 "min_level": 25,
@@ -1648,8 +1648,8 @@
               },
               {
                 "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_EXEGGCUTE"
+                "max_level": 25,
+                "species": "SPECIES_TREECKO"
               },
               {
                 "min_level": 25,
@@ -1806,9 +1806,9 @@
                 "species": "SPECIES_EXEGGCUTE"
               },
               {
-                "min_level": 27,
+                "min_level": 25,
                 "max_level": 27,
-                "species": "SPECIES_EXEGGCUTE"
+                "species": "SPECIES_TREECKO"
               },
               {
                 "min_level": 23,
@@ -1960,9 +1960,9 @@
                 "species": "SPECIES_EXEGGCUTE"
               },
               {
-                "min_level": 27,
+                "min_level": 25,
                 "max_level": 27,
-                "species": "SPECIES_EXEGGCUTE"
+                "species": "SPECIES_TREECKO"
               },
               {
                 "min_level": 23,

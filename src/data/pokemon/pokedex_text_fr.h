@@ -1775,23 +1775,23 @@ const u8 gCelebiPokedexText[] = _(
 const u8 gCelebiPokedexTextUnused[] = _("");
 
 const u8 gTreeckoPokedexText[] = _(
-    "It quickly scales even vertical walls.\n"
-    "It senses humidity with its tail to predict\n"
-    "the next day's weather.");
+    "Os brotos do pescoço crescem quando ele\n"
+    "toma sol. Dá cabeçada em tudo que acha\n"
+    "pela frente, até em pedra.");
 
 const u8 gTreeckoPokedexTextUnused[] = _("");
 
 const u8 gGrovylePokedexText[] = _(
-    "Its strongly developed thigh muscles\n"
-    "give it astounding agility and jumping\n"
-    "performance.");
+    "Sua máscara é de casca de árvore dura\n"
+    "como pedra. Descansa coberto de folhas\n"
+    "e parece uma moita com chifres.");
 
 const u8 gGrovylePokedexTextUnused[] = _("");
 
 const u8 gSceptilePokedexText[] = _(
-    "The leaves on its forelegs are as sharp\n"
-    "as swords. It agilely leaps about the\n"
-    "branches of trees to strike.");
+    "Carrega uma floresta nas costas. Quando\n"
+    "ele corre, o chão treme e as árvores\n"
+    "antigas se curvam para ele passar.");
 
 const u8 gSceptilePokedexTextUnused[] = _("");
 
