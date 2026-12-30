@@ -3603,13 +3603,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SWELLOW] =
     {
-        .categoryName = _("SWALLOW"),
-        .height = 7,
-        .weight = 198,
+        .categoryName = _("VENTANIA"),
+        .height = 11,
+        .weight = 185,
         .description = gSwellowPokedexText,
         .unusedDescription = gSwellowPokedexTextUnused,
-        .pokemonScale = 428,
-        .pokemonOffset = 13,
+        .pokemonScale = 320,
+        .pokemonOffset = 8,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

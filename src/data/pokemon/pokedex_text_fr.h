@@ -1950,9 +1950,9 @@ const u8 gTaillowPokedexText[] = _(
 const u8 gTaillowPokedexTextUnused[] = _("");
 
 const u8 gSwellowPokedexText[] = _(
-    "If its two tail feathers are standing at\n"
-    "attention, it is proof of good health.\n"
-    "It soars elegantly in the sky.");
+    "Passa o dia inteiro no ar e só desce\n"
+    "para comer. Seus olhos vermelhos veem\n"
+    "uma semente a quilômetros dali.");
 
 const u8 gSwellowPokedexTextUnused[] = _("");
 
