@@ -25,6 +25,7 @@ PokemonTower_6F_EventScript_DefeatedMarowakGhost::
 	waitmoncry
 	msgbox PokemonTower_6F_Text_MothersSpiritWasCalmed
 	setvar VAR_MAP_SCENE_POKEMON_TOWER_6F, 1
+	clearflag FLAG_TOWER_CURSE
 	releaseall
 	end
 

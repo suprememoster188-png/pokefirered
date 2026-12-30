@@ -19,6 +19,7 @@
 #include "overworld.h"
 #include "renewable_hidden_items.h"
 #include "quest_log.h"
+#include "random.h"
 #include "safari_zone.h"
 #include "script.h"
 #include "start_menu.h"
@@ -56,6 +57,7 @@ static bool8 TryStartMiscWalkingScripts(u16 metatileBehavior);
 static bool8 TryStartStepCountScript(u16 metatileBehavior);
 static void UpdateHappinessStepCounter(void);
 static bool8 UpdatePoisonStepCounter(void);
+static void UpdateTowerCurse(void);
 static bool8 CheckStandardWildEncounter(u32 metatileAttributes);
 static bool8 TrySetUpWalkIntoSignpostScript(struct MapPosition * position, u16 metatileBehavior, u8 playerDirection);
 static void SetUpWalkIntoSignScript(const u8 *script, u8 playerDirection);
@@ -662,7 +664,8 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
             ScriptContext_SetupScript(EventScript_VsSeekerChargingDone);
             return TRUE;
         }
-        else if (UpdatePoisonStepCounter() == TRUE)
+        UpdateTowerCurse();
+        if (UpdatePoisonStepCounter() == TRUE)
         {
             ScriptContext_SetupScript(EventScript_FieldPoison);
             return TRUE;
@@ -677,6 +680,37 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
     if (SafariZoneTakeStep() == TRUE)
         return TRUE;
     return FALSE;
+}
+
+#define TOWER_CURSE_STEPS 20
+
+// Pokemon Tower's curse: every few steps the whole party silently loses 2-3 HP.
+// There is no sound, flash or message, and it never makes a Pokemon faint.
+static void UpdateTowerCurse(void)
+{
+    u32 i;
+    u16 *steps;
+
+    if (!FlagGet(FLAG_TOWER_CURSE))
+        return;
+    steps = GetVarPointer(VAR_TOWER_CURSE_STEPS);
+    if (++(*steps) < TOWER_CURSE_STEPS)
+        return;
+    *steps = 0;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gPlayerParty[i];
+        u16 hp, loss;
+
+        if (!GetMonData(mon, MON_DATA_SANITY_HAS_SPECIES) || GetMonData(mon, MON_DATA_SANITY_IS_EGG))
+            continue;
+        hp = GetMonData(mon, MON_DATA_HP);
+        if (hp <= 1)
+            continue;
+        loss = 2 + Random() % 2;
+        hp = (hp > loss) ? hp - loss : 1;
+        SetMonData(mon, MON_DATA_HP, &hp);
+    }
 }
 
 static void Unref_ClearHappinessStepCounter(void)

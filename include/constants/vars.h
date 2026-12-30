@@ -199,7 +199,7 @@
 #define VAR_0x4091                 0x4091
 #define VAR_0x4092                 0x4092
 #define VAR_0x4093                 0x4093
-#define VAR_0x4094                 0x4094
+#define VAR_TOWER_CURSE_STEPS      0x4094
 #define VAR_0x4095                 0x4095
 #define VAR_0x4096                 0x4096
 #define VAR_0x4097                 0x4097

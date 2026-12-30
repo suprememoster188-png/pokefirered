@@ -4,6 +4,12 @@ PokemonTower_1F_MapScripts::
 
 PokemonTower_1F_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_POKEMON_TOWER_1F
+	@ Entering without the SILPH SCOPE silently curses the player until CUBONE's mother is calmed.
+	goto_if_ge VAR_MAP_SCENE_POKEMON_TOWER_6F, 1, PokemonTower_1F_OnTransitionEnd
+	checkitem ITEM_SILPH_SCOPE
+	goto_if_eq VAR_RESULT, TRUE, PokemonTower_1F_OnTransitionEnd
+	setflag FLAG_TOWER_CURSE
+PokemonTower_1F_OnTransitionEnd::
 	end
 
 PokemonTower_1F_EventScript_Channeler::
