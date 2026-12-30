@@ -886,13 +886,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MACHAMP] =
     {
-        .categoryName = _("SUPERPOWER"),
-        .height = 16,
-        .weight = 1300,
+        .categoryName = _("LENDA"),
+        .height = 19,
+        .weight = 620,
         .description = gMachampPokedexText,
         .unusedDescription = gMachampPokedexTextUnused,
-        .pokemonScale = 278,
-        .pokemonOffset = 2,
+        .pokemonScale = 262,
+        .pokemonOffset = 1,
         .trainerScale = 283,
         .trainerOffset = 0,
     },

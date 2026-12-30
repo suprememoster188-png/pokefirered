@@ -343,7 +343,7 @@ const struct MonCoords gMonFrontPicCoords[] =
     [SPECIES_MACHAMP] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 3,
+        .y_offset = 0,
     },
     [SPECIES_BELLSPROUT] =
     {

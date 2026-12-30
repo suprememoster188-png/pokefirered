@@ -475,9 +475,9 @@ const u8 gMachokePokedexText[] = _(
 const u8 gMachokePokedexTextUnused[] = _("");
 
 const u8 gMachampPokedexText[] = _(
-    "Its four ruggedly developed arms can\n"
-    "launch a flurry of 1,000 punches in just\n"
-    "two seconds.");
+    "Reza a lenda que dança à noite para\n"
+    "encantar rapazes. Quem a segue pela\n"
+    "névoa tem o corpo devorado por ela.");
 
 const u8 gMachampPokedexTextUnused[] = _("");
 

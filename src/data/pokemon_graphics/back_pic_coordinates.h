@@ -342,8 +342,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_MACHAMP] =
     {
-        .size = MON_COORDS_SIZE(48, 56),
-        .y_offset = 4,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_BELLSPROUT] =
     {
