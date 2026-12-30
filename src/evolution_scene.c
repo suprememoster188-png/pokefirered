@@ -641,6 +641,7 @@ static void Task_EvolutionScene(u8 taskId)
     if (!IsNationalPokedexEnabled()
         && gTasks[taskId].tState == EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_CROBAT // Quimorcego
         && gTasks[taskId].tPostEvoSpecies != SPECIES_CLAYDOL // Mightior
         && gTasks[taskId].tPostEvoSpecies != SPECIES_KIRLIA // Conchelle and Batoncha
         && gTasks[taskId].tPostEvoSpecies != SPECIES_GARDEVOIR
@@ -1116,6 +1117,7 @@ static void Task_TradeEvolutionScene(u8 taskId)
     if (!IsNationalPokedexEnabled()
         && gTasks[taskId].tState == T_EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_CROBAT // Quimorcego
         && gTasks[taskId].tPostEvoSpecies != SPECIES_CLAYDOL // Mightior
         && gTasks[taskId].tPostEvoSpecies != SPECIES_KIRLIA // Conchelle and Batoncha
         && gTasks[taskId].tPostEvoSpecies != SPECIES_GARDEVOIR

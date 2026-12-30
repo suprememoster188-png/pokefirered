@@ -535,22 +535,22 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ZUBAT] =
     {
-        .categoryName = _("BAT"),
+        .categoryName = _("PINGO"),
         .height = 8,
         .weight = 75,
         .description = gZubatPokedexText,
         .unusedDescription = gZubatPokedexTextUnused,
         .pokemonScale = 355,
-        .pokemonOffset = -4,
+        .pokemonOffset = -2,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_GOLBAT] =
     {
-        .categoryName = _("BAT"),
-        .height = 16,
-        .weight = 550,
+        .categoryName = _("CHIFRE"),
+        .height = 14,
+        .weight = 420,
         .description = gGolbatPokedexText,
         .unusedDescription = gGolbatPokedexTextUnused,
         .pokemonScale = 291,
@@ -2199,13 +2199,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CROBAT] =
     {
-        .categoryName = _("BAT"),
+        .categoryName = _("QUIMERA"),
         .height = 18,
-        .weight = 750,
+        .weight = 850,
         .description = gCrobatPokedexText,
         .unusedDescription = gCrobatPokedexTextUnused,
-        .pokemonScale = 279,
-        .pokemonOffset = -1,
+        .pokemonScale = 270,
+        .pokemonOffset = 1,
         .trainerScale = 313,
         .trainerOffset = 2,
     },

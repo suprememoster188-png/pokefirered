@@ -207,13 +207,13 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_ZUBAT] =
     {
-        .size = MON_COORDS_SIZE(56, 48),
-        .y_offset = 11,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_GOLBAT] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 6,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_ODDISH] =
     {
@@ -847,8 +847,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_CROBAT] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 5,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_CHINCHOU] =
     {

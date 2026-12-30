@@ -76,7 +76,7 @@ Route25_Text_FranklinDefeat::
 
 Route25_Text_FranklinPostBattle::
     .string "Drat!\n"
-    .string "A ZUBAT bit me back in that cave.$"
+    .string "A VAMPINGO bit me back in that cave.$"
 
 Route25_Text_NobIntro::
     .string "I'm off to see a POKéMANIAC's\n"

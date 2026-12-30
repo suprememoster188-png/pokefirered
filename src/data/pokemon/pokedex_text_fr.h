@@ -286,16 +286,16 @@ const u8 gWigglytuffPokedexText[] = _(
 const u8 gWigglytuffPokedexTextUnused[] = _("");
 
 const u8 gZubatPokedexText[] = _(
-    "It has no eyes. Instead, it relies on\n"
-    "its ultrasonic cries for echo location to\n"
-    "flit about in darkness.");
+    "Vive pendurado de cabeça para baixo.\n"
+    "Chupa só uma gotinha de sangue por\n"
+    "noite, do tamanho de um pingo.");
 
 const u8 gZubatPokedexTextUnused[] = _("");
 
 const u8 gGolbatPokedexText[] = _(
-    "It clamps down on its prey with needle-\n"
-    "sharp fangs and drains over 10 ounces of\n"
-    "blood in one gulp.");
+    "A ponta da cauda virou chifre. Ele\n"
+    "espeta a presa no escuro e some antes\n"
+    "que alguém ouça as asas.");
 
 const u8 gGolbatPokedexTextUnused[] = _("");
 
@@ -1187,9 +1187,9 @@ const u8 gAriadosPokedexText[] = _(
 const u8 gAriadosPokedexTextUnused[] = _("");
 
 const u8 gCrobatPokedexText[] = _(
-    "The development of wings on its legs\n"
-    "enables it to fly fast but also makes it\n"
-    "tough to stop and rest.");
+    "Mistura de morcego, ave e dragão. Voa\n"
+    "em noites sem lua, e seu grito apaga\n"
+    "todas as lanternas da caverna.");
 
 const u8 gCrobatPokedexTextUnused[] = _("");
 
