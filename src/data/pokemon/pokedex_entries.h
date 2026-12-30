@@ -4708,13 +4708,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GLALIE] =
     {
-        .categoryName = _("FACE"),
-        .height = 18,
-        .weight = 2565,
+        .categoryName = _("NEVASCA"),
+        .height = 21,
+        .weight = 1850,
         .description = gGlaliePokedexText,
         .unusedDescription = gGlaliePokedexTextUnused,
         .pokemonScale = 256,
-        .pokemonOffset = 3,
+        .pokemonOffset = 2,
         .trainerScale = 344,
         .trainerOffset = 2,
     },

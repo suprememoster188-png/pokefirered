@@ -2545,9 +2545,9 @@ const u8 gSnoruntPokedexText[] = _(
 const u8 gSnoruntPokedexTextUnused[] = _("");
 
 const u8 gGlaliePokedexText[] = _(
-    "It has a body of ice that won't melt,\n"
-    "even with fire. It can instantly freeze\n"
-    "moisture in the atmosphere.");
+    "Um gigante de neve que vive no alto\n"
+    "das montanhas. Seu punho de cristal\n"
+    "de gelo nunca derrete, nem no fogo.");
 
 const u8 gGlaliePokedexTextUnused[] = _("");
 

@@ -335,3 +335,5 @@ const u16 gObjectEventPal_LooseBugmite[] = INCBIN_U16("graphics/object_events/pa
 const u16 gObjectEventPic_LooseBugmite[] = INCBIN_U16("graphics/object_events/pics/pokemon/loose_bugmite.4bpp");
 const u16 gObjectEventPal_LooseCranileon[] = INCBIN_U16("graphics/object_events/palettes/loose_cranileon.gbapal");
 const u16 gObjectEventPic_LooseCranileon[] = INCBIN_U16("graphics/object_events/pics/pokemon/loose_cranileon.4bpp");
+const u16 gObjectEventPal_LooseSnoalem[] = INCBIN_U16("graphics/object_events/palettes/loose_snoalem.gbapal");
+const u16 gObjectEventPic_LooseSnoalem[] = INCBIN_U16("graphics/object_events/pics/pokemon/loose_snoalem.4bpp");

@@ -183,3 +183,41 @@ MonteBilpopo_Text_SittingHiker::
 	.string "Ele não é meu, não. Ele é livre! Eu\n"
 	.string "só trago o lanche.$"
 
+MonteBilpopo_Text_NevilTooEarly::
+	.string "NEVIL: Brrr! Este é o SNOALEM. Ele\n"
+	.string "desceu comigo do alto da montanha.\p"
+	.string "Ele é muito forte! Só entrego para\n"
+	.string "quem tiver 6 INSÍGNIAS. Volta\l"
+	.string "depois, tá?$"
+
+MonteBilpopo_Text_NevilOffer::
+	.string "NEVIL: Brrr! O SNOALEM é meu amigo,\n"
+	.string "mas eu estou congelando aqui!\p"
+	.string "Eu quero um POKéMON de fogo para me\n"
+	.string "esquentar. Tem que ser um\l"
+	.string "XILACANTO!\p"
+	.string "Quer trocar um XILACANTO pelo meu\n"
+	.string "SNOALEM?$"
+
+MonteBilpopo_Text_NevilDecline::
+	.string "NEVIL: Tudo bem... Atchim! Se mudar\n"
+	.string "de ideia, eu estou aqui no frio.$"
+
+MonteBilpopo_Text_NevilWrongMon::
+	.string "NEVIL: Ei, esse não é um XILACANTO!\p"
+	.string "O XILO vive aqui no monte. Treina\n"
+	.string "ele até o nível 16 e volta aqui!$"
+
+MonteBilpopo_Text_NevilThanks::
+	.string "NEVIL: Ahhh, que quentinho! Muito\n"
+	.string "obrigado, {PLAYER}!\p"
+	.string "Cuida bem do SNOALEM. E não abraça\n"
+	.string "ele sem casaco!$"
+
+MonteBilpopo_Text_NevilAfter::
+	.string "NEVIL: O XILACANTO me esquenta todo\n"
+	.string "dia! E o SNOALEM, está bem?$"
+
+MonteBilpopo_Text_Snoalem::
+	.string "SNOALEM: Snooo... O ar em volta dele\n"
+	.string "está gelado!$"

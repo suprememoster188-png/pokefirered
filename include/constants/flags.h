@@ -230,7 +230,7 @@
 #define FLAG_0x0D4               0x0D4
 #define FLAG_0x0D5               0x0D5
 #define FLAG_0x0D6               0x0D6
-#define FLAG_0x0D7               0x0D7
+#define FLAG_DID_SNOALEM_TRADE   0x0D7
 #define FLAG_0x0D8               0x0D8
 #define FLAG_0x0D9               0x0D9
 #define FLAG_0x0DA               0x0DA

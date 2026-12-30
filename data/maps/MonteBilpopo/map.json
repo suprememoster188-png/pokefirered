@@ -177,6 +177,35 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "MonteBilpopo_EventScript_SittingHiker",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_CAMPER",
+      "x": 38,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MonteBilpopo_EventScript_Nevil",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BILPOPO_SNOALEM",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_LOOSE_SNOALEM",
+      "x": 40,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MonteBilpopo_EventScript_Snoalem",
+      "flag": "FLAG_DID_SNOALEM_TRADE"
     }
   ],
   "warp_events": [

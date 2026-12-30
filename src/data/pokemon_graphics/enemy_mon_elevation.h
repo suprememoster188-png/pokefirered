@@ -42,7 +42,6 @@ const u8 gEnemyMonElevation[NUM_SPECIES] =
     [SPECIES_BALTOY] = 4,
     [SPECIES_CLAYDOL] = 10,
     [SPECIES_FLYGON] = 7,
-    [SPECIES_GLALIE] = 12,
     [SPECIES_LUNATONE] = 13,
     [SPECIES_SOLROCK] = 4,
     [SPECIES_SWABLU] = 12,

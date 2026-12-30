@@ -1737,8 +1737,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_GLALIE] =
     {
-        .size = MON_COORDS_SIZE(56, 48),
-        .y_offset = 10,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 3,
     },
     [SPECIES_LUNATONE] =
     {

@@ -231,6 +231,51 @@ MonteBilpopo_EventScript_Girl::
 	msgbox MonteBilpopo_Text_Girl, MSGBOX_NPC
 	end
 
+MonteBilpopo_EventScript_Nevil::
+	lock
+	faceplayer
+	goto_if_set FLAG_DID_SNOALEM_TRADE, MonteBilpopo_EventScript_NevilAfter
+	special Cogilys_CountBadges
+	goto_if_lt VAR_RESULT, 6, MonteBilpopo_EventScript_NevilTooEarly
+	setvar VAR_0x8008, INGAME_TRADE_SNOALEM
+	call EventScript_GetInGameTradeSpeciesInfo
+	msgbox MonteBilpopo_Text_NevilOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MonteBilpopo_EventScript_NevilDecline
+	call EventScript_ChooseMonForInGameTrade
+	goto_if_ge VAR_0x8004, PARTY_SIZE, MonteBilpopo_EventScript_NevilDecline
+	call EventScript_GetInGameTradeSpecies
+	goto_if_ne VAR_RESULT, VAR_0x8009, MonteBilpopo_EventScript_NevilWrongMon
+	removeobject LOCALID_BILPOPO_SNOALEM
+	call EventScript_DoInGameTrade
+	msgbox MonteBilpopo_Text_NevilThanks
+	setflag FLAG_DID_SNOALEM_TRADE
+	release
+	end
+
+MonteBilpopo_EventScript_NevilTooEarly::
+	msgbox MonteBilpopo_Text_NevilTooEarly
+	release
+	end
+
+MonteBilpopo_EventScript_NevilDecline::
+	msgbox MonteBilpopo_Text_NevilDecline
+	release
+	end
+
+MonteBilpopo_EventScript_NevilWrongMon::
+	msgbox MonteBilpopo_Text_NevilWrongMon
+	release
+	end
+
+MonteBilpopo_EventScript_NevilAfter::
+	msgbox MonteBilpopo_Text_NevilAfter
+	release
+	end
+
+MonteBilpopo_EventScript_Snoalem::
+	msgbox MonteBilpopo_Text_Snoalem, MSGBOX_NPC
+	end
+
 MonteBilpopo_EventScript_Hiker::
 	msgbox MonteBilpopo_Text_Hiker, MSGBOX_NPC
 	end

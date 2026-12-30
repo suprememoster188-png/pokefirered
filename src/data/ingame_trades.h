@@ -178,6 +178,22 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_PONYTA
+    },
+    [INGAME_TRADE_SNOALEM] = 
+    {
+        .nickname = _("SNOALEM"),
+        .species = SPECIES_GLALIE,
+        .ivs = {25, 25, 25, 18, 18, 22},
+        .abilityNum = 0,
+        .otId = 36042,
+        .conditions = {5, 5, 5, 5, 30},
+        .personality = 0,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .mailNum = 255,
+        .otName = _("NEVIL"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_COMBUSKEN
     }
 };
 
