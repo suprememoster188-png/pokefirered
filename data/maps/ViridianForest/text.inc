@@ -78,7 +78,7 @@ ViridianForest_Text_AvoidGrassyAreasWhenWeak::
     .string "from grassy areas!$"
 
 ViridianForest_Text_UseAntidoteForPoison::
-    .string "For poison, use ANTIDOTE!\n"
+    .string "For poison, use ANTÍDOTO!\n"
     .string "Get it at POKéMON MARTS!$"
 
 ViridianForest_Text_ContactOakViaPCToRatePokedex::

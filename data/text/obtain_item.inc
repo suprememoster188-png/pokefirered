@@ -21,11 +21,11 @@ Text_FoundXCoins::
 
 Text_PutCoinsAwayInCoinCase::
 	.string "{PLAYER} put the COINS away in\n"
-	.string "the COIN CASE.$"
+	.string "the PORTA-MOEDAS.$"
 
 Text_CoinCaseIsFull::
 	.string "Too bad!\n"
-	.string "The COIN CASE is full…$"
+	.string "The PORTA-MOEDAS is full…$"
 
 Text_NothingToPutThemIn::
 	.string "Too bad!\n"

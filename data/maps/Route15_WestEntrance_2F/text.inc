@@ -21,7 +21,7 @@ Route15_WestEntrance_2F_Text_ReceivedItemFromAide::
     .string "from the AIDE.$"
 
 Route15_WestEntrance_2F_Text_ExplainExpShare::
-    .string "EXP. SHARE is an item to be held\n"
+    .string "DIVIDE EXP. is an item to be held\n"
     .string "by a POKéMON.\p"
     .string "The POKéMON will receive a share\n"
     .string "of the EXP. Points without having\l"

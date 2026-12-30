@@ -75,7 +75,7 @@ VermilionCity_Text_TheShipSetSail::
     .string "The ship set sail.$"
 
 VermilionCity_Text_BoardSeagallopTriPass::
-    .string "Ah, you have a TRI-PASS.\p"
+    .string "Ah, you have a TRI-PASSE.\p"
     .string "Would you like to board\n"
     .string "a SEAGALLOP ferry?$"
 
@@ -85,18 +85,18 @@ VermilionCity_Text_Seagallop7Departing::
     .string "departing immediately.$"
 
 VermilionCity_Text_BoardSeagallopRainbowPass::
-    .string "Ah, you have a RAINBOW PASS.\p"
+    .string "Ah, you have a PASSE ARCO.\p"
     .string "Would you like to board\n"
     .string "a SEAGALLOP ferry?$"
 
 VermilionCity_Text_OhMysticTicketTakeYouToNavelRock::
-    .string "Oh! That's a MYSTICTICKET!\n"
+    .string "Oh! That's a BILH. MÍSTICO!\n"
     .string "Now that is rare.\p"
     .string "We'll be happy to take you to\n"
     .string "NAVEL ROCK anytime.$"
 
 VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland::
-    .string "Oh! That's an AURORATICKET!\n"
+    .string "Oh! That's an BILH. AURORA!\n"
     .string "Now that is rare.\p"
     .string "We'll be happy to take you to\n"
     .string "BIRTH ISLAND anytime.$"

@@ -4,7 +4,7 @@ SafariZone_West_Text_RestHouse::
 SafariZone_West_Text_PleaseFindWardensLostTeeth::
     .string "REQUEST NOTICE\p"
     .string "Please find the SAFARI WARDEN's\n"
-    .string "lost GOLD TEETH.\l"
+    .string "lost DENTADURA.\l"
     .string "They're around here somewhere.\p"
     .string "Reward offered!\n"
     .string "Contact: WARDEN$"

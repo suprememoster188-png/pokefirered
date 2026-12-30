@@ -9,10 +9,10 @@ SaffronCity_House_Text_Pidgey::
 
 SaffronCity_House_Text_GettingCopycatPokeDoll::
     .string "The COPYCAT is cute!\n"
-    .string "I'm getting her a POKé DOLL.$"
+    .string "I'm getting her a BONECO POKé.$"
 
 SaffronCity_House_Text_ExplainPPUp::
-    .string "I was given a PP UP as a gift.\p"
+    .string "I was given a MAIS PP as a gift.\p"
     .string "It's used to increase the PP of\n"
     .string "a POKéMON's move.\p"
     .string "I should use it on a powerful move\n"

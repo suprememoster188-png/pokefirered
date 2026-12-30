@@ -14,7 +14,7 @@ SilphCo_3F_Text_GruntDefeat::
 
 SilphCo_3F_Text_GruntPostBattle::
     .string "A hint? You can open doors with\n"
-    .string "a CARD KEY!$"
+    .string "a CARTÃO-CHAVE!$"
 
 SilphCo_3F_Text_JoseIntro::
     .string "I support TEAM ROCKET more than\n"

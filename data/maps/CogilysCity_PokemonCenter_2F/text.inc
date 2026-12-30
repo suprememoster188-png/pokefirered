@@ -147,7 +147,7 @@ CogilysCity_PokemonCenter_2F_Text_Galaxy2::
 	.string "Procure por elas no céu da noite.$"
 
 CogilysCity_PokemonCenter_2F_Text_Galaxy3::
-	.string "GALAXY: Dizem que a MOON STONE veio\n"
+	.string "GALAXY: Dizem que a PEDRA DA LUA veio\n"
 	.string "do espaço, dentro de um meteorito!\p"
 	.string "Por isso é mais fácil achar uma\n"
 	.string "perto do MT. MOON.$"

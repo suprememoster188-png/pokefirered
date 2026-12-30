@@ -35,7 +35,7 @@ SaffronCity_Gym_Text_ReceivedTM04FromSabrina::
     .string "SABRINA.$"
 
 SaffronCity_Gym_Text_ExplainTM04::
-    .string "TM04 is CALM MIND.\p"
+    .string "TM04 is MENTE CALMA.\p"
     .string "It makes the POKéMON concentrate\n"
     .string "to raise both SP. ATK and SP. DEF.$"
 

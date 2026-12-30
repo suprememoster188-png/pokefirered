@@ -31,7 +31,7 @@ CeladonCity_Gym_Text_ExplainRainbowBadgeTakeThis::
     .string "The RAINBOWBADGE will make\n"
     .string "POKéMON up to Lv. 50 obey.\p"
     .string "It also allows POKéMON to use\n"
-    .string "STRENGTH in and out of battle.\p"
+    .string "FORÇA in and out of battle.\p"
     .string "Please also take this with you.$"
 
 CeladonCity_Gym_Text_ReceivedTM19FromErika::
@@ -39,7 +39,7 @@ CeladonCity_Gym_Text_ReceivedTM19FromErika::
     .string "from ERIKA.$"
 
 CeladonCity_Gym_Text_ExplainTM19::
-    .string "TM19 contains GIGA DRAIN.\p"
+    .string "TM19 contains GIGA-DRENO.\p"
     .string "Half the damage it inflicts is\n"
     .string "drained to heal your POKéMON.\p"
     .string "Wouldn't you agree that it's a\n"

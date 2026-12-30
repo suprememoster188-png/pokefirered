@@ -83,7 +83,7 @@ TwoIsland_JoyfulGameCorner_Text_ThisIsForMe::
     .string "happy.$"
 
 TwoIsland_JoyfulGameCorner_Text_HandedMeteoriteToLostellesDaddy::
-    .string "{PLAYER} handed the METEORITE\n"
+    .string "{PLAYER} handed the METEORITO\n"
     .string "to LOSTELLE's daddy.$"
 
 TwoIsland_JoyfulGameCorner_Text_OhThisIsFromBill::
@@ -93,7 +93,7 @@ TwoIsland_JoyfulGameCorner_Text_OhThisIsFromBill::
     .string "I want you to have this.$"
 
 TwoIsland_JoyfulGameCorner_Text_ReceivedMoonStoneFromLostellesDaddy::
-    .string "{PLAYER} received a MOON STONE\n"
+    .string "{PLAYER} received a PEDRA DA LUA\n"
     .string "from LOSTELLE's daddy.$"
 
 TwoIsland_JoyfulGameCorner_Text_NotGoingToFitInBag::

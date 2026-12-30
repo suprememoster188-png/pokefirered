@@ -129,7 +129,7 @@ ThreeIsland_Text_ThankYouOhYourMonGotHurt::
 
 ThreeIsland_Text_GivenFullRestore::
     .string "{PLAYER} was given\n"
-    .string "a FULL RESTORE.$"
+    .string "a RESTAURA TUDO.$"
 
 ThreeIsland_Text_OhYourBagIsFull::
     .string "Oh?\n"

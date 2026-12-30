@@ -17,7 +17,7 @@ ThreeIsland_DunsparceTunnel_Text_StruckGoldThisIsForYou::
     .string "This is for you!$"
 
 ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
-    .string "That's a NUGGET!\p"
+    .string "That's a PEPITA!\p"
     .string "I can't give you any nuggets of\n"
     .string "wisdom, so that'll have to do!$"
 

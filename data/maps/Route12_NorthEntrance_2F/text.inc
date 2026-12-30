@@ -16,7 +16,7 @@ Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl::
     .string "from the little girl.$"
 
 Route12_NorthEntrance_2F_Text_ExplainTM27::
-    .string "TM27 is a move called RETURN…\p"
+    .string "TM27 is a move called RETRIBUIÇÃO…\p"
     .string "If you treat your POKéMON good,\n"
     .string "it will return your love by working\l"
     .string "its hardest in battle.$"

@@ -1,5 +1,5 @@
 CeladonCity_PokemonCenter_1F_Text_PokeFluteAwakensSleepingMons::
-    .string "A POKé FLUTE awakens sleeping\n"
+    .string "A POKé FLAUTA awakens sleeping\n"
     .string "POKéMON. You know that.\p"
     .string "It does so with a sound that only\n"
     .string "they can hear.$"

@@ -4,7 +4,7 @@ TwoIsland_House_Text_TeachMonMoveForMushroom::
     .string "POKéMON learn growing up.\p"
     .string "I'm also a mushroom maniac.\p"
     .string "Bring me two TINYMUSHROOMS,\n"
-    .string "or one BIG MUSHROOM.\p"
+    .string "or one COGUMELÃO.\p"
     .string "If you do that for me, I'll teach\n"
     .string "a move to one POKéMON.$"
 
@@ -35,7 +35,7 @@ TwoIsland_House_Text_HandedOverTwoTinyMushrooms::
 
 TwoIsland_House_Text_HandedOverOneBigMushroom::
     .string "{PLAYER} handed over one\n"
-    .string "BIG MUSHROOM in exchange.$"
+    .string "COGUMELÃO in exchange.$"
 
 TwoIsland_House_Text_NeedMushroomOrTwoToLearnMove::
     .string "If your POKéMON need to learn a\n"

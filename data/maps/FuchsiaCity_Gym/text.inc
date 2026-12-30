@@ -38,7 +38,7 @@ FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
     .string "Sealed within that TM06 lies\n"
-    .string "TOXIC!\p"
+    .string "TÓXICO!\p"
     .string "It is a secret technique dating\n"
     .string "back some four hundred years.$"
 

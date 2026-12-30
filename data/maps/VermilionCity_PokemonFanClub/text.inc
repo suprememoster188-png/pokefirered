@@ -51,17 +51,17 @@ VermilionCity_PokemonFanClub_Text_ChairmansStory::
     .string "I want you to have this!$"
 
 VermilionCity_PokemonFanClub_Text_ReceivedBikeVoucherFromChairman::
-    .string "{PLAYER} received a BIKE VOUCHER\n"
+    .string "{PLAYER} received a VALE-BIKE\n"
     .string "from the CHAIRMAN.$"
 
 VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
-    .string "Take that BIKE VOUCHER to the\n"
+    .string "Take that VALE-BIKE to the\n"
     .string "BIKE SHOP in CERULEAN CITY.\p"
-    .string "Exchange that for a BICYCLE\n"
+    .string "Exchange that for a BICICLETA\n"
     .string "free of charge!\p"
     .string "Don't worry, my favorite VISLUMBIRD\n"
     .string "will FLY me anywhere I need to go.\p"
-    .string "So, I have no need for a BICYCLE.\p"
+    .string "So, I have no need for a BICICLETA.\p"
     .string "I hope you like cycling!$"
 
 VermilionCity_PokemonFanClub_Text_ComeBackToHearStory::

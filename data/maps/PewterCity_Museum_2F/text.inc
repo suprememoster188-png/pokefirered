@@ -22,7 +22,7 @@ Text_SeismicTossTaught::
     .string "Keep it up.$"
 
 PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
-    .string "MOON STONE, huh?\p"
+    .string "PEDRA DA LUA, huh?\p"
     .string "What's so special about it?\n"
     .string "Looks like an ordinary rock to me.$"
 
@@ -50,7 +50,7 @@ PewterCity_Museum_1F_Text_SpaceShuttle::
 
 PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon::
     .string "A meteorite that fell on MT. MOON.\n"
-    .string "It is thought to be a MOON STONE.$"
+    .string "It is thought to be a PEDRA DA LUA.$"
 
 PewterCity_Museum_2F_Text_LoosePeaa01::
 	.string "PEAA01: Bip... bip... Ele acha que\n"

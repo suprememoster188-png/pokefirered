@@ -1413,7 +1413,14 @@ static void MoveSelectionDisplayMoveType(void)
     u8 *txtPtr;
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleBufferA[gActiveBattler][4]);
 
-    txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfaceType);
+    static const u8 *const sCategoryTexts[] =
+    {
+        [MOVE_CATEGORY_PHYSICAL] = gText_MoveInterfacePhysical,
+        [MOVE_CATEGORY_SPECIAL]  = gText_MoveInterfaceSpecial,
+        [MOVE_CATEGORY_STATUS]   = gText_MoveInterfaceStatus,
+    };
+
+    txtPtr = StringCopy(gDisplayedStringBattle, sCategoryTexts[gBattleMoves[moveInfo->moves[gMoveSelectionCursor[gActiveBattler]]].category]);
     *txtPtr++ = EXT_CTRL_CODE_BEGIN;
     *txtPtr++ = 6;
     *txtPtr++ = 1;

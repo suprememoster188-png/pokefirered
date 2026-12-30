@@ -11,7 +11,7 @@ Route12_FishingHouse_Text_TakeThisAndFish::
     .string "Take this and fish, young friend!$"
 
 Route12_FishingHouse_Text_ReceivedSuperRod::
-    .string "{PLAYER} received a SUPER ROD from\n"
+    .string "{PLAYER} received a SUPER VARA from\n"
     .string "the FISHING GURU's brother.$"
 
 Route12_FishingHouse_Text_IfYouCatchBigMagikarpShowMe::
@@ -32,7 +32,7 @@ Route12_FishingHouse_Text_OhThatsDisappointing::
 Route12_FishingHouse_Text_TryFishingBringMeMagikarp::
     .string "Hello there, {PLAYER}!\n"
     .string "Have you been fishing?\p"
-    .string "Try fishing with the SUPER ROD in\n"
+    .string "Try fishing with the SUPER VARA in\n"
     .string "any body of water.\p"
     .string "You'll find different POKéMON in\n"
     .string "different places.\p"

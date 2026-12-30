@@ -29,7 +29,7 @@ ThreeIsland_BerryForest_Text_LetsGoHome::
     .string "Let's go home!$"
 
 ThreeIsland_BerryForest_Text_BerryPouchIsFull::
-    .string "Your BERRY POUCH is full.\n"
+    .string "Your BOLSA BERRY is full.\n"
     .string "I guess you don't want this.$"
 
 ThreeIsland_BerryForest_Text_WelcomeToBerryForest::

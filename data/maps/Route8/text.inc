@@ -100,7 +100,7 @@ Route8_Text_JuliaDefeat::
 
 Route8_Text_JuliaPostBattle::
     .string "I read that CLEFAIRY evolves when\n"
-    .string "it's exposed to a MOON STONE.\p"
+    .string "it's exposed to a PEDRA DA LUA.\p"
     .string "I read that in a POKéMON JOURNAL.\n"
     .string "I wonder if it's true?$"
 

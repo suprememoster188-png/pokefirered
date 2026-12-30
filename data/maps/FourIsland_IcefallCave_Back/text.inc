@@ -50,7 +50,7 @@ FourIsland_IcefallCave_Back_Text_LoreleiWellDeepFreezeYou::
     .string "My LAPRAS is furious for what\n"
     .string "you've done to its friends.\p"
     .string "Go, LAPRAS!\n"
-    .string "ICE BEAM…$"
+    .string "RAIO DE GELO…$"
 
 FourIsland_IcefallCave_Back_Text_OkayRocketWareHouseFiveIsland::
     .string "Wawaah! Okay!\n"

@@ -68,7 +68,7 @@ CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "your company.\p"
     .string "I'm sure he'd welcome you if you\n"
     .string "were to visit him again.\p"
-    .string "If you have a TRI-PASS, you can\n"
+    .string "If you have a TRI-PASSE, you can\n"
     .string "always take a ferry there from\l"
     .string "VERMILION PORT.\p"
     .string "All right, thanks for your company!$"

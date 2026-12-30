@@ -22,7 +22,7 @@ CeladonCity_Text_BlewItAllAtSlots::
 CeladonCity_Text_MyTrustedPalPoliwrath::
     .string "This is my trusted pal, CRANILEON.\p"
     .string "It evolved from a BARBAFOL when\n"
-    .string "I used a WATER STONE.$"
+    .string "I used a PEDRA D’ÁGUA.$"
 
 CeladonCity_Text_Poliwrath::
     .string "CRANILEON: Crani! Leon!$"
@@ -36,9 +36,9 @@ CeladonCity_Text_KeepOutOfTeamRocketsWay::
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
     .string "TRAINER TIPS\p"
-    .string "X ACCURACY boosts the accuracy of\n"
+    .string "X PRECISÃO boosts the accuracy of\n"
     .string "techniques.\p"
-    .string "DIRE HIT jacks up the likelihood\n"
+    .string "GOLPE CERTO jacks up the likelihood\n"
     .string "of critical hits.\p"
     .string "Get your items at the CELADON\n"
     .string "DEPT. STORE!$"
@@ -61,7 +61,7 @@ CeladonCity_Text_DeptStoreSign::
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
     .string "TRAINER TIPS\p"
-    .string "GUARD SPEC. protects POKéMON\n"
+    .string "DEFESA ESPEC. protects POKéMON\n"
     .string "from status-reduction moves during\l"
     .string "battle.\p"
     .string "Get your items at the\n"
@@ -79,7 +79,7 @@ CeladonCity_Text_ScaldedTongueOnTea::
     .string "Aaaagh, ow…\n"
     .string "I scalded my tongue!\p"
     .string "This nice old lady in the MANSION\n"
-    .string "gave me some TEA.\p"
+    .string "gave me some CHÁ.\p"
     .string "But it was boiling hot!\n"
     .string "Gotta cool it to drink it.$"
 
@@ -106,7 +106,7 @@ Text_SoftboiledTaught::
 
 CeladonCity_Text_SomeoneStoleSilphScope::
     .string "Oh, what am I to do…\p"
-    .string "Someone stole our SILPH SCOPE.\p"
+    .string "Someone stole our LENTE SILPH.\p"
     .string "The thief came running this way,\n"
     .string "I'm sure of it.\p"
     .string "But I lost sight of him!\n"

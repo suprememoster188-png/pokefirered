@@ -59,12 +59,12 @@ PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
     .string "a POKéMON LAB somewhere.$"
 
 PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan::
-    .string "{PLAYER} received the OLD AMBER\n"
+    .string "{PLAYER} received the ÂMBAR ANTIGO\n"
     .string "from the man.$"
 
 PewterCity_Museum_1F_Text_GetOldAmberChecked::
     .string "Ssh!\n"
-    .string "Get the OLD AMBER checked!$"
+    .string "Get the ÂMBAR ANTIGO checked!$"
 
 PewterCity_Museum_1F_Text_DontHaveSpaceForThis::
     .string "You don't have space for this.$"

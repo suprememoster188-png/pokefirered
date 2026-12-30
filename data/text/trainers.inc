@@ -245,7 +245,7 @@ Route12_Text_ChipRematchIntro::
 	.string "Fishing is a waiting game.$"
 
 Route12_Text_JustinRematchIntro::
-	.string "Still can't find a MOON STONE…\n"
+	.string "Still can't find a PEDRA DA LUA…\n"
 	.string "Have you found one?$"
 
 Route12_Text_LucaRematchIntro::
@@ -294,7 +294,7 @@ Route13_Text_GwenRematchIntro::
 
 Route13_Text_AlmaRematchIntro::
 	.string "I cleaned out my savings and\n"
-	.string "bought more CARBOS.$"
+	.string "bought more CARBO.$"
 
 Route13_Text_PerryRematchIntro::
 	.string "I'm not going to lose this time.\n"
@@ -701,7 +701,7 @@ Route24_Text_AliRematchIntro::
 	.string "line, I was the best, wasn't I?$"
 
 Route24_Text_CaleRematchIntro::
-	.string "People call this the NUGGET\n"
+	.string "People call this the PEPITA\n"
 	.string "BRIDGE!\p"
 	.string "You've already beaten us, so you're\n"
 	.string "not allowed to take the challenge…\p"

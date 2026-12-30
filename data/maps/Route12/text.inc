@@ -12,10 +12,10 @@ Text_SnorlaxReturnedToMountains::
     .string "And returned to the mountains.$"
 
 Text_WantToUsePokeFlute::
-    .string "Want to use the POKé FLUTE?$"
+    .string "Want to use the POKé FLAUTA?$"
 
 Text_PlayedPokeFlute::
-    .string "{PLAYER} played the POKé FLUTE.$"
+    .string "{PLAYER} played the POKé FLAUTA.$"
 
 Route12_Text_NedIntro::
     .string "Yeah!\n"
@@ -41,7 +41,7 @@ Route12_Text_ChipPostBattle::
     .string "better POKéMON…$"
 
 Route12_Text_JustinIntro::
-    .string "I'm searching for a MOON STONE.\n"
+    .string "I'm searching for a PEDRA DA LUA.\n"
     .string "Have you found one?$"
 
 Route12_Text_JustinDefeat::
@@ -49,7 +49,7 @@ Route12_Text_JustinDefeat::
 
 Route12_Text_JustinPostBattle::
     .string "I could have made my POKéMON\n"
-    .string "evolve with a MOON STONE.\p"
+    .string "evolve with a PEDRA DA LUA.\p"
     .string "I would have won then, I bet.$"
 
 Route12_Text_LucaIntro::

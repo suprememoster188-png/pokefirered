@@ -184,7 +184,7 @@
 #define VAR_MAP_SCENE_FIVE_ISLAND_RESORT_GORGEOUS                              0x4084
 #define VAR_MAP_SCENE_INDIGO_PLATEAU_EXTERIOR                                  0x4085
 #define VAR_MAP_SCENE_FOUR_ISLAND                                              0x4086
-#define VAR_0x4087                                                             0x4087
+#define VAR_USED_TMS_1                 0x4087
 #define VAR_MAP_SCENE_ROCKET_WAREHOUSE                                         0x4088
 #define VAR_MAP_SCENE_SIX_ISLAND_POKEMON_CENTER_1F                             0x4089
 #define VAR_MAP_SCENE_CINNABAR_ISLAND_2                                        0x408A
@@ -196,9 +196,9 @@
 #define VAR_COGILYS_MODE           0x408E
 #define VAR_OUTFIT                 0x408F
 #define VAR_OUTFIT_OWNED           0x4090
-#define VAR_0x4091                 0x4091
-#define VAR_0x4092                 0x4092
-#define VAR_0x4093                 0x4093
+#define VAR_USED_TMS_2                 0x4091
+#define VAR_USED_TMS_3                 0x4092
+#define VAR_USED_TMS_4                 0x4093
 #define VAR_TOWER_CURSE_STEPS      0x4094
 #define VAR_0x4095                 0x4095
 #define VAR_0x4096                 0x4096

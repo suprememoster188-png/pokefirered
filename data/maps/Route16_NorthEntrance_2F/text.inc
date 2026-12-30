@@ -24,7 +24,7 @@ Route16_NorthEntrance_2F_Text_GiveAmuletCoinIfCaught40::
     .string "on 40 species, I'm supposed to\l"
     .string "give you a reward.\p"
     .string "PROF. OAK entrusted me with an\n"
-    .string "AMULET COIN for you.\p"
+    .string "MOEDA AMULETO for you.\p"
     .string "So, {PLAYER}, let me ask you.\p"
     .string "Have you gathered data on at least\n"
     .string "40 kinds of POKéMON?$"
@@ -36,11 +36,11 @@ Route16_NorthEntrance_2F_Text_GreatHereYouGo::
     .string "Here you go!$"
 
 Route16_NorthEntrance_2F_Text_ReceivedAmuletCoinFromAide::
-    .string "{PLAYER} received the AMULET COIN\n"
+    .string "{PLAYER} received the MOEDA AMULETO\n"
     .string "from the AIDE.$"
 
 Route16_NorthEntrance_2F_Text_ExplainAmuletCoin::
-    .string "An AMULET COIN is an item to be\n"
+    .string "An MOEDA AMULETO is an item to be\n"
     .string "held by a POKéMON.\p"
     .string "If the POKéMON appears in a winning\n"
     .string "battle, you will earn more money.$"

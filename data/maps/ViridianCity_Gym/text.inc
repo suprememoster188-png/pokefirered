@@ -43,7 +43,7 @@ ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
     .string "from GIOVANNI.$"
 
 ViridianCity_Gym_Text_ExplainTM26::
-    .string "TM26 contains EARTHQUAKE.\p"
+    .string "TM26 contains TERREMOTO.\p"
     .string "It is a powerful attack that causes\n"
     .string "a massive tremor.\p"
     .string "I made it when I ran the GYM here,\n"

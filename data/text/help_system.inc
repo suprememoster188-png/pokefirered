@@ -489,7 +489,7 @@ Help_Text_AnswerWhatsAMon::
 	.string "TRAINERS that caught them.$"
 
 Help_Text_AnswerWhatIsThatPersonLike::
-	.string "Use the FAME CHECKER among the\n"
+	.string "Use the GUIA DA FAMA among the\n"
 	.string "KEY ITEMS in your BAG.\l"
 	.string "It may give you a hint, so try it out.$"
 
@@ -565,10 +565,10 @@ Help_Text_UsingOption::
 	.string " Using “OPTION”$"
 
 Help_Text_UsingPotion::
-	.string "    Using a POTION$"
+	.string "    Using a POÇÃO$"
 
 Help_Text_UsingTownMap::
-	.string "    Using the TOWN MAP$"
+	.string "    Using the MAPA$"
 
 Help_Text_UsingTM::
 	.string "    Using a TM$"
@@ -580,7 +580,7 @@ Help_Text_UsingMoveOutsideOfBattle::
 	.string "Using a move outside of battle$"
 
 Help_Text_RidingBicycle::
-	.string "    Riding the BICYCLE$"
+	.string "    Riding the BICICLETA$"
 
 Help_Text_EnteringName::
 	.string "Entering a name$"
@@ -775,7 +775,7 @@ Help_Text_HowToUsePotion::
 	.string "{CIRCLE_1} Open the MENU.\n"
 	.string "{CIRCLE_2} Press up or down on the {PLUS} Control\n"
 	.string "   Pad and select “BAG.”\n"
-	.string "{CIRCLE_3} Select “POTION” in the “ITEMS”\n"
+	.string "{CIRCLE_3} Select “POÇÃO” in the “ITEMS”\n"
 	.string "   POCKET.\n"
 	.string "{CIRCLE_4} Select “USE.”\n"
 	.string "{CIRCLE_5} Select the POKéMON to be healed.$"
@@ -786,14 +786,14 @@ Help_Text_HowToUseTownMap::
 	.string "   Pad and select “BAG.”\n"
 	.string "{CIRCLE_3} Press left or right to open the\n"
 	.string "   “KEY ITEMS” POCKET, then press\n"
-	.string "   up or down to select “TOWN MAP.” \n"
-	.string "{CIRCLE_4} Select “USE” to open the TOWN MAP.$"
+	.string "   up or down to select “MAPA.” \n"
+	.string "{CIRCLE_4} Select “USE” to open the MAPA.$"
 
 Help_Text_HowToUseTM::
 	.string "{CIRCLE_1} Open the MENU.\n"
 	.string "{CIRCLE_2} Open the “KEY ITEMS” POCKET in the\n"
 	.string "   “BAG.”\n"
-	.string "{CIRCLE_3} “OPEN” the TM CASE.\n"
+	.string "{CIRCLE_3} “OPEN” the ESTOJO DE TM.\n"
 	.string "{CIRCLE_4} Select and “USE” a TM.\n"
 	.string "{CIRCLE_5} Select a POKéMON that can learn the\n"
 	.string "   move in the TM.$"
@@ -802,7 +802,7 @@ Help_Text_HowToUseHM::
 	.string "{CIRCLE_1} Open the MENU.\n"
 	.string "{CIRCLE_2} Open the “KEY ITEMS” POCKET in the\n"
 	.string "   “BAG.”\n"
-	.string "{CIRCLE_3} “OPEN” the TM CASE.\n"
+	.string "{CIRCLE_3} “OPEN” the ESTOJO DE TM.\n"
 	.string "{CIRCLE_4} Select and “USE” an HM.\n"
 	.string "{CIRCLE_5} Select a POKéMON that can learn it.\n"
 	.string "HMs are hard to remove, so be careful!$"
@@ -819,8 +819,8 @@ Help_Text_HowToUseMoveOutsideOfBattle::
 Help_Text_HowToRideBicycle::
 	.string "{CIRCLE_1} Open the MENU. Open the\n"
 	.string "   “KEY ITEMS” POCKET in the “BAG”\n"
-	.string "   and select the “BICYCLE.”\n"
-	.string "{CIRCLE_2} The BICYCLE can be ridden by\n"
+	.string "   and select the “BICICLETA.”\n"
+	.string "{CIRCLE_2} The BICICLETA can be ridden by\n"
 	.string "   selecting “USE.” You may also\n"
 	.string "   “REGISTER” it for instant use by\n"
 	.string "   pressing SELECT.$"
@@ -982,7 +982,7 @@ Help_Text_HowToReadPokedex::
 	.string "   MAP with the POKéMON's habitat(s).$"
 	.else
 	.string "{CIRCLE_3} Select “NEXT DATA” to display the\n"
-	.string "   TOWN MAP with its habitat(s).$"
+	.string "   MAPA with its habitat(s).$"
 	.endif
 
 Help_Text_HowToUseHomePC::

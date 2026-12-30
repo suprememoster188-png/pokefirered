@@ -57,6 +57,7 @@
 #include "text_window.h"
 #include "tm_case.h"
 #include "trade.h"
+#include "used_tms.h"
 #include "union_room.h"
 #include "constants/battle.h"
 #include "constants/easy_chat.h"
@@ -4287,7 +4288,10 @@ static void CB2_UseItem(void)
         GiveMoveToMon(&gPlayerParty[gPartyMenu.slotId], ItemIdToBattleMoveId(gSpecialVar_ItemId));
         AdjustFriendship(&gPlayerParty[gPartyMenu.slotId], FRIENDSHIP_EVENT_LEARN_TMHM);
         if (gSpecialVar_ItemId < ITEM_HM01)
+        {
             RemoveBagItem(gSpecialVar_ItemId, 1);
+            MarkTMAsUsed(gSpecialVar_ItemId);
+        }
         SetMainCallback2(gPartyMenu.exitCallback);
     }
     else
@@ -4307,7 +4311,10 @@ static void CB2_UseTMHMAfterForgettingMove(void)
         AdjustFriendship(mon, FRIENDSHIP_EVENT_LEARN_TMHM);
         ItemUse_SetQuestLogEvent(QL_EVENT_USED_ITEM, mon, gSpecialVar_ItemId, move);
         if (gSpecialVar_ItemId < ITEM_HM01)
+        {
             RemoveBagItem(gSpecialVar_ItemId, 1);
+            MarkTMAsUsed(gSpecialVar_ItemId);
+        }
         SetMainCallback2(gPartyMenu.exitCallback);
     }
     else
@@ -4811,7 +4818,10 @@ static void Task_LearnedMove(u8 taskId)
     {
         AdjustFriendship(mon, FRIENDSHIP_EVENT_LEARN_TMHM);
         if (item < ITEM_HM01)
+        {
             RemoveBagItem(item, 1);
+            MarkTMAsUsed(item);
+        }
     }
     GetMonNickname(mon, gStringVar1);
     StringCopy(gStringVar2, gMoveNames[learnMoveId]);

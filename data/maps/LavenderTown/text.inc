@@ -26,7 +26,7 @@ LavenderTown_Text_TownSign::
     .string "The Noble Purple Town$"
 
 LavenderTown_Text_SilphScopeNotice::
-    .string "New SILPH SCOPE!\n"
+    .string "New LENTE SILPH!\n"
     .string "Make the Invisible Plain to See!\p"
     .string "SILPH CO.$"
 

@@ -14,11 +14,11 @@ CeladonCity_GameCorner_Text_ComePlaySometime::
 
 CeladonCity_GameCorner_Text_SorryDontHaveCoinCase::
     .string "Oh, I'm sorry.\n"
-    .string "You don't have a COIN CASE.$"
+    .string "You don't have a PORTA-MOEDAS.$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsFull::
     .string "Whoops!\n"
-    .string "Your COIN CASE is full.$"
+    .string "Your PORTA-MOEDAS is full.$"
 
 CeladonCity_GameCorner_Text_CantAffordCoins::
     .string "You can't afford the COINS.$"
@@ -124,11 +124,11 @@ CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
     .string "Let's push it!$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsRequired::
-    .string "A COIN CASE is required…$"
+    .string "A PORTA-MOEDAS is required…$"
 
 CeladonCity_GameCorner_Text_DontHaveCoinCase::
     .string "Oops!\n"
-    .string "Don't have the COIN CASE!$"
+    .string "Don't have the PORTA-MOEDAS!$"
 
 CeladonCity_GameCorner_Text_SlotMachineWantToPlay::
     .string "A slot machine!\n"

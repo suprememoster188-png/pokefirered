@@ -4,7 +4,7 @@ Route6_NorthEntrance_Text_ThirstyOnGuardDuty::
     .string "Oh, wait there, the road's closed.$"
 
 Route6_NorthEntrance_Text_ThatTeaLooksTasty::
-    .string "Oh, that TEA…\n"
+    .string "Oh, that CHÁ…\n"
     .string "It looks awfully tasty…$"
 
 Route6_NorthEntrance_Text_ThanksIllShareTeaWithGuards::
@@ -18,7 +18,7 @@ Route6_NorthEntrance_Text_ThanksIllShareTeaWithGuards::
     .string "CITY…\l"
     .string "… …\l"
     .string "You can go on through.\p"
-    .string "I'll share this TEA with the other\n"
+    .string "I'll share this CHÁ with the other\n"
     .string "guards!$"
 
 Route6_NorthEntrance_Text_HiHowsItGoing::

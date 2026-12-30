@@ -2852,6 +2852,17 @@ static void PokeSum_PrintExpPoints_NextLv(void)
                                  gText_PokeSum_NextLv);
 }
 
+static const u8 sText_CategoryPhysical[] = _("FÍSICO");
+static const u8 sText_CategorySpecial[] = _("ESPECIAL");
+static const u8 sText_CategoryStatus[] = _("STATUS");
+
+static const u8 *const sMoveCategoryTexts[] =
+{
+    [MOVE_CATEGORY_PHYSICAL] = sText_CategoryPhysical,
+    [MOVE_CATEGORY_SPECIAL]  = sText_CategorySpecial,
+    [MOVE_CATEGORY_STATUS]   = sText_CategoryStatus,
+};
+
 static void PokeSum_PrintSelectedMoveStats(void)
 {
     if (sMoveSelectionCursorPos < 5)
@@ -2868,6 +2879,12 @@ static void PokeSum_PrintSelectedMoveStats(void)
                                      57, 15,
                                      sLevelNickTextColors[0], TEXT_SKIP_DRAW,
                                      sMonSummaryScreen->summary.moveAccuracyStrBufs[sMoveSelectionCursorPos]);
+
+        if (sMonSummaryScreen->moveIds[sMoveSelectionCursorPos] != MOVE_NONE)
+            AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], FONT_NORMAL,
+                                         58, 28,
+                                         sLevelNickTextColors[0], TEXT_SKIP_DRAW,
+                                         sMoveCategoryTexts[gBattleMoves[sMonSummaryScreen->moveIds[sMoveSelectionCursorPos]].category]);
 
         AddTextPrinterParameterized4(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], FONT_NORMAL,
                                      7, 42,

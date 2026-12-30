@@ -59,7 +59,7 @@ PewterCity_Text_ThatsRightItsHardWork::
     .string "It's hard work!$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
-    .string "I'm spraying REPEL to keep wild\n"
+    .string "I'm spraying REPELENTE to keep wild\n"
     .string "POKéMON out of my garden!$"
 
 PewterCity_Text_BrocksLookingForChallengersFollowMe::

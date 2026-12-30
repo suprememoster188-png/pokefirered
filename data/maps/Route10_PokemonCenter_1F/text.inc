@@ -5,7 +5,7 @@ Route10_PokemonCenter_1F_Text_EveryTypeStrongerThanOthers::
     .string "types and weaker than others.$"
 
 Route10_PokemonCenter_1F_Text_NuggetUselessSoldFor5000::
-    .string "A NUGGET is totally useless.\n"
+    .string "A PEPITA is totally useless.\n"
     .string "So I sold it for ¥5000.$"
 
 Route10_PokemonCenter_1F_Text_HeardGhostsHauntLavender::
@@ -21,7 +21,7 @@ Route10_PokemonCenter_1F_Text_GiveEverstoneIfCaught20Mons::
     .string "on twenty species, I'm supposed to\l"
     .string "give you a reward from PROF. OAK.\p"
     .string "He entrusted me with this\n"
-    .string "EVERSTONE.\p"
+    .string "PEDRA ETERNA.\p"
     .string "So, {PLAYER}, let me ask you.\p"
     .string "Have you gathered data on at least\n"
     .string "twenty kinds of POKéMON?$"
@@ -33,7 +33,7 @@ Route10_PokemonCenter_1F_Text_GreatHereYouGo::
     .string "Here you go!$"
 
 Route10_PokemonCenter_1F_Text_ReceivedEverstoneFromAide::
-    .string "{PLAYER} received the EVERSTONE\n"
+    .string "{PLAYER} received the PEDRA ETERNA\n"
     .string "from the AIDE.$"
 
 Route10_PokemonCenter_1F_Text_ExplainEverstone::
@@ -41,7 +41,7 @@ Route10_PokemonCenter_1F_Text_ExplainEverstone::
     .string "can add to the POKéDEX.\p"
     .string "However, at times, you may not\n"
     .string "want a certain POKéMON to evolve.\p"
-    .string "In that case, give the EVERSTONE\n"
+    .string "In that case, give the PEDRA ETERNA\n"
     .string "to that POKéMON.\p"
     .string "It will prevent evolution according\n"
     .string "to the PROFESSOR.$"

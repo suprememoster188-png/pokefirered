@@ -12,7 +12,7 @@ FuchsiaCity_WardensHouse_Text_HeOhayHeHaHoo::
     .string "He ohay heh ha hoo ee haheh!$"
 
 FuchsiaCity_WardensHouse_Text_GaveGoldTeethToWarden::
-    .string "{PLAYER} gave the GOLD TEETH\n"
+    .string "{PLAYER} gave the DENTADURA\n"
     .string "to the WARDEN.$"
 
 FuchsiaCity_WardensHouse_Text_WardenPoppedInHisTeeth::
@@ -44,7 +44,7 @@ FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
 
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
     .string "WARDEN: Inside HM04 you'll find\n"
-    .string "STRENGTH.\p"
+    .string "FORÇA.\p"
     .string "It lets POKéMON move boulders when\n"
     .string "you're outside of battle.\p"
     .string "Oh yes, did you find the SECRET\n"

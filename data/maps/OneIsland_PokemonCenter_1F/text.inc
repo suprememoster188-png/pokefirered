@@ -60,10 +60,10 @@ OneIsland_PokemonCenter_1F_Text_CanYouDeliverThisMeteoritePlayer::
     .string "We keep in touch, being fellow\n"
     .string "maniacs.\p"
     .string "So, can I get you to deliver this\n"
-    .string "METEORITE to him?$"
+    .string "METEORITO to him?$"
 
 OneIsland_PokemonCenter_1F_Text_AcceptedMeteoriteFromBill::
-    .string "{PLAYER} accepted the METEORITE\n"
+    .string "{PLAYER} accepted the METEORITO\n"
     .string "from BILL.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPleaseTakeThis::
@@ -79,11 +79,11 @@ OneIsland_PokemonCenter_1F_Text_PassLetsYouTravelBetweenIslands::
 
 OneIsland_PokemonCenter_1F_Text_ReceivedExtraPageForTownMap::
     .string "{PLAYER} received an extra page\n"
-    .string "for the TOWN MAP!$"
+    .string "for the MAPA!$"
 
 OneIsland_PokemonCenter_1F_Text_ReceivedTownMap::
     .string "{PLAYER} received\n"
-    .string "a TOWN MAP!$"
+    .string "a MAPA!$"
 
 OneIsland_PokemonCenter_1F_Text_BillCatchYouLater::
     .string "BILL: I'll catch you later!\n"
@@ -199,7 +199,7 @@ OneIsland_PokemonCenter_1F_Text_OhThats::
     .string "Th-that's…$"
 
 OneIsland_PokemonCenter_1F_Text_HandedRubyToCelio::
-    .string "{PLAYER} handed the RUBY\n"
+    .string "{PLAYER} handed the RUBI\n"
     .string "to CELIO.$"
 
 OneIsland_PokemonCenter_1F_Text_MayIAskOneMoreFavor::
@@ -217,21 +217,21 @@ OneIsland_PokemonCenter_1F_Text_AnotherGemstoneInSeviiIslands::
     .string "While I was studying gemstones,\n"
     .string "I discovered something important.\p"
     .string "There is another gem that forms\n"
-    .string "a pair with this RUBY.\p"
+    .string "a pair with this RUBI.\p"
     .string "That other gemstone is supposed to\n"
     .string "be in the SEVII ISLANDS.\p"
     .string "{PLAYER}, please, I need you to go\n"
     .string "find the other gem.\p"
     .string "{PLAYER}, may I have your ferry\n"
-    .string "PASS and the TOWN MAP?$"
+    .string "PASS and the MAPA?$"
 
 OneIsland_PokemonCenter_1F_Text_ReturnedTriPassForRainbowPass::
-    .string "{PLAYER} returned the TRI-PASS and\n"
-    .string "received the RAINBOW PASS.$"
+    .string "{PLAYER} returned the TRI-PASSE and\n"
+    .string "received the PASSE ARCO.$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedExtraMapPage::
     .string "Obtained an extra page for the\n"
-    .string "TOWN MAP!$"
+    .string "MAPA!$"
 
 OneIsland_PokemonCenter_1F_Text_PassLetYouGetToAllIslands::
     .string "This is my own ferry PASS.\p"
@@ -241,12 +241,12 @@ OneIsland_PokemonCenter_1F_Text_PassLetYouGetToAllIslands::
     .string "it without your help.$"
 
 OneIsland_PokemonCenter_1F_Text_HandedSapphireToCelio::
-    .string "{PLAYER} handed the SAPPHIRE\n"
+    .string "{PLAYER} handed the SAFIRA\n"
     .string "to CELIO.$"
 
 OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime::
     .string "CELIO: So this is the gem that\n"
-    .string "forms a pair with the RUBY…\p"
+    .string "forms a pair with the RUBI…\p"
     .string "{PLAYER}, you've gone through a lot\n"
     .string "to get this, didn't you?\p"
     .string "You don't have to tell me. I know\n"
@@ -353,5 +353,5 @@ OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKantoAndHoenn::
     .string "and HOENN regions.$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::
-    .string "Obtained the TRI-PASS!$"
+    .string "Obtained the TRI-PASSE!$"
 

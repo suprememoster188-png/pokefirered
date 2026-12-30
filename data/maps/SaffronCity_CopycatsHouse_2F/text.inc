@@ -20,7 +20,7 @@ SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
 
 Text_MimicTeach::
     .string "Oh wow!\n"
-    .string "A POKé DOLL!\p"
+    .string "A BONECO POKé!\p"
     .string "For me?\n"
     .string "Thank you!\p"
     .string "You know what?\n"

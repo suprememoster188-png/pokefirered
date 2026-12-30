@@ -466,6 +466,10 @@
 	.byte 0x4e
 	.endm
 
+	.macro get_move_category_from_result
+	.byte 0x5e
+	.endm
+
 	.macro get_move_power_from_result
 	.byte 0x4f
 	.endm

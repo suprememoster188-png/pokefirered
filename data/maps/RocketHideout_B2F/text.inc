@@ -1,6 +1,6 @@
 RocketHideout_B2F_Text_GruntIntro::
     .string "BOSS said you can see ghosts with\n"
-    .string "the SILPH SCOPE.$"
+    .string "the LENTE SILPH.$"
 
 RocketHideout_B2F_Text_GruntDefeat::
     .string "I surrender!$"

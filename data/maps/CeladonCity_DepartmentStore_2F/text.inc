@@ -1,11 +1,11 @@
 CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
-    .string "SUPER REPEL keeps weak POKéMON at\n"
+    .string "SUPER REPEL. keeps weak POKéMON at\n"
     .string "bay…\p"
-    .string "Hmm, it's a more powerful REPEL.$"
+    .string "Hmm, it's a more powerful REPELENTE.$"
 
 CeladonCity_DepartmentStore_2F_Text_BuyReviveForLongOutings::
     .string "For long outings, you should buy\n"
-    .string "REVIVE.$"
+    .string "REVIVER.$"
 
 CeladonCity_DepartmentStore_2F_Text_FloorSign::
     .string "Top-Grade Items for TRAINERS!\p"

@@ -454,6 +454,7 @@ gSpecials::
 	def_special CreateEnemyEventMon
 	def_special DoChampionGateScene
 	def_special Cogilys_CountBadges
+	def_special BuildUsedTMShopList
 	def_special Cogilys_CheckEntry
 	def_special Cogilys_BeginTournament
 	def_special Cogilys_NextOpponent
