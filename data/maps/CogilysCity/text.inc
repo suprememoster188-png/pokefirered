@@ -33,7 +33,7 @@ CogilysCity_Text_Girl::
 	.string "meio da praça.$"
 
 CogilysCity_Text_Worker::
-	.string "Eu e o MACHOP construímos aquele\n"
+	.string "Eu e o MAIKAÇO construímos aquele\n"
 	.string "prédio tijolo por tijolo.$"
 
 CogilysCity_Text_Fan::
@@ -69,7 +69,7 @@ CogilysCity_Text_Clefairy::
 	.string "CLEFAIRY: Pi pippi!$"
 
 CogilysCity_Text_Machop::
-	.string "MACHOP: Gua! Gwogogo!$"
+	.string "MAIKAÇO: Gua! Gwogogo!$"
 
 CogilysCity_Text_Meowth::
 	.string "CAWBY: Có?$"

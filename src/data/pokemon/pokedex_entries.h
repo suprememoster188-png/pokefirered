@@ -860,26 +860,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MACHOP] =
     {
-        .categoryName = _("SUPERPOWER"),
-        .height = 8,
-        .weight = 195,
+        .categoryName = _("BONECA"),
+        .height = 6,
+        .weight = 450,
         .description = gMachopPokedexText,
         .unusedDescription = gMachopPokedexTextUnused,
-        .pokemonScale = 320,
-        .pokemonOffset = 12,
+        .pokemonScale = 400,
+        .pokemonOffset = 13,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_MACHOKE] =
     {
-        .categoryName = _("SUPERPOWER"),
-        .height = 15,
-        .weight = 705,
+        .categoryName = _("LEQUE"),
+        .height = 14,
+        .weight = 1100,
         .description = gMachokePokedexText,
         .unusedDescription = gMachokePokedexTextUnused,
-        .pokemonScale = 304,
-        .pokemonOffset = 6,
+        .pokemonScale = 290,
+        .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

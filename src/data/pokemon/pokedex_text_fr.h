@@ -461,16 +461,16 @@ const u8 gAlakazamPokedexText[] = _(
 const u8 gAlakazamPokedexTextUnused[] = _("");
 
 const u8 gMachopPokedexText[] = _(
-    "Its whole body is composed of muscles.\n"
-    "Even though it's the size of a human\n"
-    "child, it can hurl 100 grown-ups.");
+    "Uma boneca de aço que treina dança e\n"
+    "luta ao mesmo tempo. O colar de pedra\n"
+    "pesa mais do que uma pessoa adulta.");
 
 const u8 gMachopPokedexTextUnused[] = _("");
 
 const u8 gMachokePokedexText[] = _(
-    "Its formidable body never gets tired.\n"
-    "It helps people by doing work such as\n"
-    "the moving of heavy goods.");
+    "Esconde o sorriso atrás do leque de\n"
+    "metal. Cada passo da dança dela é um\n"
+    "golpe que o rival só percebe depois.");
 
 const u8 gMachokePokedexTextUnused[] = _("");
 

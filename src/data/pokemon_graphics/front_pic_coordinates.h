@@ -332,13 +332,13 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_MACHOP] =
     {
-        .size = MON_COORDS_SIZE(32, 48),
-        .y_offset = 11,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_MACHOKE] =
     {
-        .size = MON_COORDS_SIZE(56, 56),
-        .y_offset = 6,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_MACHAMP] =
     {

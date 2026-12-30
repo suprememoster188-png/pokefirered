@@ -53,7 +53,7 @@ RockTunnel_1F_Text_LeahDefeat::
     .string "It was too dark…$"
 
 RockTunnel_1F_Text_LeahPostBattle::
-    .string "I saw a MACHOP in this tunnel.$"
+    .string "I saw a MAIKAÇO in this tunnel.$"
 
 RockTunnel_1F_Text_DanaIntro::
     .string "I came this far looking for wild\n"
