@@ -1250,12 +1250,12 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DROWZEE] =
     {
-        .categoryName = _("HYPNOSIS"),
-        .height = 10,
-        .weight = 324,
+        .categoryName = _("SONECA"),
+        .height = 8,
+        .weight = 210,
         .description = gDrowzeePokedexText,
         .unusedDescription = gDrowzeePokedexTextUnused,
-        .pokemonScale = 274,
+        .pokemonScale = 290,
         .pokemonOffset = 7,
         .trainerScale = 256,
         .trainerOffset = -2,
@@ -1263,12 +1263,12 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HYPNO] =
     {
-        .categoryName = _("HYPNOSIS"),
-        .height = 16,
-        .weight = 756,
+        .categoryName = _("ANCIÃO"),
+        .height = 17,
+        .weight = 980,
         .description = gHypnoPokedexText,
         .unusedDescription = gHypnoPokedexTextUnused,
-        .pokemonScale = 298,
+        .pokemonScale = 280,
         .pokemonOffset = 3,
         .trainerScale = 310,
         .trainerOffset = 2,

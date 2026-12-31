@@ -671,16 +671,16 @@ const u8 gOnixPokedexText[] = _(
 const u8 gOnixPokedexTextUnused[] = _("");
 
 const u8 gDrowzeePokedexText[] = _(
-    "A descendent of the legendary animal\n"
-    "baku, which is said to eat dreams. It is\n"
-    "skilled at hypnotism.");
+    "Dorme vinte horas por dia. A espiral\n"
+    "rosa que flutua perto dele faz todo\n"
+    "mundo em volta ficar com sono.");
 
 const u8 gDrowzeePokedexTextUnused[] = _("");
 
 const u8 gHypnoPokedexText[] = _(
-    "It carries a pendulum-like device. There\n"
-    "once was an incident in which it took \n"
-    "away a child it hypnotized.");
+    "Meditou por cem anos no mesmo galho.\n"
+    "Com as mãos abertas, lê a mente de\n"
+    "quem chega perto, e nunca sorri.");
 
 const u8 gHypnoPokedexTextUnused[] = _("");
 
