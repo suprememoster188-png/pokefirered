@@ -965,16 +965,16 @@ const u8 gPorygonPokedexText[] = _(
 const u8 gPorygonPokedexTextUnused[] = _("");
 
 const u8 gOmanytePokedexText[] = _(
-    "A prehistoric POKéMON that lived in the\n"
-    "primordial sea, it swims by twisting its\n"
-    "10 tentacles about.");
+    "Viveu no fundo do mar há milhões de\n"
+    "anos. Quando se assusta, entra no\n"
+    "casco e rola para longe.");
 
 const u8 gOmanytePokedexTextUnused[] = _("");
 
 const u8 gOmastarPokedexText[] = _(
-    "Its tentacles are highly developed as if\n"
-    "they are hands and feet. As soon as it\n"
-    "ensnares prey, it bites.");
+    "Carrega um recife vivo nas costas. O\n"
+    "casco na cabeça tapa seus olhos, mas\n"
+    "ele enxerga sentindo a água.");
 
 const u8 gOmastarPokedexTextUnused[] = _("");
 

@@ -2074,7 +2074,7 @@ static const u16 sPorygonLevelUpLearnset[] = {
 };
 
 static const u16 sOmanyteLevelUpLearnset[] = {
-    LEVEL_UP_MOVE(1, MOVE_CONSTRICT),
+    LEVEL_UP_MOVE(1, MOVE_BUBBLE),
     LEVEL_UP_MOVE(1, MOVE_WITHDRAW),
     LEVEL_UP_MOVE(13, MOVE_BITE),
     LEVEL_UP_MOVE(19, MOVE_WATER_GUN),
@@ -2088,7 +2088,7 @@ static const u16 sOmanyteLevelUpLearnset[] = {
 };
 
 static const u16 sOmastarLevelUpLearnset[] = {
-    LEVEL_UP_MOVE(1, MOVE_CONSTRICT),
+    LEVEL_UP_MOVE(1, MOVE_BUBBLE),
     LEVEL_UP_MOVE(1, MOVE_WITHDRAW),
     LEVEL_UP_MOVE(1, MOVE_BITE),
     LEVEL_UP_MOVE(1, MOVE_WATER_GUN),

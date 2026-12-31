@@ -692,13 +692,13 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_OMANYTE] =
     {
-        .size = MON_COORDS_SIZE(32, 40),
-        .y_offset = 15,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_OMASTAR] =
     {
-        .size = MON_COORDS_SIZE(48, 56),
-        .y_offset = 7,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_KABUTO] =
     {

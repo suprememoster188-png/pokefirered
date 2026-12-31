@@ -1796,26 +1796,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_OMANYTE] =
     {
-        .categoryName = _("SPIRAL"),
+        .categoryName = _("CARACOL"),
         .height = 4,
         .weight = 75,
         .description = gOmanytePokedexText,
         .unusedDescription = gOmanytePokedexTextUnused,
-        .pokemonScale = 521,
-        .pokemonOffset = 20,
+        .pokemonScale = 470,
+        .pokemonOffset = 18,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_OMASTAR] =
     {
-        .categoryName = _("SPIRAL"),
-        .height = 10,
-        .weight = 350,
+        .categoryName = _("RECIFE"),
+        .height = 13,
+        .weight = 480,
         .description = gOmastarPokedexText,
         .unusedDescription = gOmastarPokedexTextUnused,
-        .pokemonScale = 307,
-        .pokemonOffset = 5,
+        .pokemonScale = 300,
+        .pokemonOffset = 6,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

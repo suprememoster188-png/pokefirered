@@ -67,7 +67,7 @@ FuchsiaCity_Text_LaprasSign::
     .string "AKA the king of the seas.$"
 
 FuchsiaCity_Text_OmanyteSign::
-    .string "Name: OMANYTE\n"
+    .string "Name: NATMOR\n"
     .string "An extremely rare POKéMON that was\l"
     .string "regenerated from a fossil.$"
 
