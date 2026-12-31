@@ -860,9 +860,9 @@ const u8 gMrmimePokedexText[] = _(
 const u8 gMrmimePokedexTextUnused[] = _("");
 
 const u8 gScytherPokedexText[] = _(
-    "It tears and shreds prey with its wickedly\n"
-    "sharp scythes. It very rarely spreads its\n"
-    "wings to fly.");
+    "O manto são as asas dobradas. Só abre\n"
+    "quando vai atacar. A presa só vê\n"
+    "dois olhos amarelos no escuro.");
 
 const u8 gScytherPokedexTextUnused[] = _("");
 
@@ -1488,9 +1488,9 @@ const u8 gQwilfishPokedexText[] = _(
 const u8 gQwilfishPokedexTextUnused[] = _("");
 
 const u8 gScizorPokedexText[] = _(
-    "Its wings are not used for flying.\n"
-    "They are flapped at high speed to adjust\n"
-    "its body temperature.");
+    "A casca virou aço puro. Quando bate\n"
+    "as asas, solta um pó vermelho que\n"
+    "risca até as pedras mais duras.");
 
 const u8 gScizorPokedexTextUnused[] = _("");
 

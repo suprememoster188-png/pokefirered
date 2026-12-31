@@ -617,8 +617,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SCYTHER] =
     {
-        .size = MON_COORDS_SIZE(64, 56),
-        .y_offset = 4,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_JYNX] =
     {
@@ -1062,8 +1062,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SCIZOR] =
     {
-        .size = MON_COORDS_SIZE(56, 56),
-        .y_offset = 4,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_SHUCKLE] =
     {

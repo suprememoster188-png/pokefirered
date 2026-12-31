@@ -1601,9 +1601,9 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SCYTHER] =
     {
-        .categoryName = _("MANTIS"),
-        .height = 15,
-        .weight = 560,
+        .categoryName = _("MANTO"),
+        .height = 16,
+        .weight = 420,
         .description = gScytherPokedexText,
         .unusedDescription = gScytherPokedexTextUnused,
         .pokemonScale = 272,
@@ -2758,7 +2758,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SCIZOR] =
     {
-        .categoryName = _("PINCER"),
+        .categoryName = _("ARMADURA"),
         .height = 18,
         .weight = 1180,
         .description = gScizorPokedexText,
