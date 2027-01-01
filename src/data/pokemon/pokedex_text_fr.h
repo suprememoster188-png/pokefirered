@@ -202,44 +202,44 @@ const u8 gSandslashPokedexText[] = _(
 const u8 gSandslashPokedexTextUnused[] = _("");
 
 const u8 gNidoranFPokedexText[] = _(
-    "Though small, it must be treated with\n"
-    "caution because of its powerfully toxic\n"
-    "barbs. The female has smaller horns.");
+    "Nasce com uma pedra presa no peito.\n"
+    "Grita tão alto que os pais escutam\n"
+    "do outro lado da montanha.");
 
 const u8 gNidoranFPokedexTextUnused[] = _("");
 
 const u8 gNidorinaPokedexText[] = _(
-    "The female has a gentle temperament.\n"
-    "It emits ultrasonic cries that have the\n"
-    "power to befuddle foes.");
+    "Carrega uma laje nas costas o dia\n"
+    "inteiro. Quando vê perigo, vira ela\n"
+    "pra frente e ninguém passa.");
 
 const u8 gNidorinaPokedexTextUnused[] = _("");
 
 const u8 gNidoqueenPokedexText[] = _(
-    "The body is covered by stiff, needle-\n"
-    "like scales. If it becomes excited,\n"
-    "the needles bristle outwards.");
+    "As placas de pedra viraram escudo e\n"
+    "espada. Protege os filhotes de toda\n"
+    "a manada, não só os dela.");
 
 const u8 gNidoqueenPokedexTextUnused[] = _("");
 
 const u8 gNidoranMPokedexText[] = _(
-    "Its large ears are flapped like wings\n"
-    "when it is listening to distant sounds.\n"
-    "It extends toxic barbs when angered.");
+    "Dá cabeçada em tudo que vê pela\n"
+    "frente pra afiar o chifre. Quando\n"
+    "erra, abre o berreiro.");
 
 const u8 gNidoranMPokedexTextUnused[] = _("");
 
 const u8 gNidorinoPokedexText[] = _(
-    "It is easily angered. By swinging its well-\n"
-    "developed horn wildly, it can even punch\n"
-    "through diamond.");
+    "Treina socando pedra até ela virar\n"
+    "areia. Só respeita quem aguenta\n"
+    "uma luta inteira com ele.");
 
 const u8 gNidorinoPokedexTextUnused[] = _("");
 
 const u8 gNidokingPokedexText[] = _(
-    "It is recognized by its rock-hard hide\n"
-    "and its extended horn. Be careful with\n"
-    "the horn as it contains venom.");
+    "Os espinhos são de obsidiana, mais\n"
+    "afiados que aço. Quando um quebra,\n"
+    "outro maior cresce no lugar.");
 
 const u8 gNidokingPokedexTextUnused[] = _("");
 

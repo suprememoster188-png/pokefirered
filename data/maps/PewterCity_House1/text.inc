@@ -1,8 +1,8 @@
 PewterCity_House1_Text_Nidoran::
-    .string "NIDORAN♂: Bowbow!$"
+    .string "DINOROCK♂: Bowbow!$"
 
 PewterCity_House1_Text_NidoranSit::
-    .string "NIDORAN, sit!$"
+    .string "DINOROCK, sit!$"
 
 PewterCity_House1_Text_TradeMonsAreFinicky::
     .string "Our POKéMON's an outsider, so it's\n"

@@ -90,7 +90,7 @@ Route8_Text_GlennRematchIntro::
 	.string "Are you following my advice?$"
 
 Route8_Text_PaigeRematchIntro::
-	.string "I've collected many NIDORAN.\n"
+	.string "I've collected many DINOROCK.\n"
 	.string "I don't want them to evolve, but…$"
 
 Route8_Text_LeslieRematchIntro::

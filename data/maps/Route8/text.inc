@@ -32,7 +32,7 @@ Route8_Text_GlennPostBattle::
     .string "…and…then…$"
 
 Route8_Text_PaigeIntro::
-    .string "I like NIDORAN, so I collect them!$"
+    .string "I like DINOROCK, so I collect them!$"
 
 Route8_Text_PaigeDefeat::
     .string "Why?\n"
