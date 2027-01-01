@@ -301,20 +301,20 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_EKANS] =
     {
-        .categoryName = _("SNAKE"),
-        .height = 20,
-        .weight = 69,
+        .categoryName = _("ESPECTRO"),
+        .height = 8,
+        .weight = 60,
         .description = gEkansPokedexText,
         .unusedDescription = gEkansPokedexTextUnused,
-        .pokemonScale = 298,
-        .pokemonOffset = 13,
+        .pokemonScale = 310,
+        .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_ARBOK] =
     {
-        .categoryName = _("COBRA"),
+        .categoryName = _("ASSOMBRO"),
         .height = 35,
         .weight = 650,
         .description = gArbokPokedexText,
@@ -1679,12 +1679,12 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAGIKARP] =
     {
-        .categoryName = _("FISH"),
+        .categoryName = _("ALVO"),
         .height = 9,
         .weight = 100,
         .description = gMagikarpPokedexText,
         .unusedDescription = gMagikarpPokedexTextUnused,
-        .pokemonScale = 317,
+        .pokemonScale = 310,
         .pokemonOffset = 4,
         .trainerScale = 256,
         .trainerOffset = -2,
@@ -1692,13 +1692,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GYARADOS] =
     {
-        .categoryName = _("ATROCIOUS"),
+        .categoryName = _("RECIFE"),
         .height = 65,
         .weight = 2350,
         .description = gGyaradosPokedexText,
         .unusedDescription = gGyaradosPokedexTextUnused,
-        .pokemonScale = 288,
-        .pokemonOffset = -1,
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
         .trainerScale = 512,
         .trainerOffset = 11,
     },

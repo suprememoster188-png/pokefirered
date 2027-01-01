@@ -160,16 +160,16 @@ const u8 gFearowPokedexText[] = _(
 const u8 gFearowPokedexTextUnused[] = _("");
 
 const u8 gEkansPokedexText[] = _(
-    "A very common sight in grassland, etc.\n"
-    "It flicks its tongue in and out to sense\n"
-    "danger in its surroundings.");
+    "A chama azul da cauda acende sozinha\n"
+    "quando alguém sente medo por perto.\n"
+    "Ela acha isso muito bonito.");
 
 const u8 gEkansPokedexTextUnused[] = _("");
 
 const u8 gArbokPokedexText[] = _(
-    "The pattern on its belly appears to be a\n"
-    "frightening face. Weak foes will flee just\n"
-    "at the sight of the pattern.");
+    "O veneno não mata: ele prende a alma\n"
+    "da presa nas três chamas da cauda,\n"
+    "que nunca mais se apagam.");
 
 const u8 gArbokPokedexTextUnused[] = _("");
 
@@ -902,16 +902,16 @@ const u8 gTaurosPokedexText[] = _(
 const u8 gTaurosPokedexTextUnused[] = _("");
 
 const u8 gMagikarpPokedexText[] = _(
-    "It is virtually worthless in terms of both\n"
-    "power and speed. It is the most weak and\n"
-    "pathetic POKéMON in the world.");
+    "O olho parece um alvo, e por isso\n"
+    "todo mundo acerta nele. Dizem que\n"
+    "guarda a raiva de cada golpe.");
 
 const u8 gMagikarpPokedexTextUnused[] = _("");
 
 const u8 gGyaradosPokedexText[] = _(
-    "It has an extremely aggressive nature.\n"
-    "The HYPER BEAM it shoots from its mouth\n"
-    "totally incinerates all targets.");
+    "Fica parada no fundo fingindo ser um\n"
+    "recife. Quando um barco passa perto,\n"
+    "ela lembra de cada golpe que levou.");
 
 const u8 gGyaradosPokedexTextUnused[] = _("");
 

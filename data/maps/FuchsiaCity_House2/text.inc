@@ -18,7 +18,7 @@ FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons::
     .string "Fishing is a way of life!\n"
     .string "It is like the finest poetry.\p"
     .string "A crummy VARA VELHA only caught\n"
-    .string "MAGIKARP, yes?\p"
+    .string "PEIXALVO, yes?\p"
     .string "But with a VARA BOA, you can\n"
     .string "catch much better POKéMON.$"
 

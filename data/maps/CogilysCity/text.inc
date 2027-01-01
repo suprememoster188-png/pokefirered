@@ -49,7 +49,7 @@ CogilysCity_Text_Cooltrainer::
 
 CogilysCity_Text_Boy::
 	.string "Corre, CAWBY! Quem chegar por\n"
-	.string "último é um MAGIKARP!$"
+	.string "último é um PEIXALVO!$"
 
 CogilysCity_Text_Beauty::
 	.string "No andar de cima do CENTRO POKéMON\n"
