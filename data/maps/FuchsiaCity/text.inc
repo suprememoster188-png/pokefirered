@@ -59,8 +59,8 @@ FuchsiaCity_Text_KangaskhanSign::
     .string "A espada nunca sai das costas dele.$"
 
 FuchsiaCity_Text_SlowpokeSign::
-    .string "Name: SLOWPOKE\n"
-    .string "Friendly and very slow moving.$"
+    .string "Nome: POLVINHO\n"
+    .string "Solta tinta quando fica nervoso.$"
 
 FuchsiaCity_Text_LaprasSign::
     .string "Name: LAPRAS\n"

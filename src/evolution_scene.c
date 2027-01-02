@@ -642,6 +642,7 @@ static void Task_EvolutionScene(u8 taskId)
         && gTasks[taskId].tState == EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
         && gTasks[taskId].tPostEvoSpecies != SPECIES_CROBAT // Quimorcego
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_SLOWKING // Leadien
         && gTasks[taskId].tPostEvoSpecies != SPECIES_SCIZOR // Vespyr
         && gTasks[taskId].tPostEvoSpecies != SPECIES_CLAYDOL // Mightior
         && gTasks[taskId].tPostEvoSpecies != SPECIES_KIRLIA // Conchelle and Batoncha
@@ -1119,6 +1120,7 @@ static void Task_TradeEvolutionScene(u8 taskId)
         && gTasks[taskId].tState == T_EVOSTATE_WAIT_CYCLE_MON_SPRITE
         && gTasks[taskId].tPostEvoSpecies > SPECIES_MEW
         && gTasks[taskId].tPostEvoSpecies != SPECIES_CROBAT // Quimorcego
+        && gTasks[taskId].tPostEvoSpecies != SPECIES_SLOWKING // Leadien
         && gTasks[taskId].tPostEvoSpecies != SPECIES_SCIZOR // Vespyr
         && gTasks[taskId].tPostEvoSpecies != SPECIES_CLAYDOL // Mightior
         && gTasks[taskId].tPostEvoSpecies != SPECIES_KIRLIA // Conchelle and Batoncha

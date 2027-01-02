@@ -397,13 +397,13 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SLOWPOKE] =
     {
-        .size = MON_COORDS_SIZE(64, 40),
-        .y_offset = 14,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_SLOWBRO] =
     {
-        .size = MON_COORDS_SIZE(64, 48),
-        .y_offset = 10,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_MAGNEMITE] =
     {
@@ -662,8 +662,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_DITTO] =
     {
-        .size = MON_COORDS_SIZE(40, 32),
-        .y_offset = 17,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_EEVEE] =
     {
@@ -997,8 +997,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SLOWKING] =
     {
-        .size = MON_COORDS_SIZE(48, 48),
-        .y_offset = 8,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_MISDREAVUS] =
     {

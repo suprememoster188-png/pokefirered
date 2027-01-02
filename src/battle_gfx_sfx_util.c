@@ -317,6 +317,35 @@ bool8 IsBattleSEPlaying(u8 battlerId)
     }
 }
 
+// Leadeba and Leadien copy the foe's shape, but stay the color of lead.
+// Every other user of Transform keeps the original pale tint.
+void TintTransformedMonPalette(u8 battlerId, u16 paletteOffset)
+{
+    struct Pokemon *mon;
+    u16 species;
+    s32 i;
+
+    if (GetBattlerSide(battlerId) == B_SIDE_PLAYER)
+        mon = &gPlayerParty[gBattlerPartyIndexes[battlerId]];
+    else
+        mon = &gEnemyParty[gBattlerPartyIndexes[battlerId]];
+    species = GetMonData(mon, MON_DATA_SPECIES);
+
+    if (species != SPECIES_DITTO && species != SPECIES_SLOWKING)
+    {
+        BlendPalette(paletteOffset, 16, 6, RGB_WHITE);
+        return;
+    }
+    for (i = 1; i < 16; i++)
+    {
+        u16 color = gPlttBufferUnfaded[paletteOffset + i];
+        u32 gray = (GET_R(color) * 77 + GET_G(color) * 151 + GET_B(color) * 28) >> 8;
+
+        gray = 3 + gray * 26 / 31;
+        gPlttBufferFaded[paletteOffset + i] = RGB2(gray - 1, gray, gray + 1);
+    }
+}
+
 void BattleLoadOpponentMonSpriteGfx(struct Pokemon *mon, u8 battlerId)
 {
     u32 monsPersonality, currentPersonality, otId;
@@ -361,7 +390,7 @@ void BattleLoadOpponentMonSpriteGfx(struct Pokemon *mon, u8 battlerId)
     // transform's pink color
     if (gBattleSpritesDataPtr->battlerData[battlerId].transformSpecies != SPECIES_NONE)
     {
-        BlendPalette(paletteOffset, 16, 6, RGB_WHITE);
+        TintTransformedMonPalette(battlerId, paletteOffset);
         CpuCopy32(&gPlttBufferFaded[paletteOffset], &gPlttBufferUnfaded[paletteOffset], PLTT_SIZE_4BPP);
     }
 }
@@ -415,7 +444,7 @@ void BattleLoadPlayerMonSpriteGfx(struct Pokemon *mon, u8 battlerId)
     // transform's pink color
     if (gBattleSpritesDataPtr->battlerData[battlerId].transformSpecies != SPECIES_NONE)
     {
-        BlendPalette(paletteOffset, 16, 6, RGB_WHITE);
+        TintTransformedMonPalette(battlerId, paletteOffset);
         CpuCopy32(&gPlttBufferFaded[paletteOffset], &gPlttBufferUnfaded[paletteOffset], PLTT_SIZE_4BPP);
     }
 }
@@ -697,7 +726,7 @@ void HandleSpeciesGfxDataChange(u8 battlerAtk, u8 battlerDef, u8 transformType)
         gBattleMonForms[battlerAtk] = gBattleSpritesDataPtr->animationData->animArg;
         if (gBattleSpritesDataPtr->battlerData[battlerAtk].transformSpecies != SPECIES_NONE)
         {
-            BlendPalette(paletteOffset, 16, 6, RGB_WHITE);
+            TintTransformedMonPalette(battlerAtk, paletteOffset);
             CpuCopy32(&gPlttBufferFaded[paletteOffset], &gPlttBufferUnfaded[paletteOffset], PLTT_SIZE_4BPP);
         }
         gSprites[gBattlerSpriteIds[battlerAtk]].y = GetBattlerSpriteDefault_Y(battlerAtk);
@@ -746,7 +775,7 @@ void HandleSpeciesGfxDataChange(u8 battlerAtk, u8 battlerDef, u8 transformType)
             LZDecompressWram(lzPaletteData, gBattleStruct->castformPalette[0]);
             LoadPalette(gBattleStruct->castformPalette[0] + gBattleMonForms[battlerDef] * 16, paletteOffset, PLTT_SIZE_4BPP);
         }
-        BlendPalette(paletteOffset, 16, 6, RGB_WHITE);
+        TintTransformedMonPalette(battlerAtk, paletteOffset);
         CpuCopy32(&gPlttBufferFaded[paletteOffset], &gPlttBufferUnfaded[paletteOffset], PLTT_SIZE_4BPP);
         gBattleSpritesDataPtr->battlerData[battlerAtk].transformSpecies = targetSpecies;
         gBattleMonForms[battlerAtk] = gBattleMonForms[battlerDef];

@@ -552,16 +552,16 @@ const u8 gRapidashPokedexText[] = _(
 const u8 gRapidashPokedexTextUnused[] = _("");
 
 const u8 gSlowpokePokedexText[] = _(
-    "It is always vacantly lost in thought, but\n"
-    "no one knows what it is thinking about.\n"
-    "It is good at fishing with its tail.");
+    "Pela boca de canhão sai água, tinta\n"
+    "e bolha. A mira é ruim, mas ele tem\n"
+    "oito braços pra compensar.");
 
 const u8 gSlowpokePokedexTextUnused[] = _("");
 
 const u8 gSlowbroPokedexText[] = _(
-    "When a SLOWPOKE went hunting in the sea,\n"
-    "its tail was bitten by a SHELLDER. That\n"
-    "made it evolve into SLOWBRO.");
+    "Era munição de polvo. Um dia ele se\n"
+    "disparou sozinho e gostou. Afunda um\n"
+    "barco grande com uma cabeçada.");
 
 const u8 gSlowbroPokedexTextUnused[] = _("");
 
@@ -923,9 +923,9 @@ const u8 gLaprasPokedexText[] = _(
 const u8 gLaprasPokedexTextUnused[] = _("");
 
 const u8 gDittoPokedexText[] = _(
-    "It can freely recombine its own cellular\n"
-    "structure to transform into other life-\n"
-    "forms.");
+    "É chumbo vivo. Copia a forma de quem\n"
+    "estiver na frente, mas nunca acerta\n"
+    "a cor: fica sempre cinza.");
 
 const u8 gDittoPokedexTextUnused[] = _("");
 
@@ -1397,9 +1397,9 @@ const u8 gMurkrowPokedexText[] = _(
 const u8 gMurkrowPokedexTextUnused[] = _("");
 
 const u8 gSlowkingPokedexText[] = _(
-    "When its head was bitten, toxins entered\n"
-    "SLOWPOKE's head and unlocked an\n"
-    "extraordinary power.");
+    "Dizem que caiu do céu. Sabe copiar\n"
+    "qualquer um, mas quase nunca precisa:\n"
+    "os braços dele resolvem a briga.");
 
 const u8 gSlowkingPokedexTextUnused[] = _("");
 

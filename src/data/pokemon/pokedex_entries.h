@@ -1029,26 +1029,26 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SLOWPOKE] =
     {
-        .categoryName = _("DOPEY"),
-        .height = 12,
-        .weight = 360,
+        .categoryName = _("POLVO"),
+        .height = 6,
+        .weight = 80,
         .description = gSlowpokePokedexText,
         .unusedDescription = gSlowpokePokedexTextUnused,
-        .pokemonScale = 271,
-        .pokemonOffset = 10,
+        .pokemonScale = 300,
+        .pokemonOffset = 8,
         .trainerScale = 272,
         .trainerOffset = -2,
     },
 
     [NATIONAL_DEX_SLOWBRO] =
     {
-        .categoryName = _("HERMIT CRAB"),
-        .height = 16,
-        .weight = 785,
+        .categoryName = _("TORPEDO"),
+        .height = 19,
+        .weight = 1400,
         .description = gSlowbroPokedexText,
         .unusedDescription = gSlowbroPokedexTextUnused,
-        .pokemonScale = 257,
-        .pokemonOffset = -2,
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
         .trainerScale = 312,
         .trainerOffset = 0,
     },
@@ -1718,13 +1718,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DITTO] =
     {
-        .categoryName = _("TRANSFORM"),
-        .height = 3,
-        .weight = 40,
+        .categoryName = _("AMEBA"),
+        .height = 4,
+        .weight = 300,
         .description = gDittoPokedexText,
         .unusedDescription = gDittoPokedexTextUnused,
-        .pokemonScale = 602,
-        .pokemonOffset = 21,
+        .pokemonScale = 300,
+        .pokemonOffset = 12,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
@@ -2589,13 +2589,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SLOWKING] =
     {
-        .categoryName = _("ROYAL"),
-        .height = 20,
-        .weight = 795,
+        .categoryName = _("VISITANTE"),
+        .height = 21,
+        .weight = 3200,
         .description = gSlowkingPokedexText,
         .unusedDescription = gSlowkingPokedexTextUnused,
-        .pokemonScale = 265,
-        .pokemonOffset = -1,
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
         .trainerScale = 330,
         .trainerOffset = 4,
     },

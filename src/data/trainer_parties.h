@@ -4959,7 +4959,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerPaul[] = {
         .iv = 100,
         .lvl = 42,
         .species = SPECIES_SLOWPOKE,
-        .moves = {MOVE_HEADBUTT, MOVE_CONFUSION, MOVE_WATER_GUN, MOVE_DISABLE},
+        .moves = {MOVE_OCTAZOOKA, MOVE_BUBBLE_BEAM, MOVE_SMOKESCREEN, MOVE_WRAP},
     },
     {
         .iv = 100,
@@ -7164,7 +7164,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_PsychicJaclyn[] = {
         .iv = 100,
         .lvl = 48,
         .species = SPECIES_SLOWBRO,
-        .moves = {MOVE_PSYCHIC, MOVE_HEADBUTT, MOVE_AMNESIA, MOVE_YAWN},
+        .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_AGILITY, MOVE_TAKE_DOWN},
     },
     {
         .iv = 100,
@@ -8417,7 +8417,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerLeroy[] = {
         .iv = 100,
         .lvl = 48,
         .species = SPECIES_SLOWBRO,
-        .moves = {MOVE_PSYCHIC, MOVE_HEADBUTT, MOVE_AMNESIA, MOVE_DISABLE},
+        .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_AGILITY, MOVE_TAKE_DOWN},
     },
     {
         .iv = 100,
@@ -10178,7 +10178,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_PsychicJaclyn2[] = {
         .iv = 220,
         .lvl = 52,
         .species = SPECIES_SLOWBRO,
-        .moves = {MOVE_PSYCHIC, MOVE_HEADBUTT, MOVE_AMNESIA, MOVE_YAWN},
+        .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_AGILITY, MOVE_TAKE_DOWN},
     },
     {
         .iv = 220,
@@ -10398,7 +10398,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerLeroy2[] = {
         .iv = 220,
         .lvl = 54,
         .species = SPECIES_SLOWBRO,
-        .moves = {MOVE_PSYCHIC, MOVE_HEADBUTT, MOVE_AMNESIA, MOVE_DISABLE},
+        .moves = {MOVE_WATERFALL, MOVE_CRUNCH, MOVE_AGILITY, MOVE_TAKE_DOWN},
     },
     {
         .iv = 220,

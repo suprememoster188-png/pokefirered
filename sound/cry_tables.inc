@@ -198,7 +198,7 @@ gCryTable::
 	cry Cry_Espeon
 	cry Cry_Umbreon
 	cry Cry_Murkrow
-	cry Cry_Slowking
+	cry Cry_Registeel
 	cry Cry_Misdreavus
 	cry Cry_Unown
 	cry Cry_Wobbuffet
@@ -589,7 +589,7 @@ gCryTable_Reverse::
 	cry_reverse Cry_Espeon
 	cry_reverse Cry_Umbreon
 	cry_reverse Cry_Murkrow
-	cry_reverse Cry_Slowking
+	cry_reverse Cry_Registeel
 	cry_reverse Cry_Misdreavus
 	cry_reverse Cry_Unown
 	cry_reverse Cry_Wobbuffet
